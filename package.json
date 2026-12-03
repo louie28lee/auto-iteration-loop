@@ -1,0 +1,17 @@
+{
+  "name": "auto-iteration-loop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "自动迭代循环 · IT01 本地执行器",
+  "scripts": {
+    "once": "node executor/run-with-node22.mjs once",
+    "dry-run": "node executor/run-with-node22.mjs dry-run"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@cursor/sdk": "^1.5.3"
+  }
+}
