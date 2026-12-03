@@ -11,3 +11,6 @@
 | 生产迁移执行超出批准集合 | 批准精确到文件+SHA256；只读预检先于授权；执行仅批准集合 | [#26](https://github.com/louie28lee/REPBOM/issues/26) · #18 | 2026-12-03 |
 | ChatGPT dot 无人值守写 GitHub | 循环由 Grok Build Automations + IT01 SDK 执行器承载；dot 不充当写仓飞轮 | [#19 启动验证](https://github.com/louie28lee/REPBOM/issues/19#issuecomment-7385005418) | 2026-12-04 |
 | 飞轮借用 Agent 名（dot） | 名称按功能：自动迭代循环；宿主 Grok Build | 主轴 v1.3 | 2026-12-04 |
+| 210 deploy1 备份撞上 root 拥有的 `.sap_password_key` | 部署前 `chown suda` 该密钥，或备份跳过不可读密钥文件；勿把权限失败当成包坏 | 首轮 runs/20261204-0125 | 2026-12-04 |
+| worktree 打包缺 `backend/.env` / frontend node_modules | 从主工作区复制 `.env`（不入库）；worktree 内 `frontend npm install` 后再 package | 首轮打包失败两次 | 2026-12-04 |
+| 系统 PATH Node 18 跑不动 `@cursor/sdk` | 本仓便携 Node 22（`.tools/`，gitignore）+ `run-with-node22.mjs` | IT01 环境 | 2026-12-04 |
