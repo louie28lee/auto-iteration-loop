@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-04 22:40 +0800 | `runs/20261204-2240-issue23-production-approved-required-210.md` | #23 production 无批准集合拒绝迁移写入（PR #38）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/38 · v1.12.24 `5f405d85` |
 | 2026-12-04 21:36 +0800 | `runs/20261204-2136-issue21-accept210-readiness-210.md` | #21 accept210 回执固化 deployment-readiness（PR #37）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/37 · v1.12.23 `346b23b3` |
 | 2026-12-04 20:32 +0800 | `runs/20261204-2032-issue26-readonly-list-dryrun-210.md` | #26 list/dry-run 不建台账（PR #36）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/36 · v1.12.22 `1bd05836` |
 | 2026-12-04 19:27 +0800 | `runs/20261204-1927-issue23-migration-approved-set-210.md` | #23 迁移批准集合门禁（PR #35）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/35 · v1.12.21 `cdd6e2e5` |
