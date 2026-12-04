@@ -28,7 +28,7 @@
 |---|---|---|
 | C1 | 确认候选身份 | 源码 SHA / 包 `source_sha` / 不可伪造 |
 | C2 | 部署到 210.5173 | 用 REPBOM 既有内部部署脚本；**仅 210**，不上 253 |
-| C3 | 冒烟 | `http://172.17.15.210:5173/` + `/api/build-info` + 本任务业务判据；`accept210` 已强制 `delivery_ready` 并写入回执 `deployment_readiness_snapshot`（#21，[runs/20261204-2136](runs/20261204-2136-issue21-accept210-readiness-210.md)） |
+| C3 | 冒烟 | `http://172.17.15.210:5173/` + `/api/build-info` + 本任务业务判据；`accept210` 已强制 `delivery_ready` 并写入回执 `deployment_readiness_snapshot`（#21，[runs/20261204-2136](runs/20261204-2136-issue21-accept210-readiness-210.md)）；#21+#23 涉及生产门禁时核 `deployment-readiness.data.production_write_gates`（[runs/20261205-0048](runs/20261205-0048-issue21-production-write-gates-210.md)） |
 | C3a | #28 合并候选（速达腿） | `REPBOM_BASE_URL=http://172.17.15.210:5173 python backend/scripts/smoke_zpp39a_routing_preview.py`（须 `delivery_ready` + 逐行 id/`0010`/`0020`；不含 SAP 联调）· 来源 [runs/20261204-1507-issue28-pr32-merge-210-smoke.md](runs/20261204-1507-issue28-pr32-merge-210-smoke.md) |
 | C3b | #26 合并候选签收 | `node scripts/internal-deploy-210.js accept210 --entry 210.5173 --package <同包> --accept-pr <PR号> [--zpp39a-merge-smoke]`（须绑定 GitHub PR；在 C3a 同判据上签发 210 回执；仍不上 253）· 来源 [runs/20261204-1725-issue26-accept210-pr-binding-210.md](runs/20261204-1725-issue26-accept210-pr-binding-210.md) |
 | C3c | 版本合并 | C3b 通过后 `gh pr merge` 将分支合入 `main`；**运行身份以 `source_sha`/回执为准**，merge commit SHA 不得冒填为 build SHA · 来源 [runs/20261204-1824-issue26-pr34-merge-main-210.md](runs/20261204-1824-issue26-pr34-merge-main-210.md) |
