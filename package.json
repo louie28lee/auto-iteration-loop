@@ -5,7 +5,7 @@
   "type": "module",
   "description": "自动迭代循环 · IT01 本地执行器",
   "scripts": {
-    "once": "node executor/run-with-node22.mjs once",
+    "once": "powershell -NoProfile -ExecutionPolicy Bypass -File executor/run-once-with-stock.ps1",
     "dry-run": "node executor/run-with-node22.mjs dry-run"
   },
   "engines": {
