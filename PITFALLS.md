@@ -14,3 +14,4 @@
 | 210 deploy1 备份撞上 root 拥有的 `.sap_password_key` | 部署前 `chown suda` 该密钥，或备份跳过不可读密钥文件；勿把权限失败当成包坏 | 首轮 runs/20261204-0125 | 2026-12-04 |
 | worktree 打包缺 `backend/.env` / frontend node_modules | 从主工作区复制 `.env`（不入库）；worktree 内 `frontend npm install` 后再 package | 首轮打包失败两次 | 2026-12-04 |
 | 系统 PATH Node 18 跑不动 `@cursor/sdk` | 本仓便携 Node 22（`.tools/`，gitignore）+ `run-with-node22.mjs` | IT01 环境 | 2026-12-04 |
+| Mac 执行器跑 `package-internal-deploy` 只调 PowerShell | 用 `date`/`stat` 跨平台分支（`26a42747`）；打包前从 210 槽只读 scp `backend/.env`（不入库） | [runs/20261204-1618](runs/20261204-1618-issue26-accept210-zpp39a-210.md) | 2026-12-04 |
