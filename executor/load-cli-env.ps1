@@ -1,5 +1,10 @@
-﻿# 从 IT01 存量 %USERPROFILE%\.cursor\cli.env 加载环境变量（不新建密钥）
+﻿# 从存量 cli.env 加载环境变量（不新建密钥）
+# 注意：IT01 禁止跑自动 Loop；本包装器仅供手动/迁移诊断。生产执行器在 Mac mini。
 $cliEnv = Join-Path $env:USERPROFILE ".cursor\cli.env"
+if (-not (Test-Path $cliEnv)) {
+  $alt = "C:\ShudaCore\secrets\cli.env"
+  if (Test-Path $alt) { $cliEnv = $alt }
+}
 if (-not (Test-Path $cliEnv)) {
   Write-Error "缺少存量 cli.env: $cliEnv"
   exit 2
