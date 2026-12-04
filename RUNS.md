@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-04 14:05 +0800 | `runs/20261204-1405-issue28-210-routing-preview-smoke.md` | #28 210 速达批量预览业务冒烟（PR #32） | pass | v1.12.18 `36919d35`；脚本 exit 0 |
 | 2026-12-04 12:55 +0800 | `runs/20261204-1255-issue21-deployment-readiness-210.md` | #21 交付只读就绪 API（PR #31）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/31 |
 | 2026-12-04 13:10 +0800 | `runs/20261204-1310-issue21-deployment-readiness-210.md` | #21 交付只读就绪 API（PR #31） | pass | v1.12.18 `36919d35`；`delivery_ready=true` |
 | 2026-12-04 11:34 +0800 | `runs/20261204-1134-issue28-pr30-210-v11217.md` | #28 ZPP39A 批量预览 id 契约与 SAP 消费闸（PR #30） | pass | https://github.com/louie28lee/REPBOM/pull/30 |
