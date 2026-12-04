@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-04 13:10 +0800 | `runs/20261204-1310-issue21-deployment-readiness-210.md` | #21 交付只读就绪 API（PR #31） | pass | v1.12.18 `36919d35`；`delivery_ready=true` |
 | 2026-12-04 11:34 +0800 | `runs/20261204-1134-issue28-pr30-210-v11217.md` | #28 ZPP39A 批量预览 id 契约与 SAP 消费闸（PR #30） | pass | https://github.com/louie28lee/REPBOM/pull/30 |
 | 2026-12-04 11:54 +0800 | `runs/20261204-1154-issue28-pr30-210.md` | #28/#30 ZPP39A preview id + SAP 消费闸 | pass | PR 已合；210 现网 v1.12.17 `24cdc5f3` |
 | 2026-12-04 01:25 +0800 | `runs/20261204-0125-issue26-pkg-identity-210.md` | #26/#27 制品身份与迁移预检 | pass | 首轮真实运行；PR 已合 `f9cf14ff` |
