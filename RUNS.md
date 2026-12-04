@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-04 17:25 +0800 | `runs/20261204-1725-issue26-accept210-pr-binding-210.md` | #26 accept210 强制 `--accept-pr` 绑定 | pass | PR #34 · v1.12.20 `29740ec5` |
 | 2026-12-04 16:18 +0800 | `runs/20261204-1618-issue26-accept210-zpp39a-210.md` | #26 accept210 + ZPP39A 合并冒烟；#28 SAP 路由证据 | pass | PR #33 · v1.12.19 `26a42747` |
 | 2026-12-04 15:07 +0800 | `runs/20261204-1507-issue28-pr32-merge-210-smoke.md` | #28 合并 PR #32 + C3a 业务判据 | pass | main `908f2391`；210 运行 `36919d35`；smoke exit 0 |
 | 2026-12-04 14:10 +0800 | `runs/20261204-1410-node-before-design-mac-executor.md` | 节点先于设计：执行器迁 Mac mini | pass | IT01 Disabled；Mac LaunchAgent 3600s；思想侧→云端 |

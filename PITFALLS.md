@@ -15,3 +15,4 @@
 | worktree 打包缺 `backend/.env` / frontend node_modules | 从主工作区复制 `.env`（不入库）；worktree 内 `frontend npm install` 后再 package | 首轮打包失败两次 | 2026-12-04 |
 | 系统 PATH Node 18 跑不动 `@cursor/sdk` | 本仓便携 Node 22（`.tools/`，gitignore）+ `run-with-node22.mjs` | IT01 环境 | 2026-12-04 |
 | Mac 执行器跑 `package-internal-deploy` 只调 PowerShell | 用 `date`/`stat` 跨平台分支（`26a42747`）；打包前从 210 槽只读 scp `backend/.env`（不入库） | [runs/20261204-1618](runs/20261204-1618-issue26-accept210-zpp39a-210.md) | 2026-12-04 |
+| accept210 无 PR 时默认回执 `pr: 11` | 须 `--accept-pr` 或 `REPBOM_ACCEPT_PR`；无数字 PR 则 `ACCEPT210_PR_REQUIRED` | [runs/20261204-1725](runs/20261204-1725-issue26-accept210-pr-binding-210.md) · #18 | 2026-12-04 |
