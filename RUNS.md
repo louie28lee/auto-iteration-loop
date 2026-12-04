@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-05 07:50 +0800 | `runs/20261205-0750-issue45-api-default-werks-210.md` | #45 第四片 核心 API 默认工厂读实例配置（PR #51） | pass | https://github.com/louie28lee/REPBOM/pull/51 · v1.12.33 `2fad786b` |
 | 2026-12-05 06:20 +0800 | `runs/20261205-0620-issue45-bom-rfc-instance-objects-210.md` | #45 CS03 RFC BOM 表名读配置（PR #50）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/50 · v1.12.32 `fa100853` |
 | 2026-12-05 05:15 +0800 | `runs/20261205-0515-issue45-zpp01-probe-sap-objects-210.md` | #45 ZPP01/ZPP02 与探针 MARA/MARC（PR #49）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/49 · v1.12.31 `2ca736d9` |
 | 2026-12-05 04:10 +0800 | `runs/20261205-0410-issue45-instance-boundary-210.md` | #45 实例边界配置表首片（PR #48）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/48 · v1.12.30 `4b8791b0` |
