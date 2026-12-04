@@ -4,11 +4,8 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
-<<<<<<< HEAD
-| 2026-12-04 14:10 +0800 | `runs/20261204-1410-node-before-design-mac-executor.md` | 节点先于设计：执行器迁 Mac mini | pass | IT01 Disabled；Mac LaunchAgent 3600s；思想侧→云端 |
-=======
 | 2026-12-04 15:07 +0800 | `runs/20261204-1507-issue28-pr32-merge-210-smoke.md` | #28 合并 PR #32 + C3a 业务判据 | pass | main `908f2391`；210 运行 `36919d35`；smoke exit 0 |
->>>>>>> ab8c147 (runs: #28 合并 PR #32 与 210 C3a 业务判据（#26）)
+| 2026-12-04 14:10 +0800 | `runs/20261204-1410-node-before-design-mac-executor.md` | 节点先于设计：执行器迁 Mac mini | pass | IT01 Disabled；Mac LaunchAgent 3600s；思想侧→云端 |
 | 2026-12-04 14:05 +0800 | `runs/20261204-1405-issue28-210-routing-preview-smoke.md` | #28 210 速达批量预览业务冒烟（PR #32） | pass | v1.12.18 `36919d35`；脚本 exit 0 |
 | 2026-12-04 13:58 +0800 | `runs/20261204-1358-issue28-210-routing-preview-smoke.md` | #28 210 速达侧 ZPP39A 批量预览业务冒烟（PR #32） | pass | https://github.com/louie28lee/REPBOM/pull/32 |
 | 2026-12-04 12:55 +0800 | `runs/20261204-1255-issue21-deployment-readiness-210.md` | #21 交付只读就绪 API（PR #31）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/31 |
