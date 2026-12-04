@@ -1,0 +1,14 @@
+# CNLD 实例坑（环境与主机）
+
+通用说法在仓根 `PITFALLS.md`。这里保留当时的主机、文件和命令，供在本实例上复现。
+
+| 坑 | 当时怎么处理 | 来源 | 日期 |
+|---|---|---|---|
+| 210 `deploy1` 备份撞上 root 拥有的 `.sap_password_key`，`cp` 失败 | 部署前把该密钥 `chown` 给运行用户 `suda`，或备份跳过不可读密钥；不要把这次失败当成包坏 | `runs/20261204-0125-issue26-pkg-identity-210.md` · PR #27 | 2026-12-04 |
+| worktree 打包缺 `backend/.env` 与 frontend `node_modules` | `.env` 从主工作区或验收槽只读复制，不入库；worktree 里先 `npm install` 再打包 | 首轮打包失败两次；Mac 上从 210 槽 `scp`：`runs/20261204-1618-issue26-accept210-zpp39a-210.md` · PR #33 | 2026-12-04 |
+| IT01 系统 PATH 的 Node 18 跑不动 `@cursor/sdk` | 本仓便携 Node 22（`.tools/`，gitignore）+ `run-with-node22.mjs` | IT01 环境 · `runs/20261204-1155-activate-stock-enable-loop.md` | 2026-12-04 |
+| Mac 执行器跑 `package-internal-deploy` 只调到 PowerShell | 用 `date` / `stat` 做跨平台分支（REPBOM `26a42747`） | `runs/20261204-1618-issue26-accept210-zpp39a-210.md` · PR #33 | 2026-12-04 |
+| Mac 用 GitHub HTTPS 深克隆 early EOF | 改由 IT01 `git bundle` + scp 把 REPBOM 落到 Mac | `runs/20261204-1410-node-before-design-mac-executor.md` | 2026-12-04 |
+| 升版时另一工作区 `routing_allocation.py` 为脏，Gateway 同号 tag 跑不下去 | 临时 stash，跑完 `pop` 还原 | `runs/20261204-1154-issue28-pr30-210.md` · PR #30 | 2026-12-04 |
+| `accept210` 不带 PR 时回执默认 `pr: 11` | 须 `--accept-pr` 或 `REPBOM_ACCEPT_PR`；否则 `ACCEPT210_PR_REQUIRED` | `runs/20261204-1725-issue26-accept210-pr-binding-210.md` · PR #34 | 2026-12-04 |
+| suda210 `deploy1` 非交互 SSH 找不到 `npm` | `startFrontendRemote` 前把 `/home/suda/bin` 放进 `PATH`；应急用 `ssh bash -lc` 拉起 preview | `runs/20261205-0200-issue23-accept210-write-gates-210.md` · PR #46 | 2026-12-05 |

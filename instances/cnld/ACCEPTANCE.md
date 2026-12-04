@@ -1,0 +1,37 @@
+# CNLD 验收槽
+
+方法在仓根 `PLAYBOOK.md` 第 C 节。这里只登记本实例的入口。整理轮：`runs/20261205-0034-dreaming-asset-boundary.md`。
+
+| 项 | 值 |
+|---|---|
+| 验收槽 | `http://172.17.15.210:5173`（`suda210` 的 5173，不是生产 `suda253`） |
+| 制品身份 | `GET /api/build-info` 的 `source_sha` 必须等于包 manifest |
+| 就绪回执 | `GET /api/build-info/deployment-readiness`；`delivery_ready=true` 才算交付就绪。HTTP 200 不算。`accept210` 把 `deployment_readiness_snapshot` 写入回执（#21，`runs/20261204-2136`）。#21+#23 涉及生产门禁时再核 `deployment-readiness.data.production_write_gates`（`runs/20261205-0048`） |
+| 运行记录字段 | `acceptance_210_5173` |
+
+## 业务冒烟（案例 ZPP39A / #28 速达腿）
+
+来源：`runs/20261204-1405-issue28-210-routing-preview-smoke.md` · `runs/20261204-1507-issue28-pr32-merge-210-smoke.md` · REPBOM PR #32。
+
+```text
+REPBOM_BASE_URL=http://172.17.15.210:5173 python3 backend/scripts/smoke_zpp39a_routing_preview.py
+```
+
+通过条件：`delivery_ready`，逐行 id 原样回传，工序 `0010` / `0020`。不含 SAP 联调。
+
+## 签收
+
+来源：`runs/20261204-1725-issue26-accept210-pr-binding-210.md`（PR #34）· `runs/20261204-2136-issue21-accept210-readiness-210.md`（PR #37）。
+
+```text
+node scripts/internal-deploy-210.js accept210 --entry 210.5173 --package <与 deploy 同一包> --accept-pr <本轮 PR 号> --zpp39a-merge-smoke
+```
+
+- 必须有数字 PR。无 `--accept-pr`（或 `REPBOM_ACCEPT_PR`）则拒绝，禁止默认填历史 PR 号。
+- 冒烟基址与验收槽相同。
+- 回执须含 `deployment_readiness_snapshot`。
+
+## 部署与合并
+
+- 只部署到 210 的验收槽（既有 `internal-deploy-210.js deploy1`）。不上 253。
+- 签收通过后再 `gh pr merge`。合并提交 SHA 不得冒充 `source_sha`。来源：`runs/20261204-1824-issue26-pr34-merge-main-210.md` · `runs/20261204-1927-issue23-migration-approved-set-210.md`。

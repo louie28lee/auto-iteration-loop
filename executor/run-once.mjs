@@ -5,7 +5,8 @@
  * 环境：
  *   CURSOR_API_KEY  必填（非 --dry-run）
  *   LOOP_REPO       默认本仓根
- *   REPBOM_REPO     默认 E:\VSCODE\REPBOM
+ *   REPBOM_REPO     业务仓路径。未设置时沿用现行实例的历史默认（见 instances/cnld/README.md）
+ *   LOOP_INSTANCE   默认 cnld
  *   LOOP_MODEL      默认 composer-2.5
  */
 import { readFile, writeFile, mkdir, appendFile } from "node:fs/promises";
@@ -17,6 +18,7 @@ import { spawnSync } from "node:child_process";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = process.env.LOOP_REPO || path.resolve(__dirname, "..");
 const REPBOM = process.env.REPBOM_REPO || "E:\\VSCODE\\REPBOM";
+const INSTANCE = process.env.LOOP_INSTANCE || "cnld";
 const MODEL = process.env.LOOP_MODEL || "composer-2.5";
 const DRY = process.argv.includes("--dry-run");
 
@@ -35,14 +37,27 @@ function gh(args, cwd = ROOT) {
   return { code: r.status ?? 1, out: (r.stdout || "") + (r.stderr || "") };
 }
 
-async function buildPrompt(loopText, playbook, pitfalls, runsPtr) {
+async function readInstance(instance) {
+  const dir = path.join(ROOT, "instances", instance);
+  const names = ["README.md", "CASES.md", "ACCEPTANCE.md"];
+  const parts = [];
+  for (const name of names) {
+    const file = path.join(dir, name);
+    if (!existsSync(file)) continue;
+    parts.push(`# instances/${instance}/${name}\n${await readFile(file, "utf8")}`);
+  }
+  return parts.join("\n\n");
+}
+
+async function buildPrompt(loopText, playbook, pitfalls, runsPtr, instanceText) {
   return `你是「自动迭代循环」本轮执行器（Grok Build / Cursor SDK 本地）。
 
 # 硬边界
-- 不碰 253 写操作、SAP 写操作、镜像库结构
-- 上生产不在本轮；验收终点 = 210.5173 全自动通过（含版本合并）
+- 不写生产、不写源业务系统、不改镜像库结构。现行实例的具体禁写以实例 README 为准
+- 上生产不在本轮；验收终点 = 当前实例验收槽全自动通过（含版本合并）
 - 不找主理人人验；技术冲突自定，不问人
 - 禁止为空验收造案例
+- 连续 3 轮都在修交付工具时，本轮必须回到业务案例，或写明业务案例卡在哪一条证据。只写「不造案例」不算
 
 # LOOP.md
 ${loopText}
@@ -53,16 +68,19 @@ ${playbook}
 # PITFALLS.md
 ${pitfalls}
 
+# 当前实例
+${instanceText}
+
 # RUNS.md（指针）
 ${runsPtr}
 
 # 本轮任务
-1. 选题：从 louie28lee/REPBOM 真实开放需求选一件（优先 label 结构优化，或可推进到 210.5173 的既有 PR）。写清「意义」。
-2. 看现状：对照 PITFALLS，读目标 issue/PR。
-3. 定判据：本轮唯一验收 = 210.5173 冒烟通过 + PR 回执 + 案例记录。
-4. 做：在 REPBOM（${REPBOM}）独立分支改码并开/更新 PR。
-5. 验证：部署/对齐到 210.5173，curl 前端与 /api/build-info，按业务判据冒烟。
-6. 案例记录：在自动迭代循环仓写出 runs/ 详情所需全部字段（见下方模板），不要只口头总结。
+1. 选题：按 LOOP。先做当前实例 CASES 里仍开放的业务案例。没有才选其他已登记需求。写清「意义」。若最近连续 3 轮都是交付工具，本轮回到业务案例，或在记录里写明卡点三件事（哪一条证据、缺什么才解除、本轮做不了哪一步）。
+2. 看现状：对照 PITFALLS，读目标 issue/PR，读最近 runs 的选题是否同一类。
+3. 定判据：本轮唯一验收 = 实例验收槽上的业务行为通过 + PR 回执 + 一份案例记录。HTTP 200 不算。
+4. 做：在业务仓（${REPBOM}）独立分支改码并开/更新 PR。基线用 fetch 之后的 origin 默认分支。
+5. 验证：按实例 ACCEPTANCE 部署到验收槽并做业务冒烟。
+6. 案例记录：在自动迭代循环仓写出 runs/ 详情所需全部字段（见下方模板），并写预测与实际的偏差。不要只口头总结。一轮只留这一份记录。
 
 完成后，在你的最终回复里用如下围栏给出机读摘要（供脚本落盘）：
 
@@ -144,10 +162,12 @@ async function main() {
   const playbook = await readFile(path.join(ROOT, "PLAYBOOK.md"), "utf8");
   const pitfalls = await readFile(path.join(ROOT, "PITFALLS.md"), "utf8");
   const runsPtr = await readFile(path.join(ROOT, "RUNS.md"), "utf8");
-  const prompt = await buildPrompt(loopText, playbook, pitfalls, runsPtr);
+  const instanceText = await readInstance(INSTANCE);
+  const prompt = await buildPrompt(loopText, playbook, pitfalls, runsPtr, instanceText);
   const stamp = gmt8Stamp();
 
   console.log(`[loop] root=${ROOT}`);
+  console.log(`[loop] instance=${INSTANCE}`);
   console.log(`[loop] repbom=${REPBOM}`);
   console.log(`[loop] dry=${DRY}`);
 
