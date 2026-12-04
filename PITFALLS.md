@@ -17,3 +17,4 @@
 | Mac 执行器跑 `package-internal-deploy` 只调 PowerShell | 用 `date`/`stat` 跨平台分支（`26a42747`）；打包前从 210 槽只读 scp `backend/.env`（不入库） | [runs/20261204-1618](runs/20261204-1618-issue26-accept210-zpp39a-210.md) | 2026-12-04 |
 | accept210 无 PR 时默认回执 `pr: 11` | 须 `--accept-pr` 或 `REPBOM_ACCEPT_PR`；无数字 PR 则 `ACCEPT210_PR_REQUIRED` | [runs/20261204-1725](runs/20261204-1725-issue26-accept210-pr-binding-210.md) · #18 | 2026-12-04 |
 | 把 `run_pg_migrations --list`/`--dry-run` 当授权预检 | 授权预检只用 `--precheck`；list/dry-run 缺台账时不建 `schema_migrations` | [runs/20261204-2032](runs/20261204-2032-issue26-readonly-list-dryrun-210.md) · #26 | 2026-12-04 |
+| suda210 deploy1 非交互 SSH 找不到 `npm` | `startFrontendRemote` 前 `export PATH=/home/suda/bin:…`；应急用 `ssh bash -lc` 拉起 preview | [runs/20261205-0200](runs/20261205-0200-issue23-accept210-write-gates-210.md) · PR #46 | 2026-12-05 |
