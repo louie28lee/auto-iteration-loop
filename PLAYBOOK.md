@@ -29,6 +29,7 @@
 | C1 | 确认候选身份 | 源码 SHA / 包 `source_sha` / 不可伪造 |
 | C2 | 部署到 210.5173 | 用 REPBOM 既有内部部署脚本；**仅 210**，不上 253 |
 | C3 | 冒烟 | `http://172.17.15.210:5173/` + 后端 `/api/build-info` + 本任务业务判据 |
+| C3a | #28 合并候选（速达腿） | `REPBOM_BASE_URL=http://172.17.15.210:5173 python backend/scripts/smoke_zpp39a_routing_preview.py`（须 `delivery_ready` + 逐行 id/`0010`/`0020`；不含 SAP 联调）· 来源 [runs/20261204-1507-issue28-pr32-merge-210-smoke.md](runs/20261204-1507-issue28-pr32-merge-210-smoke.md) |
 | C4 | 回写 | PR 评论 + `runs/` 案例记录；主理人参与次数目标 = 0 |
 
 ## D. 自我改写（每轮内，不另设 Opus cron）
