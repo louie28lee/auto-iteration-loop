@@ -4,6 +4,9 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-05 06:20 +0800 | `runs/20261205-0620-issue45-bom-rfc-instance-objects-210.md` | #45 CS03 RFC BOM 表名读配置（PR #50）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/50 · v1.12.32 `fa100853` |
+| 2026-12-05 05:15 +0800 | `runs/20261205-0515-issue45-zpp01-probe-sap-objects-210.md` | #45 ZPP01/ZPP02 与探针 MARA/MARC（PR #49）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/49 · v1.12.31 `2ca736d9` |
+| 2026-12-05 04:10 +0800 | `runs/20261205-0410-issue45-instance-boundary-210.md` | #45 实例边界配置表首片（PR #48）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/48 · v1.12.30 `4b8791b0` |
 | 2026-12-05 03:05 +0800 | `runs/20261205-0305-issue44-release-flow-host-210.md` | #44 发布流/探测主机 env 注入（PR #47）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/47 · v1.12.29 `9a3ea056` |
 | 2026-12-05 02:00 +0800 | `runs/20261205-0200-issue23-accept210-write-gates-210.md` | #23 accept210 回执固化生产写入门禁（PR #46）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/46 · v1.12.28 `c3d647d9` |
 | 2026-12-05 00:48 +0800 | `runs/20261205-0048-issue21-production-write-gates-210.md` | #21 readiness 暴露 #23 生产写入门禁（PR #40）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/40 · v1.12.26 `85e18b2a` |
