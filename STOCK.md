@@ -2,7 +2,7 @@
 
 原则：先启用，再谈新建。先有节点图，再谈设计。已退役名称不入表。
 
-更新：2026-12-04 13:30 +0800（节点图 · IT01 停自动作业）
+更新：2026-12-04 14:10 +0800（Mac mini 执行器已启用 · IT01 保持停用）
 
 ## 0. 纪律（IT01）
 
@@ -21,7 +21,7 @@
 | 规范名 | 角色 | 能访问 | 适合跑 | 禁止跑 | 有人用？ | Cursor 密钥名（仪表盘） | 本轮探针 |
 |---|---|---|---|---|---|---|---|
 | **IT01** | 生产力 + 调度 + 探索本体 | GitHub · 内网（含 `suda210`）· 调度 SSH 出站 | 人机编排、探索、调度 | **任何自动 Loop / 弹窗作业** | **是**（主理人日常） | IT01 | 本机；`cli.env` 有密钥；任务已停用 |
-| **Mac mini**（SSH `shuda-macmini`） | 常开对称加工 / 无头工作节点 | `suda210` 5173=200 · GitHub=200 · 本机 Node/npm | **Loop 工作轮执行器**（候选已证实） | 弹窗 GUI；生产写 `suda253`；SAP 写 | 有 console 长登录（常开会话）；按拓扑作工人机 | Mac-mini / Macmini | 密钥值**未**落在 `~/.cursor/cli.env`；`~/.config/cursor/cli.env` 无 `CURSOR_API_KEY`；有 `agent`、LaunchAgents |
+| **Mac mini**（SSH `shuda-macmini`） | 常开对称加工 / **现行 Loop 工作轮执行器** | `suda210` 5173=200 · GitHub=200 · Node/npm/`gh` | **小时 Loop（LaunchAgent）** | 弹窗 GUI；生产写 `suda253`；SAP 写 | console 长登录；自动作业走无窗口 LaunchAgent | Mac-mini / Macmini | `~/.config/cursor/cli.env` 有存量 `CURSOR_API_KEY`；`com.shuda2026.auto-iteration-loop` interval=3600 **已 bootstrap** |
 | **Suda-BUILD01**（SSH `suda-build01`） | 构建机 | `suda210`=200 · GitHub=200（重试） | 构建/打包；Loop 备选（需补 Node/密钥） | 有人交互装机时的抢焦点作业 | 倾向无人值守 | Suda-BUILD01 | **无** node/npm/gh；**无** cli.env |
 | **LouiedeMacBook-Air** | 个人本 | （未本轮探针） | 人用开发 | 自动作业 | **是** | LouiedeMacBook-Air | 仅密钥名单 |
 | **MBP**（SSH `shuda-mbp-intel`） | 个人本 | 本轮 host key 失败 | 人用 | 自动作业 | **是** | MBP | 未通 |
@@ -41,8 +41,8 @@
 
 | 候选 | 210 | GitHub | 无人自动作业适配 | 密钥落盘 | 工具链 | 结论 |
 |---|---|---|---|---|---|---|
-| Mac mini | ✅ | ✅ | 常开工人；LaunchAgents 已有 | 仪表盘有名；本机无 `CURSOR_API_KEY` 值 | Node/npm/`agent` 有；无 `gh` | **选用**：装执行器；密钥用已落盘的唯一存量 `crsr_` 启用到该节点（不新建） |
-| Suda-BUILD01 | ✅ | ✅（重试） | 构建机 | 本机无 | 无 Node/npm | 备选；补齐成本高于 Mac mini |
+| Mac mini | ✅ | ✅ | 常开工人；LaunchAgent 已装 | `~/.config/cursor/cli.env` 存量密钥 | Node/npm/`gh`/`agent` | **已选用并启用**：手动 once pass → 小时触发；IT01 任务保持 Disabled |
+| Suda-BUILD01 | ✅ | ✅（重试） | 构建机 | 本机无 | 无 Node/npm | 备选 |
 | IT01 | ✅ | ✅ | **禁止** | 有 | 有 | 只调度，不跑 |
 
 ---
@@ -52,7 +52,7 @@
 | 项 | 现态 | 路径 |
 |---|---|---|
 | IT01 落盘 | **有** len=69 前缀 `crsr_` | `%USERPROFILE%\.cursor\cli.env` · `C:\ShudaCore\secrets\cli.env`（同内容） |
-| Mac mini 落盘 | `~/.config/cursor/cli.env` 存在但 **无** `CURSOR_API_KEY` | — |
+| Mac mini 落盘 | **有** len=69 前缀 `crsr_`（从 IT01 存量启用，不新建） | `~/.config/cursor/cli.env` |
 | Suda-BUILD01 落盘 | 无 cli.env | — |
 | 仪表盘名称（存量名单，值不可回读） | Suda-BUILD01 · LouiedeMacBook-Air · Mac-mini · IT01 · MBP · suda253 · A100 · Macmini | 控制台 Integrations |
 
@@ -80,7 +80,7 @@
 | Cloud Agent | **整理轮 / 模拟优先** | **待学**（本轮定角色，未接线） |
 | Bugbot | 否 | **待学** |
 | IT01 本地 SDK 定时 | **停用** | 已停 |
-| Mac mini 本地 SDK | **工作轮执行器** | 本轮迁入 |
+| Mac mini 本地 SDK | **工作轮执行器（现行）** | LaunchAgent 小时触发已开；手动 once 2026-12-04 13:58 pass |
 
 ---
 
@@ -90,7 +90,7 @@
 |---|---|
 | IT01 停用已有计划任务 | STOCK 节点图章节（文档） |
 | Mac mini SSH / Node / LaunchAgents 机制 | Mac 上 clone 循环仓（若无） |
-| 唯一落盘 `CURSOR_API_KEY` 启用到执行器 | bash 包装器（对等 PS1） |
-| 云端 Agent 角色定义 | — |
+| 存量 `CURSOR_API_KEY` 启用到 Mac | bash 包装器（对等 PS1） |
+| 云端 Agent = 整理轮/思想模拟角色 | — |
 
-禁止：再在 IT01 上启用自动 Loop；禁止新建 API 密钥。
+禁止：再在 IT01 上启用自动 Loop；禁止新建 API 密钥；思想模拟不占内网执行器。
