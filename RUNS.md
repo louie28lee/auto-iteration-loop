@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-05 16:29 +0800 | `runs/20261205-1629-issue45-wms-inventory-collab-werks-210.md` | #45 第十一片 WMS/库存调整/协作 ops 默认工厂（PR #62） | pass | https://github.com/louie28lee/REPBOM/pull/62 · v1.12.41 `603554de` |
 | 2026-12-05 15:23 +0800 | `runs/20261205-1523-issue45-material-search-instance-boundary-210.md` | #45 第十片 物料搜索与内存缓存桶读实例 plant_codes（PR #61） | pass | https://github.com/louie28lee/REPBOM/pull/61 · v1.12.40 `1c660213` |
 | 2026-12-05 14:20 +0800 | `runs/20261205-1420-issue45-werks-rules-material-210.md` | #45 第九片 规则/物料查询缺省工厂读实例配置（PR #60） | pass | https://github.com/louie28lee/REPBOM/pull/60 · v1.12.39 `fbc69be1` |
 | 2026-12-05 13:13 +0800 | `runs/20261205-1313-issue45-default-werks-bom-md04-210.md` | #45 第八片 BOM 写回/MD04 默认工厂读实例配置（PR #59） | pass | https://github.com/louie28lee/REPBOM/pull/59 · v1.12.38 `e0dfd893` |
