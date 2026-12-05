@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-05 11:08 +0800 | `runs/20261205-1108-issue45-zpp15-app15-210.md` | #45 第六片 ZPP15/APP15 实例对象（PR #55） | pass | https://github.com/louie28lee/REPBOM/pull/55 · v1.12.36 `d2bf6a76` |
 | 2026-12-05 10:02 +0800 | `runs/20261205-1002-issue53-invoice-daily-qty-210.md` | #53 打印套表每日数量上限启用开关（PR #54）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/54 · v1.12.35 `98347005` |
 | 2026-12-05 08:54 +0800 | `runs/20261205-0854-issue45-project-progress-default-werks-210.md` | #45 第五片 项目进度/速达 AI 默认工厂（PR #52）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/52 · v1.12.34 `f3f60e5e` |
 | 2026-12-05 08:20 +0800 | `runs/20261205-0034-dreaming-asset-boundary.md` | 整理轮 PR #1 已生效 | n/a | 合入 main 后，下一次执行器读这份 LOOP.md。主理人 2026-12-05 07:51 经 Opus 指令确认 |
