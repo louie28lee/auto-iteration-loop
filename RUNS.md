@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-05 18:37 +0800 | `runs/20261205-1837-issue45-query-kernel-routers-210.md` | #45 第十三片 查询内核/路由/长度预示缺省工厂（PR #65） | pass | https://github.com/louie28lee/REPBOM/pull/65 · v1.12.43 `3b9d8a6f` |
 | 2026-12-05 17:31 +0800 | `runs/20261205-1731-issue45-aps-aion-huawang-werks-210.md` | #45 第十二片 APS/埃安预示/华望 WLZSJ 默认工厂（PR #64） | pass | https://github.com/louie28lee/REPBOM/pull/64 · v1.12.42 `ed2d3e8b` |
 | 2026-12-05 16:29 +0800 | `runs/20261205-1629-issue45-wms-inventory-collab-werks-210.md` | #45 第十一片 WMS/库存调整/协作 ops 默认工厂（PR #62） | pass | https://github.com/louie28lee/REPBOM/pull/62 · v1.12.41 `603554de` |
 | 2026-12-05 15:23 +0800 | `runs/20261205-1523-issue45-material-search-instance-boundary-210.md` | #45 第十片 物料搜索与内存缓存桶读实例 plant_codes（PR #61） | pass | https://github.com/louie28lee/REPBOM/pull/61 · v1.12.40 `1c660213` |
