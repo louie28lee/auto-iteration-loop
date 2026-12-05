@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-06 03:15 +0800 | `runs/20261206-0315-issue45-daily-slice-repall6d3-lida-210.md` | #45 第二十一片 daily-slice/repall6d3_test/超市标题读实例配置（PR #73） | pass | https://github.com/louie28lee/REPBOM/pull/73 · v1.12.51 `9eacc5a8` |
 | 2026-12-06 02:09 +0800 | `runs/20261206-0209-issue45-mcp-repall6d-frontend-scatter-210.md` | #45 第二十片 MCP 表名/repall6d3/前端工厂散点（PR #72） | pass | https://github.com/louie28lee/REPBOM/pull/72 · v1.12.50 `c89f4f92` |
 | 2026-12-06 01:03 +0800 | `runs/20261206-0103-issue45-frontend-plant-dropdowns-210.md` | #45 第十九片 MD04/工艺验证/物料向导工厂下拉读 plant_codes（PR #71） | pass | https://github.com/louie28lee/REPBOM/pull/71 · v1.12.49 `54ee617c` |
 | 2026-12-06 00:03 +0800 | `runs/20261206-0003-issue45-frontend-ops-plant-views-210.md` | #45 第十八片 运维相关前端页默认工厂读实例配置（PR #70） | pass | https://github.com/louie28lee/REPBOM/pull/70 · v1.12.48 `f468e05f` |
