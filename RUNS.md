@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-06 01:03 +0800 | `runs/20261206-0103-issue45-frontend-plant-dropdowns-210.md` | #45 第十九片 MD04/工艺验证/物料向导工厂下拉读 plant_codes（PR #71） | pass | https://github.com/louie28lee/REPBOM/pull/71 · v1.12.49 `54ee617c` |
 | 2026-12-06 00:03 +0800 | `runs/20261206-0003-issue45-frontend-ops-plant-views-210.md` | #45 第十八片 运维相关前端页默认工厂读实例配置（PR #70） | pass | https://github.com/louie28lee/REPBOM/pull/70 · v1.12.48 `f468e05f` |
 | 2026-12-05 22:55 +0800 | `runs/20261205-2255-issue45-frontend-plant-views-210.md` | #45 第十七片 四页工厂读 instance-boundary（PR #69） | pass | https://github.com/louie28lee/REPBOM/pull/69 · v1.12.47 `3a1e4375` |
 | 2026-12-05 21:51 +0800 | `runs/20261205-2151-issue45-frontend-default-werks-210.md` | #45 第十六片 前端默认工厂与 ZPP39A 事务（PR #68） | pass | https://github.com/louie28lee/REPBOM/pull/68 · v1.12.46 `073c1268` |
