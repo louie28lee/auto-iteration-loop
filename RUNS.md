@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-05 08:20 +0800 | `runs/20261205-0034-dreaming-asset-boundary.md` | 整理轮 PR #1 已生效 | n/a | 合入 main 后，下一次执行器读这份 LOOP.md。主理人 2026-12-05 07:51 经 Opus 指令确认 |
 | 2026-12-05 07:50 +0800 | `runs/20261205-0750-issue45-api-default-werks-210.md` | #45 第四片 核心 API 默认工厂读实例配置（PR #51） | pass | https://github.com/louie28lee/REPBOM/pull/51 · v1.12.33 `2fad786b` |
 | 2026-12-05 06:20 +0800 | `runs/20261205-0620-issue45-bom-rfc-instance-objects-210.md` | #45 CS03 RFC BOM 表名读配置（PR #50）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/50 · v1.12.32 `fa100853` |
 | 2026-12-05 05:15 +0800 | `runs/20261205-0515-issue45-zpp01-probe-sap-objects-210.md` | #45 ZPP01/ZPP02 与探针 MARA/MARC（PR #49）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/49 · v1.12.31 `2ca736d9` |
@@ -11,6 +12,7 @@
 | 2026-12-05 03:05 +0800 | `runs/20261205-0305-issue44-release-flow-host-210.md` | #44 发布流/探测主机 env 注入（PR #47）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/47 · v1.12.29 `9a3ea056` |
 | 2026-12-05 02:00 +0800 | `runs/20261205-0200-issue23-accept210-write-gates-210.md` | #23 accept210 回执固化生产写入门禁（PR #46）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/46 · v1.12.28 `c3d647d9` |
 | 2026-12-05 00:48 +0800 | `runs/20261205-0048-issue21-production-write-gates-210.md` | #21 readiness 暴露 #23 生产写入门禁（PR #40）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/40 · v1.12.26 `85e18b2a` |
+| 2026-12-05 00:34 +0800 | `runs/20261205-0034-dreaming-asset-boundary.md` | 整理轮：偏差归纳、资产界线、交付工具连修闸 | n/a | https://github.com/louie28lee/auto-iteration-loop/pull/1 · 未部署 |
 | 2026-12-04 23:42 +0800 | `runs/20261204-2342-issue23-production-seed-init-gate-210.md` | #23 生产未批准禁止 ensure-seed（PR #39）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/39 · v1.12.25 `313e32fb` |
 | 2026-12-04 22:40 +0800 | `runs/20261204-2240-issue23-production-approved-required-210.md` | #23 production 无批准集合拒绝迁移写入（PR #38）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/38 · v1.12.24 `5f405d85` |
 | 2026-12-04 21:36 +0800 | `runs/20261204-2136-issue21-accept210-readiness-210.md` | #21 accept210 回执固化 deployment-readiness（PR #37）+ 210 升版验收 | pass | https://github.com/louie28lee/REPBOM/pull/37 · v1.12.23 `346b23b3` |
