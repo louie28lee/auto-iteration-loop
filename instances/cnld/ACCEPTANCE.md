@@ -19,6 +19,16 @@ REPBOM_BASE_URL=http://172.17.15.210:5173 python3 backend/scripts/smoke_zpp39a_r
 
 通过条件：`delivery_ready`，逐行 id 原样回传，工序 `0010` / `0020`。不含 SAP 联调。
 
+## 业务冒烟（案例 #53 打印套表每日上限）
+
+来源：`runs/20261205-1002-issue53-invoice-daily-qty-210.md` · REPBOM PR #54。
+
+```text
+REPBOM_BASE_URL=http://172.17.15.210:5173 python3 backend/scripts/smoke_invoice_assistant_daily_qty.py
+```
+
+通过条件：同数据 `row-assignments`，启用时出现换日（≥2 个业务日），停用时不换日。
+
 ## 签收
 
 来源：`runs/20261204-1725-issue26-accept210-pr-binding-210.md`（PR #34）· `runs/20261204-2136-issue21-accept210-readiness-210.md`（PR #37）。
