@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-05 14:20 +0800 | `runs/20261205-1420-issue45-werks-rules-material-210.md` | #45 第九片 规则/物料查询缺省工厂读实例配置（PR #60） | pass | https://github.com/louie28lee/REPBOM/pull/60 · v1.12.39 `fbc69be1` |
 | 2026-12-05 13:13 +0800 | `runs/20261205-1313-issue45-default-werks-bom-md04-210.md` | #45 第八片 BOM 写回/MD04 默认工厂读实例配置（PR #59） | pass | https://github.com/louie28lee/REPBOM/pull/59 · v1.12.38 `e0dfd893` |
 | 2026-12-05 12:12 +0800 | `runs/20261205-1212-issue45-bom-cs03-instance-objects-210.md` | #45 第七片 BOM 通道 CS03/ZFI006 读实例对象表（PR #57） | pass | https://github.com/louie28lee/REPBOM/pull/57 · v1.12.37 `6ec2eda9` |
 | 2026-12-05 11:08 +0800 | `runs/20261205-1108-issue45-zpp15-app15-210.md` | #45 第六片 ZPP15/APP15 实例对象（PR #55） | pass | https://github.com/louie28lee/REPBOM/pull/55 · v1.12.36 `d2bf6a76` |
