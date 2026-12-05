@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-05 22:55 +0800 | `runs/20261205-2255-issue45-frontend-plant-views-210.md` | #45 第十七片 四页工厂读 instance-boundary（PR #69） | pass | https://github.com/louie28lee/REPBOM/pull/69 · v1.12.47 `3a1e4375` |
 | 2026-12-05 21:51 +0800 | `runs/20261205-2151-issue45-frontend-default-werks-210.md` | #45 第十六片 前端默认工厂与 ZPP39A 事务（PR #68） | pass | https://github.com/louie28lee/REPBOM/pull/68 · v1.12.46 `073c1268` |
 | 2026-12-05 20:45 +0800 | `runs/20261205-2045-issue45-org-legal-mcp-210.md` | #45 第十五片 组织法定全称与 MCP 探针主工厂（PR #67） | pass | https://github.com/louie28lee/REPBOM/pull/67 · v1.12.45 `07a2469b` |
 | 2026-12-05 19:42 +0800 | `runs/20261205-1942-issue45-wms-mcp-company-210.md` | #45 第十四片 WMS 回退/MCP 探针/考勤标题公司名（PR #66） | pass | https://github.com/louie28lee/REPBOM/pull/66 · v1.12.44 `3291e115` |
