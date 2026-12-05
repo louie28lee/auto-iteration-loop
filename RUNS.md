@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-06 07:32 +0800 | `runs/20261206-0732-issue45-lida-sm-company-routing-smoke-210.md` | #45 第二十五片 lida_sm company_name 与 routing_title 冒烟（PR #77） | pass | https://github.com/louie28lee/REPBOM/pull/77 · v1.12.55 `4ea891fc` |
 | 2026-12-06 06:26 +0800 | `runs/20261206-0626-issue45-mail-domain-matnr-region-210.md` | #45 第二十四片 company_mail_domain / repall6d3 邮域 / MCP plant JSON（PR #76） | pass | https://github.com/louie28lee/REPBOM/pull/76 · v1.12.54 `c7e6b51f` |
 | 2026-12-06 05:25 +0800 | `runs/20261206-0525-issue45-mcp-plant-regions-djl-210.md` | #45 第二十三片 plant_regions / DJL 探针相对路径（PR #75） | pass | https://github.com/louie28lee/REPBOM/pull/75 · v1.12.53 `f2261fbd` |
 | 2026-12-06 04:20 +0800 | `runs/20261206-0420-issue45-whitelist-probe-sap-stock-aion-210.md` | #45 第二十二片 白名单探针/SAP 实体仓/埃安预示读实例配置（PR #74） | pass | https://github.com/louie28lee/REPBOM/pull/74 · v1.12.52 `56abd138` |
