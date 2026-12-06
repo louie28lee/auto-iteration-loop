@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-06 22:28 +0800 | `runs/20261206-2228-issue45-mcp-nodes-central-log-210.md` | #45 第三十八片 nodes.json 中央日志目录与 mcp-probe-defaults（PR #90） | pass | https://github.com/louie28lee/REPBOM/pull/90 · v1.12.69 `02f142f8` |
 | 2026-12-06 21:28 +0800 | `runs/20261206-2128-issue45-mcp-probe-path-defaults-210.md` | #45 第三十七片 MCP 探针缺省路径与 mcp-probe-defaults API（PR #89） | pass | https://github.com/louie28lee/REPBOM/pull/89 · v1.12.68 `61dd1d25` |
 | 2026-12-06 20:21 +0800 | `runs/20261206-2021-issue45-aion-plant-stock-defaults-210.md` | #45 第三十六片 埃安 plant-stock-defaults 与 default_werks 同源 | pass | https://github.com/louie28lee/REPBOM/pull/88 · v1.12.67 `319322e9` |
 | 2026-12-06 19:15 +0800 | `runs/20261206-1915-issue45-aion-plant-stock-defaults-210.md` | #45 第三十六片 埃安 plant-stock-defaults 与 default_werks 同源 | fail | 本机无 210 路由；PR #88 待续验 |
