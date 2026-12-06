@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-06 17:10 +0800 | `runs/20261206-1710-issue45-aion-calc-columns-210.md` | #45 第三十四片 埃安预示运算列默认读 company_name（PR #86） | pass | https://github.com/louie28lee/REPBOM/pull/86 · v1.12.65 `223384e5` |
 | 2026-12-06 16:02 +0800 | `runs/20261206-1602-issue45-aion-forecast-extra-column-210.md` | #45 第三十三片 埃安预示附加列默认读 company_name（PR #85） | pass | https://github.com/louie28lee/REPBOM/pull/85 · v1.12.64 `d3484104` |
 | 2026-12-06 14:54 +0800 | `runs/20261206-1454-issue45-routing-fb-rules-ui-210.md` | #45 第三十二片 前后道规则 ui-defaults 与实例 SAP 事务配置（PR #84） | pass | https://github.com/louie28lee/REPBOM/pull/84 · v1.12.62 `ec5fffc2` |
 | 2026-12-06 13:53 +0800 | `runs/20261206-1353-issue45-lida-supermarket-display-210.md` | #45 第三十一片 力达超市展示名读 company_name（PR #83） | pass | https://github.com/louie28lee/REPBOM/pull/83 · v1.12.61 `b7098e2d` |
