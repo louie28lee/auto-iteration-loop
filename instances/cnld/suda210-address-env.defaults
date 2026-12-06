@@ -6,3 +6,5 @@ SUDA_AI_BASE_URL=http://172.17.0.29:11434
 # OnlyOffice Document Server（#44 第四片 PR #96；210 槽须显式配置 URL，勿依赖已移除的代码默认）
 ONLYOFFICE_DOCUMENT_SERVER_URL=http://172.17.15.253:8080
 ONLYOFFICE_SERVER_URL=http://172.17.15.253:8080
+# WMS32 HTTP 库存/标签接口（#44 第五片 PR #97；210 槽须显式配置，勿依赖已移除的代码默认）
+WMS32_BASE_URL=http://192.168.27.32:51800
