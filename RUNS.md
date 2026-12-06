@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-07 00:34 +0800 | `runs/20261207-0034-issue45-attendance-report-site-labels-210.md` | #45 第四十片 考勤标题地区/厂区标签 report-defaults 读实例配置（PR #92） | pass | https://github.com/louie28lee/REPBOM/pull/92 · v1.12.71 `f813346f` |
 | 2026-12-06 23:30 +0800 | `runs/20261206-2330-issue45-attendance-confirmation-title-210.md` | #45 第三十九片 考勤确认 report-title-template 与导出标题同源（PR #91） | pass | https://github.com/louie28lee/REPBOM/pull/91 · v1.12.70 `fbb2a392` |
 | 2026-12-06 22:28 +0800 | `runs/20261206-2228-issue45-mcp-nodes-central-log-210.md` | #45 第三十八片 nodes.json 中央日志目录与 mcp-probe-defaults（PR #90） | pass | https://github.com/louie28lee/REPBOM/pull/90 · v1.12.69 `02f142f8` |
 | 2026-12-06 21:28 +0800 | `runs/20261206-2128-issue45-mcp-probe-path-defaults-210.md` | #45 第三十七片 MCP 探针缺省路径与 mcp-probe-defaults API（PR #89） | pass | https://github.com/louie28lee/REPBOM/pull/89 · v1.12.68 `61dd1d25` |
