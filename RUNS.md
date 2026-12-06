@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-07 04:45 +0800 | `runs/20261207-0445-issue44-onlyoffice-connect-env-210.md` | #44 第四片 OnlyOffice connect-defaults 只读 API（PR #96） | pass | https://github.com/louie28lee/REPBOM/pull/96 · `83d21ab6` |
 | 2026-12-07 03:45 +0800 | `runs/20261207-0345-issue44-sap-gateway-connect-env-210.md` | #44 第三片 SAP Gateway connect-defaults 只读 API（PR #95） | pass | https://github.com/louie28lee/REPBOM/pull/95 · `6639028a` |
 | 2026-12-07 02:45 +0800 | `runs/20261207-0245-issue44-suda-ai-connect-env-210.md` | #44 第二片 速达 AI SUDA_AI_BASE_URL 与 suda-ai-connect-defaults（PR #94） | pass | https://github.com/louie28lee/REPBOM/pull/94 · `67078dca` |
 | 2026-12-07 01:45 +0800 | `runs/20261207-0145-issue44-hikvision-connect-env-210.md` | #44 首片 海康 HIKVISION_BASE_URL 环境变量与 connect-defaults（PR #93） | pass | https://github.com/louie28lee/REPBOM/pull/93 · v1.12.72 `96825b2e` |
