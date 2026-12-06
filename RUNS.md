@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-06 13:53 +0800 | `runs/20261206-1353-issue45-lida-supermarket-display-210.md` | #45 第三十一片 力达超市展示名读 company_name（PR #83） | pass | https://github.com/louie28lee/REPBOM/pull/83 · v1.12.61 `b7098e2d` |
 | 2026-12-06 12:49 +0800 | `runs/20261206-1249-issue45-suda-md04-mrp-area-210.md` | #45 第三十片 MD04 MRP 范围展示文案读 company_name（PR #82） | pass | https://github.com/louie28lee/REPBOM/pull/82 · v1.12.60 `33a938f2` |
 | 2026-12-06 11:44 +0800 | `runs/20261206-1144-issue45-attendance-report-title-210.md` | #45 第二十九片 考勤导出标题读 company_name（PR #81） | pass | https://github.com/louie28lee/REPBOM/pull/81 · v1.12.59 `afb54ec5` |
 | 2026-12-06 10:42 +0800 | `runs/20261206-1042-issue45-process-prepare-kanban-company-210.md` | #45 第二十八片 工艺编制看板 BOM 表名读 company_name（PR #80） | pass | https://github.com/louie28lee/REPBOM/pull/80 · v1.12.58 `fa887172` |
