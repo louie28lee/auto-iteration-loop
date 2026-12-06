@@ -3,3 +3,6 @@
 HIKVISION_BASE_URL=https://172.16.47.253
 # 速达 AI / Ollama（#44 第二片；210 槽 prod.env 须显式配置，勿依赖已移除的代码默认）
 SUDA_AI_BASE_URL=http://172.17.0.29:11434
+# OnlyOffice Document Server（#44 第四片 PR #96；210 槽须显式配置 URL，勿依赖已移除的代码默认）
+ONLYOFFICE_DOCUMENT_SERVER_URL=http://172.17.15.253:8080
+ONLYOFFICE_SERVER_URL=http://172.17.15.253:8080
