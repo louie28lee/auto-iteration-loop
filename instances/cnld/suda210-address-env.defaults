@@ -1,3 +1,5 @@
 # suda210 验收主槽 prod.env 地址补全（#44，2026-12-07）
 # 路径：/home/suda/repbom/shared/config/prod.env → deploy1 灌入 Docker
 HIKVISION_BASE_URL=https://172.16.47.253
+# 速达 AI / Ollama（#44 第二片；210 槽 prod.env 须显式配置，勿依赖已移除的代码默认）
+SUDA_AI_BASE_URL=http://172.17.0.29:11434
