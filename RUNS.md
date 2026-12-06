@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-06 19:15 +0800 | `runs/20261206-1915-issue45-aion-plant-stock-defaults-210.md` | #45 第三十六片 埃安 plant-stock-defaults 与 default_werks 同源 | fail | 本机无 210 路由；PR #88 待续验 |
 | 2026-12-06 18:12 +0800 | `runs/20261206-1812-issue45-aion-filepattern-djl-ay7-210.md` | #45 第三十五片 埃安文件名片段冒烟与 DJL AY7 探针（PR #87） | pass | https://github.com/louie28lee/REPBOM/pull/87 · v1.12.66 `113f7fc8` |
 | 2026-12-06 17:10 +0800 | `runs/20261206-1710-issue45-aion-calc-columns-210.md` | #45 第三十四片 埃安预示运算列默认读 company_name（PR #86） | pass | https://github.com/louie28lee/REPBOM/pull/86 · v1.12.65 `223384e5` |
 | 2026-12-06 16:02 +0800 | `runs/20261206-1602-issue45-aion-forecast-extra-column-210.md` | #45 第三十三片 埃安预示附加列默认读 company_name（PR #85） | pass | https://github.com/louie28lee/REPBOM/pull/85 · v1.12.64 `d3484104` |
