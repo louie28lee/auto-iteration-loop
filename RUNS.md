@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-06 10:42 +0800 | `runs/20261206-1042-issue45-process-prepare-kanban-company-210.md` | #45 第二十八片 工艺编制看板 BOM 表名读 company_name（PR #80） | pass | https://github.com/louie28lee/REPBOM/pull/80 · v1.12.58 `fa887172` |
 | 2026-12-06 09:38 +0800 | `runs/20261206-0938-issue45-chuneng-hongyan-supplier-210.md` | #45 第二十七片 楚能红岩标签 supplier_name 读 organization_legal_name（PR #79） | pass | https://github.com/louie28lee/REPBOM/pull/79 · v1.12.57 `5278d27d` |
 | 2026-12-06 08:35 +0800 | `runs/20261206-0835-issue45-suda-ai-policy-instance-210.md` | #45 第二十六片 suda_ai 政策门 instance_code 与缺料邮域脚本（PR #78） | pass | https://github.com/louie28lee/REPBOM/pull/78 · v1.12.56 `01b2e455` |
 | 2026-12-06 07:32 +0800 | `runs/20261206-0732-issue45-lida-sm-company-routing-smoke-210.md` | #45 第二十五片 lida_sm company_name 与 routing_title 冒烟（PR #77） | pass | https://github.com/louie28lee/REPBOM/pull/77 · v1.12.55 `4ea891fc` |
