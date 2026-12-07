@@ -4,7 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
-| 2026-12-08 07:30 +0800 | `runs/20261208-0730-consolidation-runs-playbook-wiki.md` | 整理轮：12/07 整理后 6 工作轮 + 合入未合并 PR #4 基线 | n/a | 本 PR |
+| 2026-12-08 07:30 +0800 | `runs/20261208-0730-consolidation-runs-playbook-wiki.md` | 整理轮：12/07 整理后 6 工作轮 + 合入未合并 PR #4 基线 | n/a | https://github.com/louie28lee/auto-iteration-loop/pull/5 |
 | 2026-12-08 06:23 +0800 | `runs/20261208-0623-issue44-sudacore-bridge-connect-env-210.md` | #44 第二十六片 sudacore CIFS 桥去 lidaserver shell 默认与 210 只读验收 | pass | https://github.com/louie28lee/REPBOM/pull/119 · v1.12.97 `b508cbf6` |
 | 2026-12-08 05:10 +0800 | `runs/20261208-0510-issue44-suda-md04-les3-connect-env-210.md` | #44 第二十五片 SudaMd04 les3 SSH 去活代码默认与 210 只读验收 | pass | https://github.com/louie28lee/REPBOM/pull/118 · v1.12.96 `8b1b350c` |
 | 2026-12-08 04:10 +0800 | `runs/20261208-0410-issue44-monitoring-compose-connect-env-210.md` | #44 第二十四片 监控 Compose Grafana/Alertmanager 去 pmm19 默认与 210 只读验收 | pass | https://github.com/louie28lee/REPBOM/pull/117 · v1.12.95 `ddfd8eb3` |

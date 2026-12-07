@@ -4,7 +4,7 @@
 |---|---|
 | 选题 | 整理轮：12/07 整理后 6 工作轮 · 合入 PR #4 基线 · PLAYBOOK/PITFALLS/Wiki/CASES |
 | 意义 | 距 `runs/20261207-2343` 已满 6 轮 #44；12/07 整理 PR #4 长期未合会导致做法与 runs 指针对不齐 |
-| PR | （本仓 PR，创建后补链） |
+| PR | https://github.com/louie28lee/auto-iteration-loop/pull/5 |
 | 210.5173 | n/a |
 | 证据 | 对照 `runs/20261208-0055` 至 `0623`；未改 REPBOM |
 | 新坑 | 实例 `PITFALLS` +1（槽上 connect env）；通用 `artifact_id` 出处补 `0623` |
@@ -47,7 +47,7 @@ SAP 腿仍卡 `docs/receipts/20261204-zpp39a-sap-210-route-evidence.md`；下一
 slug: consolidation-runs-playbook-wiki-20261208
 topic: 整理轮：6 工作轮 + 合入 PR #4 基线，核对 PLAYBOOK/PITFALLS 与 Wiki
 meaning: 对齐 runs 指针与冷启动 Wiki，防止未合并整理散落
-pr: none
+pr: https://github.com/louie28lee/auto-iteration-loop/pull/5
 acceptance_210_5173: n/a
 evidence: docs/WIKI-HOME.md §4; CASES #44 PR119; RUNS 0055-0623
 pitfalls_added: 槽上 connect env 未配置（实例坑）
