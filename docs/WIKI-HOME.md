@@ -1,0 +1,67 @@
+# 共用 Wiki 首页（过渡形态）
+
+维护：整理轮 · 范围与验收见 [issue #2](https://github.com/louie28lee/auto-iteration-loop/issues/2)。撤销条件：跨 Agent 秒级依赖快照建成且在真实任务中被读用（主轴 v2.13 §0.6）。
+
+不内嵌 CNLD 凭据与业务数据（资产界线 v1.9.3）。出处纪律：每条可核对；过期标「撤销：理由 + 证据」。
+
+---
+
+## 1. 关键依赖（冷启动须知）
+
+| 依赖 | 当前成立事实 | 出处 |
+|---|---|---|
+| 循环方法仓 | `louie28lee/auto-iteration-loop`：`LOOP.md` / `PLAYBOOK.md` / `PITFALLS.md` | 仓根 README |
+| 业务代码仓（CNLD 绑定） | `louie28lee/REPBOM`；Mac 工作区 env `REPBOM_REPO` | `instances/cnld/README.md` |
+| 现行部署实例 | `instances/cnld/`（节点、验收槽、案例卡点） | 主轴 v1.9.3 · `runs/20261205-0034-dreaming-asset-boundary.md` |
+| 工作轮执行器节点 | **Mac mini**（`shuda-macmini`）；LaunchAgent 3600s；**IT01 禁止**自动 Loop | `instances/cnld/NODES.md` · `runs/20261204-1410-node-before-design-mac-executor.md` |
+| 整理轮执行面 | **云端 Grok Build**（无内网 210）；只做本仓文档/对照，不冒充 210 已验 | `instances/cnld/NODES.md` §1 · `LOOP.md` 整理轮 |
+| 验收槽（循环终点，非生产） | `http://172.17.15.210:5173`；字段名 `acceptance_210_5173` | `instances/cnld/ACCEPTANCE.md` |
+| 部署与签收脚本 | REPBOM `scripts/internal-deploy-210.js`（`deploy1` / `accept210`） | `instances/cnld/ACCEPTANCE.md` · PR #34 |
+| 制品身份 | 运行只认包 manifest `source_sha`；签收 `artifact_id` 须与槽上 `artifact-manifest.json` 一致 | `PLAYBOOK.md` C1/C4 · `runs/20261208-0623` |
+| 210 槽连接 env | 去内网硬编码后，片级 env 须在 `prod.env` / `instances/cnld/suda210-address-env.defaults` 显式配置 | `instances/cnld/PITFALLS.md` · `runs/20261208-0623` |
+| Cursor 执行密钥 | 存量 `CURSOR_API_KEY` 落盘 Mac mini `~/.config/cursor/cli.env`；**不新建、不入库** | `instances/cnld/NODES.md` §2 |
+| GitHub 一致性 | PR 合并状态 + 验收槽 `build-info` 回读；Draft ≠ 已部署 | `PITFALLS.md` · `runs/20261204-1405-issue28-210-routing-preview-smoke.md` |
+| 队列闸 | 连续 3 轮纯交付工具后须回到开放业务案例，或写明 #28 式外部证据卡点三件事 | `LOOP.md` · `instances/cnld/CASES.md` |
+| 整理轮节奏 | 距上一轮选题以「整理轮」开头的记录满 **6** 个工作轮插一轮（主理人 2026-12-07，N=6） | `LOOP.md` 整理轮 · 主轴 v2.13 §4 |
+
+---
+
+## 2. 进化阶梯（主轴 §6 / §8 位置摘要）
+
+> Vault 全文不在本仓；无直接证据处写「无证据」，不写「未做」。
+
+| 阶 / 能力 | 位置判断 | 证据 |
+|---|---|---|
+| 自动迭代循环跑通 | **已建立**：选题→验证→`runs/` 回写；Mac mini 小时触发 | `RUNS.md` 2026-12-04 起连续记录 · `runs/20261204-1155-activate-stock-enable-loop.md` |
+| 验收槽全自动（含合并） | **CNLD 常态**：业务片 + `accept210 --accept-pr` + `gh pr merge`；整理轮 **n/a** | `instances/cnld/ACCEPTANCE.md` · #45/#44 工作轮样本 `runs/20261207-2055` |
+| 生产写入门禁可核对 | **只读暴露 + 签收固化**；上生产仍人授权 | PR #40/#46 · `runs/20261205-0048` · `runs/20261205-0200` |
+| 共用 Wiki / 跨 Agent 冷启动 | **过渡形态**：本文件 + issue #2；尚未有秒级依赖服务 | issue #2 主理人决定 2026-12-07 |
+| 业务由 Agent 闭环（终态 §5） | **部分**：#45 实例边界、#44 已至第二十六片（PR #119）；#28 SAP 腿卡外部路由 | `instances/cnld/CASES.md` · `runs/20261208-0623` |
+| 主轴 §8 更高阶（未列细项） | **无证据**（本仓未引用 Vault 逐步验收表） | — |
+
+---
+
+## 3. 本轮整理摘要（2026-12-07）
+
+对照上一轮整理轮 `runs/20261205-0034`（08:20 合入）之后约 **59** 条工作轮记录（`20261205-0750` → `20261207-2055`）：
+
+- **选题类**：以 #45 实例边界、#44 连接 env 片、#53 打印套表为主；每片含 210 业务/边界冒烟，**不属于** 12/04 连续签收门禁式交付工具线。
+- **#28**：SAP 腿仍卡获准 S4D/300→210 只读预览路由；各轮队列段已复述，无需重复造通道。
+- **重复记录**：PR #88 有 `1915`（fail·无路由）与 `2021`（pass·Mac mini 续跑）一对，保留双路径作证据。
+- **新通用坑**：同轮多次 deploy/打包后 `accept210` 须用与槽 manifest 一致的 `artifact_id`（已入 `PITFALLS.md` / `PLAYBOOK.md` C4）。
+
+详情：`runs/20261207-2343-consolidation-runs-playbook-wiki.md`。
+
+---
+
+## 4. 本轮整理摘要（2026-12-08）
+
+距 `runs/20261207-2343` 满 **6** 工作轮（#44 PR #114–#119，`0055` → `0623`）：
+
+- **合入基线**：原未合并 [PR #4](https://github.com/louie28lee/auto-iteration-loop/pull/4)（12/07 整理）与本仓 main 冲突已解；`docs/WIKI-HOME.md`、通用/实例坑与 `CASES #45/#44/#53` 一并落地。
+- **#44**：第二十至二十六片均在 210 验 connect-defaults + ZPP39A 回归；余量见 `runs/20261208-0623`。
+- **#28**：仍卡 SAP 只读预览路由证据；六轮队列段均已复述卡点。
+- **RUNS 对齐**：补全 `0308`/`0200`/`0055` 详情文件指针；`2202` 与 `2343` 时间序保留。
+- **PLAYBOOK/PITFALLS**：C4 与 `artifact_id` 坑补 `0623` 重打签收 tgz；实例坑补槽上 env 配置。
+
+详情：`runs/20261208-0730-consolidation-runs-playbook-wiki.md`。

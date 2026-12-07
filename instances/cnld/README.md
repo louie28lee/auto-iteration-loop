@@ -2,7 +2,7 @@
 
 本目录只放 **CNLD 这一次部署** 的事实：系统、节点、验收槽、进行中的案例。方法、判据、流程在仓根 `LOOP.md` / `PLAYBOOK.md` / `PITFALLS.md`。
 
-界线来源：主轴 v1.9.3（2026-12-04 15:06）——代码与模式不内嵌本实例的数据与凭据；CNLD 是这些模式的一个部署实例。整理轮：`runs/20261205-0034-dreaming-asset-boundary.md`。
+界线来源：主轴 v1.9.3（2026-12-04 15:06）——代码与模式不内嵌本实例的数据与凭据；CNLD 是这些模式的一个部署实例。整理轮：`runs/20261205-0034-dreaming-asset-boundary.md` · `runs/20261207-2343-consolidation-runs-playbook-wiki.md`。
 
 | 文件 | 内容 |
 |---|---|

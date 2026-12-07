@@ -14,6 +14,7 @@ Grok Build 承载的最小可用自动迭代循环：选题 → 看现状 → �
 | `RUNS.md` | 运行记录指针 |
 | `runs/` | 每轮详情 |
 | `executor/` | 执行器（无窗口；跑在实例节点图允许的工人上） |
+| `docs/WIKI-HOME.md` | 共用 Wiki 首页（整理轮维护 · [issue #2](https://github.com/louie28lee/auto-iteration-loop/issues/2)） |
 
 ## 密钥
 
