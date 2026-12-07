@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-07 19:48 +0800 | `runs/20261207-1948-issue44-flow-calib-connect-env-210.md` | #44 第十八片 calib-feature-lag API 基址去内网默认与 210 只读验收（PR #111） | pass | https://github.com/louie28lee/REPBOM/pull/111 · `3b434c32` |
 | 2026-12-07 18:45 +0800 | `runs/20261207-1845-issue44-vault-fetch-connect-env-210.md` | #44 第十七片 VAULT_FETCH_HOST 去内网默认与 210 只读验收（PR #110） | pass | https://github.com/louie28lee/REPBOM/pull/110 · `2140b159` |
 | 2026-12-07 17:38 +0800 | `runs/20261207-1738-issue44-site-lan-connect-env-210.md` | #44 第十六片 SITE_LAN_HOST 去内网占位与 210 只读验收（PR #109） | pass | https://github.com/louie28lee/REPBOM/pull/109 · `cc6e6662` |
 | 2026-12-07 16:34 +0800 | `runs/20261207-1634-issue44-oa-semantic-connect-env-210.md` | #44 第十五片 OA / 语义种子跳板只读 API 与 210 冒烟（PR #108） | pass | https://github.com/louie28lee/REPBOM/pull/108 · `c56169ea` |
