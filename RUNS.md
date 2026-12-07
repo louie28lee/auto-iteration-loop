@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-08 02:00 +0800 | `runs/20261208-0200-issue44-zwcad-connect-env-210.md` | #44 第二十二片 ZWCAD 插件 API 基址去内网默认与 210 只读验收 | pass | https://github.com/louie28lee/REPBOM/pull/115 · `591ec0ad` |
 | 2026-12-08 00:55 +0800 | `runs/20261208-0055-issue44-aux-postgres-connect-env-210.md` | #44 第二十一片 backend-vben/performance-ui Postgres 去内网默认与 210 只读验收 | pass | https://github.com/louie28lee/REPBOM/pull/114 · `763a7deb` |
 | 2026-12-07 23:43 +0800 | `runs/20261207-2343-consolidation-runs-playbook-wiki.md` | 整理轮：59 工作轮核对 PLAYBOOK/PITFALLS/CASES + Wiki | n/a | https://github.com/louie28lee/auto-iteration-loop/pull/4 |
 | 2026-12-07 20:55 +0800 | `runs/20261207-2055-issue44-frontend-debug-connect-env-210.md` | #44 第十九片 前端调试页连接去内网默认与 210 只读验收 API | pass | https://github.com/louie28lee/REPBOM/pull/112 · `70406aa3` |
