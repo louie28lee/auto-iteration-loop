@@ -10,3 +10,5 @@ ONLYOFFICE_SERVER_URL=http://172.17.15.253:8080
 WMS32_BASE_URL=http://192.168.27.32:51800
 # CORS（#44 第六片 PR #98；210 槽须显式配置，勿依赖已移除的代码内网默认）
 ALLOWED_ORIGINS=http://localhost:5173,http://127.0.0.1:5173,http://172.17.15.210:5173,http://localhost:8000,http://127.0.0.1:8000,http://172.17.15.253:8080
+# MinIO S3（#44 第七片 PR #99；210 槽须显式配置，勿依赖已移除的代码默认）
+MINIO_ENDPOINT=172.17.15.253:9002

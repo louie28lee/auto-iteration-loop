@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-07 08:02 +0800 | `runs/20261207-0802-issue44-minio-connect-env-210.md` | #44 第七片 MinIO 端点去内网默认与只读验收 API（PR #99） | pass | https://github.com/louie28lee/REPBOM/pull/99 · `ff2b86b2` |
 | 2026-12-07 06:57 +0800 | `runs/20261207-0657-issue44-cors-allowed-origins-210.md` | #44 第六片 ALLOWED_ORIGINS 去内网 CORS 默认与只读验收 API（PR #98） | pass | https://github.com/louie28lee/REPBOM/pull/98 · `a7bec1bb` |
 | 2026-12-07 05:50 +0800 | `runs/20261207-0550-issue44-wms32-connect-env-210.md` | #44 第五片 WMS32 connect-defaults 只读 API（PR #97） | pass | https://github.com/louie28lee/REPBOM/pull/97 · `b579fffa` |
 | 2026-12-07 04:45 +0800 | `runs/20261207-0445-issue44-onlyoffice-connect-env-210.md` | #44 第四片 OnlyOffice connect-defaults 只读 API（PR #96） | pass | https://github.com/louie28lee/REPBOM/pull/96 · `83d21ab6` |
