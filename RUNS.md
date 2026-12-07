@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-07 12:20 +0800 | `runs/20261207-1220-issue44-huawang-edge-connect-env-210.md` | #44 第十一片华望共享盘 HUAWANG_SHARE_HOST 去内网默认与 210 只读验收 API（PR #103） | pass | https://github.com/louie28lee/REPBOM/pull/103 · `a3f39b99` |
 | 2026-12-07 11:15 +0800 | `runs/20261207-1115-issue44-android-debug-connect-env-210.md` | #44 第十片安卓调试平板 IP 去内网默认与 210 只读验收 API（PR #102） | pass | https://github.com/louie28lee/REPBOM/pull/102 · `2ac2592e` |
 | 2026-12-07 10:08 +0800 | `runs/20261207-1008-issue44-ie-kernel-connect-env-210.md` | #44 第九片 IE CAD 内核去内网默认与只读验收 API（PR #101） | pass | https://github.com/louie28lee/REPBOM/pull/101 · `470b93e5` |
 | 2026-12-07 09:04 +0800 | `runs/20261207-0904-issue44-mes-connect-env-210.md` | #44 第八片 MES_DB_HOST 去内网默认与只读验收 API（PR #100） | pass | https://github.com/louie28lee/REPBOM/pull/100 · `2281631b` |
