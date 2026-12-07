@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-07 15:29 +0800 | `runs/20261207-1529-issue44-ldzjk-connect-env-210.md` | #44 第十四片 LDZJK DB_SERVER/NAME ldzjk-connect-defaults 只读 API 与 210 冒烟（PR #107） | pass | https://github.com/louie28lee/REPBOM/pull/107 · `32577e33` |
 | 2026-12-07 14:30 +0800 | `runs/20261207-1430-issue44-plm-connect-env-210.md` | #44 第十三片 PLM_DB_* plm-connect-defaults 只读 API 与 210 冒烟（PR #105） | pass | https://github.com/louie28lee/REPBOM/pull/105 · `156b65c0` |
 | 2026-12-07 13:25 +0800 | `runs/20261207-1325-issue44-deploy-node-connect-env-210.md` | #44 第十二片 SUDA_ACCEPT_HOST/SUDA_PROD_HOST 去内网默认与 210 只读验收 API（PR #104） | pass | https://github.com/louie28lee/REPBOM/pull/104 · `35def60f` |
 | 2026-12-07 12:20 +0800 | `runs/20261207-1220-issue44-huawang-edge-connect-env-210.md` | #44 第十一片华望共享盘 HUAWANG_SHARE_HOST 去内网默认与 210 只读验收 API（PR #103） | pass | https://github.com/louie28lee/REPBOM/pull/103 · `a3f39b99` |
