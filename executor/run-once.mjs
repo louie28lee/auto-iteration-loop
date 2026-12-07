@@ -21,6 +21,19 @@ const REPBOM = process.env.REPBOM_REPO || "E:\\VSCODE\\REPBOM";
 const INSTANCE = process.env.LOOP_INSTANCE || "cnld";
 const MODEL = process.env.LOOP_MODEL || "composer-2.5";
 const DRY = process.argv.includes("--dry-run");
+// 主理人 2026-12-07 定 N=6（主轴 v2.13 §4）；改值须主理人再定
+const DREAM_EVERY = 6;
+
+function workRoundsSinceDreaming(runsPtr) {
+  const files = new Set();
+  for (const line of runsPtr.split(/\r?\n/)) {
+    if (!/^\|\s*20\d{2}-/.test(line)) continue;
+    const cols = line.split("|").map((s) => s.trim());
+    if ((cols[3] || "").startsWith("整理轮")) break;
+    if (cols[2]) files.add(cols[2]);
+  }
+  return files.size;
+}
 
 function gmt8Stamp() {
   const d = new Date(Date.now() + 8 * 3600 * 1000);
@@ -49,8 +62,21 @@ async function readInstance(instance) {
   return parts.join("\n\n");
 }
 
+function roundModeText(sinceDream) {
+  if (sinceDream >= DREAM_EVERY) {
+    return `距上一轮整理轮已有 ${sinceDream} 个工作轮（阈值 ${DREAM_EVERY}）。**本轮 = 整理轮**，不做下方「本轮任务」的工作轮步骤 1、4、5：
+- 按 LOOP「整理轮」：重读 runs/，逐条核对 PLAYBOOK、PITFALLS，补出处或标撤销
+- 维护共用 Wiki（本仓 issue #2：关键依赖与进化阶梯，带出处）
+- 改动走本仓分支与 PR；run-record 的 topic 必须以「整理轮」开头，acceptance_210_5173 写 n/a`;
+  }
+  return `距上一轮整理轮 ${sinceDream} 个工作轮（阈值 ${DREAM_EVERY}）。本轮 = 工作轮。`;
+}
+
 async function buildPrompt(loopText, playbook, pitfalls, runsPtr, instanceText) {
   return `你是「自动迭代循环」本轮执行器（Grok Build / Cursor SDK 本地）。
+
+# 本轮轮次
+${roundModeText(workRoundsSinceDreaming(runsPtr))}
 
 # 硬边界
 - 不写生产、不写源业务系统、不改镜像库结构。现行实例的具体禁写以实例 README 为准
@@ -170,6 +196,7 @@ async function main() {
   console.log(`[loop] instance=${INSTANCE}`);
   console.log(`[loop] repbom=${REPBOM}`);
   console.log(`[loop] dry=${DRY}`);
+  console.log(`[loop] since_dreaming=${workRoundsSinceDreaming(runsPtr)} every=${DREAM_EVERY}`);
 
   if (DRY) {
     const record = {
