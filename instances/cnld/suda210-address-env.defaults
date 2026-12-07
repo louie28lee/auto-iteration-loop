@@ -22,3 +22,5 @@ HUAWANG_SHARE_HOST=172.17.15.208
 HUAWANG_SHARE_MOUNT=/mnt/huawang
 # 语义种子 SSH 跳板（#44 第十五片 PR #108；210 槽须显式配置，勿依赖已移除的代码默认）
 SEMANTIC_SEED_HOST=192.168.27.33
+# 站点局域网示例主机（#44 第十六片 PR #109；initdb/宿舍占位文案）
+SITE_LAN_HOST=192.168.1.100
