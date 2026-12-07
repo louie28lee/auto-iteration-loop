@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-08 04:10 +0800 | `runs/20261208-0410-issue44-monitoring-compose-connect-env-210.md` | #44 第二十四片 监控 Compose Grafana/Alertmanager 去 pmm19 默认与 210 只读验收 | pass | https://github.com/louie28lee/REPBOM/pull/117 · v1.12.95 `ddfd8eb3` |
 | 2026-12-07 22:02 +0800 | `runs/20261207-2202-issue44-status-page-connect-env-210.md` | #44 第二十片 StatusPage 去内网提示 + status-page-connect-defaults | pass | https://github.com/louie28lee/REPBOM/pull/113 · `71c5df09` |
 | 2026-12-07 20:55 +0800 | `runs/20261207-2055-issue44-frontend-debug-connect-env-210.md` | #44 第十九片 前端调试页连接去内网默认与 210 只读验收 API | pass | https://github.com/louie28lee/REPBOM/pull/112 · `70406aa3` |
 | 2026-12-07 19:48 +0800 | `runs/20261207-1948-issue44-flow-calib-connect-env-210.md` | #44 第十八片 calib-feature-lag API 基址去内网默认与 210 只读验收（PR #111） | pass | https://github.com/louie28lee/REPBOM/pull/111 · `3b434c32` |

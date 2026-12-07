@@ -18,7 +18,15 @@
 
 - 各轮引用的证据缺口：REPBOM `docs/receipts/20261202-zpp39a-sap-preview-id-contract.md`（`runs/20261204-1310-issue21-deployment-readiness-210.md` 记「仍无获准路由」）；16:18 轮另写 `docs/receipts/20261204-zpp39a-sap-210-route-evidence.md`（`runs/20261204-1618-issue26-accept210-zpp39a-210.md`）。
 - 解除：仓库里能核对到获准的 S4D/300→210 **只读**预览路由之后，用真实 BOM 对齐同一次预览的规则版本与逐行结果。
-- 未解除前：下一轮工作轮应回到本案例并复述本卡点，而不是再开一轮只加固交付工具的 PR。只写「不造案例」不算已经说明卡点。
+- 未解除前：工作轮应复述本卡点；可并行推进已登记 #44/#45 等业务片，不得用纯交付工具线占满队列。
+
+## 业务案例 #44（连接默认值去内网硬编码）
+
+| 项 | 事实 |
+|---|---|
+| Issue | https://github.com/louie28lee/REPBOM/issues/44 |
+| 最后一次 210 验收 | 2026-12-08 04:10 · `runs/20261208-0410-issue44-monitoring-compose-connect-env-210.md` · PR #117 · 第二十四片 |
+| 余量 | `node-canonical-hosts.snippet` 示例 IP、`suda_md04` `les3` 默认、监控 `prometheus.yml` 注释散点等 |
 
 ## 交付工具线（不是 #28 的业务推进）
 
