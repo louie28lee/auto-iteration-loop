@@ -24,3 +24,5 @@ HUAWANG_SHARE_MOUNT=/mnt/huawang
 SEMANTIC_SEED_HOST=192.168.27.33
 # 站点局域网示例主机（#44 第十六片 PR #109；initdb/宿舍占位文案）
 SITE_LAN_HOST=192.168.1.100
+# Vault Backlog SSH 拉回（#44 第十七片 PR #110）
+VAULT_FETCH_HOST=172.16.49.87
