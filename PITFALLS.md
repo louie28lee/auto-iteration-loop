@@ -7,7 +7,7 @@
 | 同一时间只推进一个案例（与并行 PR 规则冲突，交主理人选题） | 技术冲突不交主理人；独立分支叠加依赖、PR 声明依赖顺序 | [主轴 v1.1](https://github.com/louie28lee/REPBOM/issues/19#issuecomment-7372014180) · #19 | 2026-12-03 |
 | 把界面「只读」文案当权限根因 | 先核后端能否改，再核存储与依赖，最后看文案 | [PR #18](https://github.com/louie28lee/REPBOM/pull/18) · #19 | 2026-12-02 |
 | 为空会话凑验收 | 只认真实工作产生的证据；禁止数量型验收 | 主轴 v0.8 · #20 | 2026-12-03 |
-| 把开放 Draft PR 当已合并或已部署 | 以 GitHub 状态 + 验收槽身份回读为准 | 坑索引收集卡候选 | 2026-12-03 |
+| 把开放 Draft PR 当已合并或已部署 | 以 GitHub 状态 + 验收槽 identity（`build-info` / manifest）回读为准 | `runs/20261204-1405-issue28-210-routing-preview-smoke.md` · `runs/20261204-1154-issue28-pr30-210.md` | 2026-12-03 |
 | 迁移执行超出批准集合 | 批准精确到文件与校验和；只读预检先于授权；执行仅批准集合 | [#26](https://github.com/louie28lee/REPBOM/issues/26) · #18 | 2026-12-03 |
 | 不能无人值守写 GitHub 的通道充当循环飞轮 | 循环由能无人值守写仓的执行器承载 | [#19 启动验证](https://github.com/louie28lee/REPBOM/issues/19#issuecomment-7385005418) | 2026-12-04 |
 | 飞轮借用某个 Agent 的名字 | 名称按功能。宿主按实际执行端书写 | 主轴 v1.3 | 2026-12-04 |
@@ -23,3 +23,5 @@
 | 预测的卡点发生并被绕过，偏差仍写「无」 | 绕过本身就是偏差。技术预测连续命中时，另看选题是不是偏离了业务案例 | `runs/20261204-1725` 至 `runs/20261204-2342`（偏差均写无） | 2026-12-04 |
 | 执行器提示词的选题优先级和 LOOP 相反（提示词优先「结构优化」，LOOP 优先进行中业务案例） | 提示词选题句与 LOOP 一致，并注入当前实例的案例页。否则队列闸不会被执行器看见 | 整理轮对照 `executor/run-once.mjs`（`9b46c0b`）与 16:18–23:42 连续交付轮 · `runs/20261205-0034-dreaming-asset-boundary.md` | 2026-12-05 |
 | 业务案例已卡住，仍用「不造案例」连续改交付工具 | 连续 3 轮交付工具后，下一轮回到业务案例，或写明卡在哪一条证据、缺什么才解除 | `runs/20261204-1618` 至 `runs/20261204-2342` · PR #33–#39 · 规则见 `LOOP.md` | 2026-12-05 |
+| 同轮多次 deploy 或打包后用「第一次」的包签收 | `accept210` 的 `artifact_id` 须与槽上 `artifact-manifest.json` 一致；`built_at` 参与指纹时每次打包不同 | `runs/20261207-1845-issue44-vault-fetch-connect-env-210.md` · `runs/20261207-2055-issue44-frontend-debug-connect-env-210.md` | 2026-12-07 |
+| 在无 `suda210` 路由的执行环境跑 deploy，超时当成包坏 | 210 部署与冒烟只在可达 210 的工人（Mac mini）执行；云端/外网本机失败记节点现态并路由续跑 | `runs/20261206-1915-issue45-aion-plant-stock-defaults-210.md` · `instances/cnld/NODES.md` | 2026-12-07 |
