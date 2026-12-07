@@ -4,7 +4,7 @@
 |---|---|
 | 选题 | 整理轮：核对 12/05 08:20 后约 59 工作轮 · PLAYBOOK/PITFALLS 出处 · CASES #45/#44/#53 · 共用 Wiki |
 | 意义 | 距上一轮整理轮已满 6 工作轮阈值远（59）；做法与案例队列若不对照 `runs/` 会误以为仍在连续修交付工具 |
-| PR | （本文件提交后由 `gh pr create` 填入） |
+| PR | https://github.com/louie28lee/auto-iteration-loop/pull/4 |
 | 210.5173 | n/a |
 | 证据 | 对照 `RUNS.md` 自 `20261205-0750` 至 `20261207-2055` 及对应 `runs/*.md`；未改 REPBOM |
 | 新坑 | 已写入仓根 `PITFALLS.md`：`artifact_id` 签收一致、无 210 路由节点误判包坏 |
@@ -50,7 +50,7 @@
 slug: consolidation-runs-playbook-wiki
 topic: 整理轮：59 工作轮对照 PLAYBOOK/PITFALLS/CASES 与共用 Wiki
 meaning: 防止交付工具队列误判并补全冷启动依赖与阶梯证据
-pr: pending
+pr: https://github.com/louie28lee/auto-iteration-loop/pull/4
 acceptance_210_5173: n/a
 evidence: docs/WIKI-HOME.md; PITFALLS +2; PLAYBOOK C3b/C4; CASES #45/#44/#53
 pitfalls_added: artifact_id 签收一致；无 210 路由勿判包坏（+PITFALLS 出处修正）
