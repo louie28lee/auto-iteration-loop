@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-08 19:11 +0800 | `runs/20261208-1911-issue28-binding-posnr-order-210.md` | #28 消费闸 BOM 行 posnr 请求序单调递增 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/129 · `d18108bf` |
 | 2026-12-08 18:07 +0800 | `runs/20261208-1807-issue28-binding-stlkn-order-210.md` | #28 消费闸 BOM 行 stlkn 请求序单调递增 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/128 · `1f8f488d` |
 | 2026-12-08 17:05 +0800 | `runs/20261208-1705-issue28-binding-line-keys-posnr-210.md` | #28 消费闸 BOM 行键与 posnr 工序对齐 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/127 · `d64507ac` |
 | 2026-12-08 15:53 +0800 | `runs/20261208-1553-issue28-binding-header-coherence-210.md` | #28 消费闸 BOM 绑定头整批一致 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/126 · `5a87c7c2` |
