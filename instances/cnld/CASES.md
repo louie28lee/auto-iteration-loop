@@ -1,15 +1,15 @@
 # CNLD 进行中案例
 
-整理轮：`runs/20261205-0034-dreaming-asset-boundary.md` · `runs/20261207-2343-consolidation-runs-playbook-wiki.md` · `runs/20261208-0730-consolidation-runs-playbook-wiki.md` · `runs/20261208-1505-consolidation-runs-playbook-wiki.md`。队列规则在仓根 `LOOP.md`。
+整理轮：`runs/20261205-0034-dreaming-asset-boundary.md` · `runs/20261207-2343-consolidation-runs-playbook-wiki.md` · `runs/20261208-0730-consolidation-runs-playbook-wiki.md` · `runs/20261208-1505-consolidation-runs-playbook-wiki.md` · `runs/20261208-2225-consolidation-runs-playbook-wiki.md`。队列规则在仓根 `LOOP.md`。
 
 ## 业务案例 #28（ZPP39A 批量预览）
 
 | 项 | 事实 |
 |---|---|
 | Issue | https://github.com/louie28lee/REPBOM/issues/28 |
-| 速达腿最后一次业务推进 | 2026-12-08 17:05 · `runs/20261208-1705-issue28-binding-line-keys-posnr-210.md` · PR #127 · `d64507ac` |
-| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`P_WRITE=false`）：逐行 id、`0010`/`0020`、`row_alignment`、`binding_alignment`、`binding_header_coherence`、`binding_line_keys`、`binding_posnr_alignment`；`sap_leg_blocked=true` 直至路由证据齐备。命令与通过条件见 `ACCEPTANCE.md` |
-| 递进记录 | PR #123 干跑 · `1140`；#124 行对齐 · `1245`；#125 绑定对齐 · `1345`；#126 绑定头 · `1553`；#127 行键/posnr · `1705` |
+| 速达腿最后一次业务推进 | 2026-12-08 21:20 · `runs/20261208-2120-issue28-binding-keys-exact-210.md` · PR #131 · `6791533e` · 210 v1.12.108 |
+| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸（见 `ACCEPTANCE.md`）；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
+| 递进记录 | #123 干跑 `1140` · #124 行对齐 `1245` · #125 绑定对齐 `1345` · #126 绑定头 `1553` · #127 行键/posnr `1705` · #128 stlkn 序 `1807` · #129 posnr 序 `1911` · #130 idnrk `2016` · #131 绑定键 `2120` |
 | 更早的业务步 | PR #32 批量预览契约 · PR #30 行 id 与离线消费闸 |
 | SAP 腿（真实联调） | **未开始**。仍缺获准 S4D/300→210 只读预览路由；速达腿已为核准路由预置 HTTP 契约，**不等于** SAP 联调可跑 |
 
@@ -64,3 +64,5 @@
 16:18 至 23:42 连续 8 轮没有改变 #28 的业务行为——`LOOP.md` 队列闸样本。
 
 **12/08 07:30 整理轮之后 6 工作轮**：#44 第二十七至二十九片（PR #120–#122，`0828`–`1036`）后队列闸触发，连续三轮回到 **#28** 速达腿（PR #123–#125，`1140`–`1345`）。均属已登记业务案例，非 12/04 签收门禁线。
+
+**12/08 15:05 整理轮之后 6 工作轮**：连续 **#28** 消费闸递进（PR #126–#131，`1553`–`2120`）；均属业务案例轮（改干跑/消费契约与 210 冒烟），非交付工具线。SAP 真实联调卡点未变。
