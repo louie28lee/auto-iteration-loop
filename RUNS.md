@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-08 08:28 +0800 | `runs/20261208-0828-issue44-canonical-hosts-connect-env-210.md` | #44 第二十七片 P0 hosts 去仓库内嵌 IP 与 210 只读验收 | pass | https://github.com/louie28lee/REPBOM/pull/120 · v1.12.98 `fc80bcf6` |
 | 2026-12-08 07:30 +0800 | `runs/20261208-0730-consolidation-runs-playbook-wiki.md` | 整理轮：12/07 整理后 6 工作轮 + 合入未合并 PR #4 基线 | n/a | https://github.com/louie28lee/auto-iteration-loop/pull/5 |
 | 2026-12-08 06:23 +0800 | `runs/20261208-0623-issue44-sudacore-bridge-connect-env-210.md` | #44 第二十六片 sudacore CIFS 桥去 lidaserver shell 默认与 210 只读验收 | pass | https://github.com/louie28lee/REPBOM/pull/119 · v1.12.97 `b508cbf6` |
 | 2026-12-08 05:10 +0800 | `runs/20261208-0510-issue44-suda-md04-les3-connect-env-210.md` | #44 第二十五片 SudaMd04 les3 SSH 去活代码默认与 210 只读验收 | pass | https://github.com/louie28lee/REPBOM/pull/118 · v1.12.96 `8b1b350c` |
