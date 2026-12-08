@@ -7,8 +7,8 @@
 | 项 | 事实 |
 |---|---|
 | Issue | https://github.com/louie28lee/REPBOM/issues/28 |
-| 速达腿最后一次业务推进 | 2026-12-04 15:07 · `runs/20261204-1507-issue28-pr32-merge-210-smoke.md` · PR #32 已合并 `908f2391` |
-| 速达腿在验收槽上的行为 | 批量预览冒烟通过：逐行 id、`0010`/`0020`、规则版本 1.0.1。命令见 `ACCEPTANCE.md` |
+| 速达腿最后一次业务推进 | 2026-12-08 13:45 · `runs/20261208-1345-issue28-binding-alignment-210.md` · PR #125 · `b4e1c0c3` |
+| 速达腿在验收槽上的行为 | 批量预览 + 消费闸干跑：逐行 id、`0010`/`0020`、`row_alignment` 与 `binding_alignment`（idnrk/werks）。命令见 `ACCEPTANCE.md` |
 | 更早的业务步 | PR #30 行 id 回传与离线消费闸，210 v1.12.17。`runs/20261204-1154-issue28-pr30-210.md` |
 | SAP 腿 | **未开始**。自 11:34 起每一轮都写：缺少获准的 S4D/300→210 只读预览路由，禁止建临时通道、禁止造案例 |
 
