@@ -11,13 +11,13 @@
 
 ## 业务冒烟（案例 ZPP39A / #28 速达腿）
 
-来源：`runs/20261204-1405-issue28-210-routing-preview-smoke.md` · `runs/20261204-1507-issue28-pr32-merge-210-smoke.md` · REPBOM PR #32。
+来源：`runs/20261204-1507-issue28-pr32-merge-210-smoke.md`（PR #32）· `runs/20261208-1140` / `1245` / `1345`（PR #123–#125）。
 
 ```text
 REPBOM_BASE_URL=http://172.17.15.210:5173 python3 backend/scripts/smoke_zpp39a_routing_preview.py
 ```
 
-通过条件：`delivery_ready`，逐行 id 原样回传，工序 `0010` / `0020`。不含 SAP 联调。
+通过条件：`delivery_ready`；逐行 id 原样回传，工序 `0010` / `0020`；同会话 SAP 消费闸干跑 `write_called=false`；`row_alignment=true`；`binding_alignment=true`；`sap_leg_blocked=true`（获准 SAP 只读预览路由证据齐备前不得改为 false）。**不含** SAP S4D/300 真实 BOM 联调。
 
 ## 业务冒烟（案例 #53 打印套表每日上限）
 

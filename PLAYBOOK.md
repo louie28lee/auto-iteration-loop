@@ -2,7 +2,7 @@
 
 最小可执行路径。改流程先改本文件，再跑下一轮。
 
-具体系统、节点、案例命令不写在这里，写在 `instances/<实例>/`。现行实例：`instances/cnld/`。界线：主轴 v1.9.3。整理轮：`runs/20261205-0034-dreaming-asset-boundary.md`。
+具体系统、节点、案例命令不写在这里，写在 `instances/<实例>/`。现行实例：`instances/cnld/`。界线：主轴 v1.9.3。整理轮：`runs/20261205-0034-dreaming-asset-boundary.md` · `runs/20261207-2343-consolidation-runs-playbook-wiki.md`。共用 Wiki：`docs/WIKI-HOME.md`（[issue #2](https://github.com/louie28lee/auto-iteration-loop/issues/2)）。
 
 ## A. 本仓（自动迭代循环）
 
@@ -34,9 +34,10 @@
 | 步 | 动作 | 注意 |
 |---|---|---|
 | C1 | 确认候选身份 | 只认包 manifest 的 `source_sha`。同轮若叠了打包修复，记录里写两个 SHA，不把功能 PR 的合并 SHA 当成运行身份。来源：`runs/20261204-1618-issue26-accept210-zpp39a-210.md` · PR #33 |
-| C2 | 部署到验收槽 | 只用该实例既有部署脚本。不上生产 |
+| C2 | 部署到验收槽 | 只用该实例既有部署脚本。不上生产。去活代码主机默认后，执行器须 export `SUDA_ACCEPT_HOST` / `SUDA_PROD_HOST`（见实例 `PITFALLS.md`）。来源：`runs/20261208-1245` · PR #104 |
 | C3 | 业务行为冒烟 | 真实入口跑一次该功能的真实结果。接口注册、HTTP 200、单测通过都不算。脚本与通过条件在实例 `ACCEPTANCE.md` |
-| C4 | 签收 | 回执必须绑定**本轮** PR 号；冒烟基址与验收槽相同。来源：`runs/20261204-1725-issue26-accept210-pr-binding-210.md` · PR #34；URL 不一致是 `runs/20261204-1618` 的预测卡点 |
+| C4 | 签收 | 回执必须绑定**本轮** PR 号；冒烟基址与验收槽相同。同轮若 deploy 超过一次或重新打包，签收包的 `artifact_id` 须与槽上 `artifact-manifest.json` 一致（可据槽 manifest 重打签收 tgz）。来源：PR #34 · `runs/20261207-1845` · `runs/20261208-0623` |
+| C3b | 执行节点 | `deploy1` / 业务冒烟只在可达 `suda210` 的工人跑（现行 Mac mini）。无路由节点只改码打包，不得把 SSH/HTTP 超时记成包缺陷。来源：`runs/20261206-1915-issue45-aion-plant-stock-defaults-210.md` · `instances/cnld/NODES.md` |
 | C5 | 版本合并 | C4 通过后再合并。merge commit SHA 不得填进 build SHA。来源：`runs/20261204-1824-issue26-pr34-merge-main-210.md` · PR #34 |
 | C6 | 回写 | PR 评论 + 一份 `runs/`。主理人参与次数目标 = 0 |
 
