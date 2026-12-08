@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-08 21:20 +0800 | `runs/20261208-2120-issue28-binding-keys-exact-210.md` | #28 消费闸绑定键与请求 id 精确匹配 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/131 · `6791533e` |
 | 2026-12-08 20:16 +0800 | `runs/20261208-2016-issue28-binding-idnrk-coherence-210.md` | #28 消费闸 BOM 组件号 idnrk 唯一性 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/130 · `ca40ae57` |
 | 2026-12-08 19:11 +0800 | `runs/20261208-1911-issue28-binding-posnr-order-210.md` | #28 消费闸 BOM 行 posnr 请求序单调递增 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/129 · `d18108bf` |
 | 2026-12-08 18:07 +0800 | `runs/20261208-1807-issue28-binding-stlkn-order-210.md` | #28 消费闸 BOM 行 stlkn 请求序单调递增 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/128 · `1f8f488d` |
