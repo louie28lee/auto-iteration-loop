@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-08 15:53 +0800 | `runs/20261208-1553-issue28-binding-header-coherence-210.md` | #28 消费闸 BOM 绑定头整批一致 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/126 · `5a87c7c2` |
 | 2026-12-08 15:05 +0800 | `runs/20261208-1505-consolidation-runs-playbook-wiki.md` | 整理轮：0730 后 6 工作轮 · PLAYBOOK/PITFALLS/Wiki/CASES | n/a | PR #6（本仓） |
 | 2026-12-08 13:45 +0800 | `runs/20261208-1345-issue28-binding-alignment-210.md` | #28 消费闸 BOM 绑定 idnrk/werks 对齐 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/125 · `b4e1c0c3` |
 | 2026-12-08 12:45 +0800 | `runs/20261208-1245-issue28-sap-leg-row-alignment-210.md` | #28 预览消费行对齐 + instance-boundary SAP 腿卡点 + 210 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/124 · `4687c769` |
