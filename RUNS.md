@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-08 10:36 +0800 | `runs/20261208-1036-issue44-sap-rfc-connect-env-210.md` | #44 第二十九片 SAP PyRFC SAP_ASHOST 只读核对与 210 验收 | pass | https://github.com/louie28lee/REPBOM/pull/122 · v1.12.100 `be1fa137` |
 | 2026-12-08 09:33 +0800 | `runs/20261208-0933-issue44-prometheus-scrape-connect-env-210.md` | #44 第二十八片 Prometheus scrape 模板化去内网 IP 与 210 只读验收 | pass | https://github.com/louie28lee/REPBOM/pull/121 · v1.12.99 `abb488af` |
 | 2026-12-08 08:28 +0800 | `runs/20261208-0828-issue44-canonical-hosts-connect-env-210.md` | #44 第二十七片 P0 hosts 去仓库内嵌 IP 与 210 只读验收 | pass | https://github.com/louie28lee/REPBOM/pull/120 · v1.12.98 `fc80bcf6` |
 | 2026-12-08 07:30 +0800 | `runs/20261208-0730-consolidation-runs-playbook-wiki.md` | 整理轮：12/07 整理后 6 工作轮 + 合入未合并 PR #4 基线 | n/a | https://github.com/louie28lee/auto-iteration-loop/pull/5 |
