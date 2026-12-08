@@ -4,6 +4,9 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-09 01:42 +0800 | `runs/20261209-0142-issue28-preview-vornr-order-210.md` | #28 final_vornr 请求序单调 210 续验 + 合并 PR #133 | pass | https://github.com/louie28lee/REPBOM/pull/133 |
+| 2026-12-09 00:30 +0800 | `runs/20261209-0030-issue28-preview-vornr-order-210.md` | #28 SAP 消费闸预览 final_vornr 请求序单调 + 210 ZPP39A 冒烟 | fail | https://github.com/louie28lee/REPBOM/pull/133 · 210 不可达 |
+| 2026-12-08 23:25 +0800 | `runs/20261208-2325-issue28-preview-item-order-210.md` | #28 SAP 消费闸预览行顺序与请求 id 一致 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/132 |
 | 2026-12-08 22:25 +0800 | `runs/20261208-2225-consolidation-runs-playbook-wiki.md` | 整理轮：1505 后 6 工作轮 · PLAYBOOK/PITFALLS/Wiki/CASES | n/a | PR #7（本仓） |
 | 2026-12-08 21:20 +0800 | `runs/20261208-2120-issue28-binding-keys-exact-210.md` | #28 消费闸绑定键与请求 id 精确匹配 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/131 · `6791533e` |
 | 2026-12-08 20:16 +0800 | `runs/20261208-2016-issue28-binding-idnrk-coherence-210.md` | #28 消费闸 BOM 组件号 idnrk 唯一性 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/130 · `ca40ae57` |
