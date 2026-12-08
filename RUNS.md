@@ -4,6 +4,11 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-09 06:02 +0800 | `runs/20261209-0602-issue28-preview-description-coherence-210.md` | #28 SAP 消费闸预览 description 请求回显一致 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/136 |
+| 2026-12-09 04:55 +0800 | `runs/20261209-0455-consolidation-runs-playbook-wiki-20261209-r1.md` | 整理轮：2225 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE | n/a | https://github.com/louie28lee/auto-iteration-loop/pull/9 |
+| 2026-12-09 03:50 +0800 | `runs/20261209-0350-issue28-preview-material-coherence-210.md` | #28 SAP 消费闸预览 material 请求回显一致 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/135 |
+| 2026-12-09 02:43 +0800 | `runs/20261209-0243-issue28-preview-rules-version-coherence-210.md` | #28 SAP 消费闸预览行 rules_version 整批一致 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/134 |
+| 2026-12-09 01:39 +0800 | `runs/20261209-0139-issue28-preview-vornr-order-210-accept.md` | #28 SAP 消费闸预览 final_vornr 请求序单调 + 210 ZPP39A 冒烟（续验 PR #133） | pass | https://github.com/louie28lee/REPBOM/pull/133 |
 | 2026-12-09 01:42 +0800 | `runs/20261209-0142-issue28-preview-vornr-order-210.md` | #28 final_vornr 请求序单调 210 续验 + 合并 PR #133 | pass | https://github.com/louie28lee/REPBOM/pull/133 |
 | 2026-12-09 00:30 +0800 | `runs/20261209-0030-issue28-preview-vornr-order-210.md` | #28 SAP 消费闸预览 final_vornr 请求序单调 + 210 ZPP39A 冒烟 | fail | https://github.com/louie28lee/REPBOM/pull/133 · 210 不可达 |
 | 2026-12-08 23:25 +0800 | `runs/20261208-2325-issue28-preview-item-order-210.md` | #28 SAP 消费闸预览行顺序与请求 id 一致 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/132 |

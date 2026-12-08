@@ -7,9 +7,9 @@
 | 项 | 事实 |
 |---|---|
 | Issue | https://github.com/louie28lee/REPBOM/issues/28 |
-| 速达腿最后一次业务推进 | 2026-12-08 21:20 · `runs/20261208-2120-issue28-binding-keys-exact-210.md` · PR #131 · `6791533e` · 210 v1.12.108 |
-| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸（见 `ACCEPTANCE.md`）；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
-| 递进记录 | #123 干跑 `1140` · #124 行对齐 `1245` · #125 绑定对齐 `1345` · #126 绑定头 `1553` · #127 行键/posnr `1705` · #128 stlkn 序 `1807` · #129 posnr 序 `1911` · #130 idnrk `2016` · #131 绑定键 `2120` |
+| 速达腿最后一次业务推进 | 2026-12-09 06:02 · `runs/20261209-0602-issue28-preview-description-coherence-210.md` · PR #136 · `58c19fd9` · 210 v1.12.113 |
+| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
+| 递进记录 | #123 干跑 `1140` · … · #131 绑定键 `2120` · #132 预览序 `2325` · #133 vornr 序 `0142` · #134 rules_version `0243` · #135 material `0350` · #136 description `0602` |
 | 更早的业务步 | PR #32 批量预览契约 · PR #30 行 id 与离线消费闸 |
 | SAP 腿（真实联调） | **未开始**。仍缺获准 S4D/300→210 只读预览路由；速达腿已为核准路由预置 HTTP 契约，**不等于** SAP 联调可跑 |
 
