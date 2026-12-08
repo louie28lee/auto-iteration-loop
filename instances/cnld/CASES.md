@@ -7,9 +7,9 @@
 | 项 | 事实 |
 |---|---|
 | Issue | https://github.com/louie28lee/REPBOM/issues/28 |
-| 速达腿最后一次业务推进 | 2026-12-08 13:45 · `runs/20261208-1345-issue28-binding-alignment-210.md` · PR #125 · `b4e1c0c3` |
-| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`P_WRITE=false`）：逐行 id、`0010`/`0020`、`row_alignment`、`binding_alignment`（idnrk/werks）；`sap_leg_blocked=true` 直至路由证据齐备。命令与通过条件见 `ACCEPTANCE.md` |
-| 递进记录 | PR #123 干跑 API · `runs/20261208-1140`；PR #124 行对齐 · `runs/20261208-1245`；PR #125 绑定对齐 · `runs/20261208-1345` |
+| 速达腿最后一次业务推进 | 2026-12-08 17:05 · `runs/20261208-1705-issue28-binding-line-keys-posnr-210.md` · PR #127 · `d64507ac` |
+| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`P_WRITE=false`）：逐行 id、`0010`/`0020`、`row_alignment`、`binding_alignment`、`binding_header_coherence`、`binding_line_keys`、`binding_posnr_alignment`；`sap_leg_blocked=true` 直至路由证据齐备。命令与通过条件见 `ACCEPTANCE.md` |
+| 递进记录 | PR #123 干跑 · `1140`；#124 行对齐 · `1245`；#125 绑定对齐 · `1345`；#126 绑定头 · `1553`；#127 行键/posnr · `1705` |
 | 更早的业务步 | PR #32 批量预览契约 · PR #30 行 id 与离线消费闸 |
 | SAP 腿（真实联调） | **未开始**。仍缺获准 S4D/300→210 只读预览路由；速达腿已为核准路由预置 HTTP 契约，**不等于** SAP 联调可跑 |
 
