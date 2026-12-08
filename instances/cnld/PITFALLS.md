@@ -12,3 +12,8 @@
 | 升版时另一工作区 `routing_allocation.py` 为脏，Gateway 同号 tag 跑不下去 | 临时 stash，跑完 `pop` 还原 | `runs/20261204-1154-issue28-pr30-210.md` · PR #30 | 2026-12-04 |
 | `accept210` 不带 PR 时回执默认 `pr: 11` | 须 `--accept-pr` 或 `REPBOM_ACCEPT_PR`；否则 `ACCEPT210_PR_REQUIRED` | `runs/20261204-1725-issue26-accept210-pr-binding-210.md` · PR #34 | 2026-12-04 |
 | suda210 `deploy1` 非交互 SSH 找不到 `npm` | `startFrontendRemote` 前把 `/home/suda/bin` 放进 `PATH`；应急用 `ssh bash -lc` 拉起 preview | `runs/20261205-0200-issue23-accept210-write-gates-210.md` · PR #46 | 2026-12-05 |
+| `deploy.lock` 无进程持有仍挡 deploy | 确认无并发 deploy 后删除陈旧锁再跑 `deploy1` | `runs/20261207-1115-issue44-android-debug-connect-env-210.md` · `runs/20261206-2021-issue45-aion-plant-stock-defaults-210.md` | 2026-12-07 |
+| 210 prod 槽被清空导致 legacy 备份 `cp` 撞上 `.sap_password_key` | 从 `backups/prod-*` rsync 恢复 prod 后再 `deploy1`（权限问题见上表首行） | `runs/20261206-2021-issue45-aion-plant-stock-defaults-210.md` | 2026-12-07 |
+| 210 后端树无 `frontend/public` 时特征码模板路径 | 静态模板改落 `backend/config/` 等同源路径（片内决策，换实例需再核） | `runs/20261206-1602-issue45-aion-forecast-extra-column-210.md` | 2026-12-06 |
+| 去 shell 默认后槽上未配置连接 env，片级冒烟 FAIL | deploy 前在 `prod.env`（或实例 `suda210-address-env.defaults`）写入该片 env；再 deploy，勿把缺配置记成代码回归 | `runs/20261208-0623-issue44-sudacore-bridge-connect-env-210.md` · PR #119 | 2026-12-08 |
+| `deploy1` 未 export `SUDA_ACCEPT_HOST` 报 `DEPLOY_NODE_HOST_REQUIRED` | Mac 执行器在 `deploy1` / `accept210` 前 export `SUDA_ACCEPT_HOST=172.17.15.210` 与 `SUDA_PROD_HOST=172.17.15.253`（#44 去活代码默认后） | `runs/20261207-1325-issue44-deploy-node-connect-env-210.md` · `runs/20261208-1245` · `runs/20261208-1345` · PR #104 | 2026-12-08 |
