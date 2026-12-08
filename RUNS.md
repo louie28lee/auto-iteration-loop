@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-09 03:55 +0800 | `runs/20261209-0355-issue28-preview-material-coherence-210.md` | #28 SAP 消费闸预览 material 请求回显一致 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/135 · `a7d09da3` |
 | 2026-12-09 02:49 +0800 | `runs/20261209-0249-issue28-preview-rules-version-coherence-210.md` | #28 SAP 消费闸预览行 rules_version 整批一致 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/134 · `3582dde2` |
 | 2026-12-09 00:38 +0800 | `runs/20261209-0038-issue28-preview-vornr-order-210.md` | #28 SAP 消费闸预览 final_vornr 请求序单调 + 210 ZPP39A 冒烟 | fail | https://github.com/louie28lee/REPBOM/pull/133 · 本机无 210 路由，待 Mac mini 续验 |
 | 2026-12-08 23:28 +0800 | `runs/20261208-2328-issue28-preview-item-order-210.md` | #28 SAP 消费闸预览行顺序与请求 id 一致 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/132 · `82b770f4` |
