@@ -4,6 +4,15 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+<<<<<<< Updated upstream
+=======
+| 2026-12-08 12:45 +0800 | `runs/20261208-1245-issue28-sap-leg-row-alignment-210.md` | #28 预览消费行对齐 + instance-boundary SAP 腿卡点 + 210 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/124 · `4687c769` |
+| 2026-12-08 11:40 +0800 | `runs/20261208-1140-issue28-sap-consume-dry-run-210.md` | #28 SAP 消费闸干跑 API + ZPP39A 210 冒烟（队列闸回业务案例） | pass | https://github.com/louie28lee/REPBOM/pull/123 · `7279e655` |
+| 2026-12-08 10:36 +0800 | `runs/20261208-1036-issue44-sap-rfc-connect-env-210.md` | #44 第二十九片 SAP PyRFC SAP_ASHOST 只读核对与 210 验收 | pass | https://github.com/louie28lee/REPBOM/pull/122 · v1.12.100 `be1fa137` |
+| 2026-12-08 09:33 +0800 | `runs/20261208-0933-issue44-prometheus-scrape-connect-env-210.md` | #44 第二十八片 Prometheus scrape 模板化去内网 IP 与 210 只读验收 | pass | https://github.com/louie28lee/REPBOM/pull/121 · v1.12.99 `abb488af` |
+| 2026-12-08 08:28 +0800 | `runs/20261208-0828-issue44-canonical-hosts-connect-env-210.md` | #44 第二十七片 P0 hosts 去仓库内嵌 IP 与 210 只读验收 | pass | https://github.com/louie28lee/REPBOM/pull/120 · v1.12.98 `fc80bcf6` |
+| 2026-12-08 07:30 +0800 | `runs/20261208-0730-consolidation-runs-playbook-wiki.md` | 整理轮：12/07 整理后 6 工作轮 + 合入未合并 PR #4 基线 | n/a | https://github.com/louie28lee/auto-iteration-loop/pull/5 |
+>>>>>>> Stashed changes
 | 2026-12-08 06:23 +0800 | `runs/20261208-0623-issue44-sudacore-bridge-connect-env-210.md` | #44 第二十六片 sudacore CIFS 桥去 lidaserver shell 默认与 210 只读验收 | pass | https://github.com/louie28lee/REPBOM/pull/119 · v1.12.97 `b508cbf6` |
 | 2026-12-08 05:10 +0800 | `runs/20261208-0510-issue44-suda-md04-les3-connect-env-210.md` | #44 第二十五片 SudaMd04 les3 SSH 去活代码默认与 210 只读验收 | pass | https://github.com/louie28lee/REPBOM/pull/118 · v1.12.96 `8b1b350c` |
 | 2026-12-08 04:10 +0800 | `runs/20261208-0410-issue44-monitoring-compose-connect-env-210.md` | #44 第二十四片 监控 Compose Grafana/Alertmanager 去 pmm19 默认与 210 只读验收 | pass | https://github.com/louie28lee/REPBOM/pull/117 · v1.12.95 `ddfd8eb3` |
