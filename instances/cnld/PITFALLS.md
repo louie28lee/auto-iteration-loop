@@ -17,3 +17,4 @@
 | 210 后端树无 `frontend/public` 时特征码模板路径 | 静态模板改落 `backend/config/` 等同源路径（片内决策，换实例需再核） | `runs/20261206-1602-issue45-aion-forecast-extra-column-210.md` | 2026-12-06 |
 | 去 shell 默认后槽上未配置连接 env，片级冒烟 FAIL | deploy 前在 `prod.env`（或实例 `suda210-address-env.defaults`）写入该片 env；再 deploy，勿把缺配置记成代码回归 | `runs/20261208-0623-issue44-sudacore-bridge-connect-env-210.md` · PR #119 | 2026-12-08 |
 | `deploy1` 未 export `SUDA_ACCEPT_HOST` 报 `DEPLOY_NODE_HOST_REQUIRED` | Mac 执行器在 `deploy1` / `accept210` 前 export `SUDA_ACCEPT_HOST=172.17.15.210` 与 `SUDA_PROD_HOST=172.17.15.253`（#44 去活代码默认后） | `runs/20261207-1325-issue44-deploy-node-connect-env-210.md` · `runs/20261208-1245` · `runs/20261208-1345` · PR #104 | 2026-12-08 |
+| 传入自定义预打包 tgz 给 `deploy1` 仍本地重打包，`artifact_id` 与预包不同 | `accept210` 只用 **deploy 日志**里的 tgz 与槽上 `artifact-manifest.json` 的 `artifact_id`；勿用预包路径签收 | `runs/20261208-1553-issue28-binding-header-coherence-210.md` · PR #126 | 2026-12-08 |
