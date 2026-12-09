@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-09 16:44 +0800 | `runs/20261209-1644-issue28-consume-row-preview-business-anomaly-210.md` | #28 SAP 消费闸行 preview_business_anomaly 与预览对齐 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/146 · `7c26ea34` |
 | 2026-12-09 15:39 +0800 | `runs/20261209-1539-issue28-consume-row-preview-filtered-210.md` | #28 SAP 消费闸行 preview_filtered 与预览对齐 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/144 · `439d6e53` |
 | 2026-12-09 14:35 +0800 | `runs/20261209-1435-issue28-consume-row-preview-message-210.md` | #28 SAP 消费闸行 preview_message 与预览对齐 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/143 · `87c4fb18` |
 | 2026-12-09 13:31 +0800 | `runs/20261209-1331-issue28-consume-row-preview-status-210.md` | #28 SAP 消费闸行 preview_ok/preview_status 与预览对齐 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/142 · `455887b9` |
