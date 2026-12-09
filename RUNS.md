@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-09 21:05 +0800 | `runs/20261209-2105-issue28-consume-write-eligible-coherence-210.md` | #28 干跑 consume_write_eligible 可观测闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/149 · `18c59cc1` |
 | 2026-12-09 19:56 +0800 | `runs/20261209-1956-issue28-preview-prefix-coherence-210.md` | #28 预览 prefix 与 material 推导一致闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/148 · `9e997b68` |
 | 2026-12-09 18:52 +0800 | `runs/20261209-1852-consolidation-runs-playbook-wiki-20261209-r3.md` | 整理轮：1120 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE | n/a | https://github.com/louie28lee/auto-iteration-loop/pull/11 |
 | 2026-12-09 17:48 +0800 | `runs/20261209-1748-issue28-row-alignment-core-match-smoke-210.md` | #28 ZPP39A 冒烟显式断言 row_alignment 核心匹配键 + 210 | pass | https://github.com/louie28lee/REPBOM/pull/147 · `3f9a779e` |
