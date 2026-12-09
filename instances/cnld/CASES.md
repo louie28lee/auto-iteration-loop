@@ -7,9 +7,9 @@
 | 项 | 事实 |
 |---|---|
 | Issue | https://github.com/louie28lee/REPBOM/issues/28 |
-| 速达腿最后一次业务推进 | 2026-12-09 17:48 · `runs/20261209-1748-issue28-row-alignment-core-match-smoke-210.md` · PR #147 · `3f9a779e` · 210 v1.12.123 |
-| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；`row_alignment` 含 `id_echo`、`material_match`、`description_match`、`final_vornr_match`、`rules_version_match` 及既有逐行 `*_match` 键；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
-| 递进记录 | #123 干跑 `1140` · … · #146 preview_business_anomaly `1644` · #147 row_alignment 核心键冒烟 `1748` |
+| 速达腿最后一次业务推进 | 2026-12-09 19:56 · `runs/20261209-1956-issue28-preview-prefix-coherence-210.md` · PR #148 · `9e997b68` · 210 v1.12.124 |
+| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；含 `preview_prefix_coherence`；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
+| 递进记录 | #123 干跑 `1140` · … · #147 row_alignment 核心键冒烟 `1748` · #148 preview_prefix_coherence `1956` |
 | 更早的业务步 | PR #32 批量预览契约 · PR #30 行 id 与离线消费闸 |
 | SAP 腿（真实联调） | **未开始**。仍缺获准 S4D/300→210 只读预览路由；速达腿已为核准路由预置 HTTP 契约，**不等于** SAP 联调可跑 |
 
