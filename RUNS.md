@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-09 10:19 +0800 | `runs/20261209-1019-issue28-consume-row-matched-level2-ids-210.md` | #28 SAP 消费闸行 matched_level2_ids 与预览对齐 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/140 · `1ebf0175` |
 | 2026-12-09 09:15 +0800 | `runs/20261209-0915-issue28-consume-row-level2-reason-210.md` | #28 SAP 消费闸行 level2_reason 与预览对齐 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/139 · `5fe76a34` |
 | 2026-12-09 06:02 +0800 | `runs/20261209-0602-issue28-preview-description-coherence-210.md` | #28 SAP 消费闸预览 description 请求回显一致 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/136 |
 | 2026-12-09 04:55 +0800 | `runs/20261209-0455-consolidation-runs-playbook-wiki-20261209-r1.md` | 整理轮：2225 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE | n/a | https://github.com/louie28lee/auto-iteration-loop/pull/9 |
