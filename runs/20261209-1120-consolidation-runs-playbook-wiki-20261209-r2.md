@@ -19,13 +19,14 @@
 
 | 文件 | PR | 案例 |
 |---|---|---|
+| （执行器指针 `0558`，无独立详情） | #136 | 与下行同 PR，不另开时间戳 |
 | `runs/20261209-0602-issue28-preview-description-coherence-210.md` | #136 | #28 预览 description 请求回显一致 |
 | `runs/20261209-0707-issue28-consume-row-level2-hit-210.md` | #137 | #28 消费行 level2_hit 与预览对齐 |
 | `runs/20261209-0812-issue28-consume-row-level1-vornr-210.md` | #138 | #28 消费行 level1_vornr 与预览对齐 |
 | `runs/20261209-0915-issue28-consume-row-level2-reason-210.md` | #139 | #28 消费行 level2_reason 与预览对齐 |
 | `runs/20261209-1019-issue28-consume-row-matched-level2-ids-210.md` | #140 | #28 消费行 matched_level2_ids 与预览对齐 |
 
-> 计数：PR #136–#140 各一轮落盘，合计 5 条详情；另 PR #136 执行器曾登记并行指针 `0558`（与 `0602` 同 PR），按 `PLAYBOOK.md` D3 以 `0602` 为权威详情，不重复开第六份时间戳文件。
+> 计数：LOOP 工作轮分界按执行器选题计 **6** 轮（含 PR #136 的 `0558`+`0602` 双指针）；`runs/` 详情仅保留 `0602`（`PLAYBOOK.md` D3）。
 
 ## PLAYBOOK / PITFALLS 核对
 
