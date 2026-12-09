@@ -71,4 +71,4 @@
 
 **12/09 0456 整理轮之后 6 工作轮**：连续 **#28** 预览 description + 消费行与预览对齐（PR #136–#140，`0602`–`1019`）；均属业务案例轮，非交付工具线。SAP 真实联调卡点未变。
 
-**12/09 1120 整理轮之后 4 工作轮**：连续 **#28** 消费行 `prefix` / `preview_ok`·`preview_status` / `preview_message` / `preview_filtered` 与预览对齐（PR #141–#144，`1227`–`1539`）；业务案例轮。SAP 真实联调卡点未变。
+**12/09 1120 整理轮之后 5 工作轮**：连续 **#28** 消费行 `prefix` / `preview_ok`·`preview_status` / `preview_message` / `preview_filtered` / `preview_business_anomaly` 与预览对齐（PR #141–#146，`1227`–`1644`）；业务案例轮。SAP 真实联调卡点未变。
