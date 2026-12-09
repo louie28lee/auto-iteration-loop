@@ -7,9 +7,9 @@
 | 项 | 事实 |
 |---|---|
 | Issue | https://github.com/louie28lee/REPBOM/issues/28 |
-| 速达腿最后一次业务推进 | 2026-12-10 05:40 · `runs/20261210-0540-issue28-consume-dry-run-write-called-coherence-210.md` · PR #156 · `5385a568` · 210 v1.12.132 |
-| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；含 `consume_dry_run_write_called_coherence` 等；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
-| 递进记录 | #123 干跑 `1140` · … · #154 consume_dry_run_write_result `0328` · #155 consume_dry_run_flag `0432` · #156 consume_dry_run_write_called `0540` |
+| 速达腿最后一次业务推进 | 2026-12-10 06:45 · `runs/20261210-0645-issue28-consume-dry-run-ok-coherence-210.md` · PR #157 · `b39ff5d1` · 210 v1.12.133 |
+| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；含 `consume_dry_run_ok_coherence` 等；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
+| 递进记录 | #123 干跑 `1140` · … · #155 consume_dry_run_flag `0432` · #156 consume_dry_run_write_called `0540` · #157 consume_dry_run_ok `0645` |
 | 更早的业务步 | PR #32 批量预览契约 · PR #30 行 id 与离线消费闸 |
 | SAP 腿（真实联调） | **未开始**。仍缺获准 S4D/300→210 只读预览路由；速达腿已为核准路由预置 HTTP 契约，**不等于** SAP 联调可跑 |
 
@@ -75,4 +75,4 @@
 
 **12/09 1852 整理轮之后 6 工作轮**：连续 **#28** 预览/干跑可观测递进（PR #148–#153，`1956` → `0125`）：`preview_prefix_coherence`、`consume_write_eligible_coherence`、`preview_final_vornr_allowed_coherence`、`consume_row_status_suggest_coherence`、`consume_batch_status_ok_coherence`、`consume_dry_run_p_write_coherence`；均属业务案例轮，非交付工具线。SAP 真实联调卡点未变。
 
-**12/10 0225 整理轮之后 1 工作轮**：**#28** 干跑 `consume_dry_run_write_result_coherence`（PR #154，`0328`）；业务案例轮。SAP 真实联调卡点未变。
+**12/10 0225 整理轮之后 4 工作轮**：连续 **#28** 干跑可观测闸（PR #154–#157，`0328`–`0645`）：`consume_dry_run_write_result_coherence`、`consume_dry_run_flag_coherence`、`consume_dry_run_write_called_coherence`、`consume_dry_run_ok_coherence`；均属业务案例轮，非交付工具线。SAP 真实联调卡点未变。
