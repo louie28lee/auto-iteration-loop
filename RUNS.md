@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-10 04:32 +0800 | `runs/20261210-0432-issue28-consume-dry-run-flag-coherence-210.md` | #28 干跑 dry_run 顶层与 consume 一致闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/155 · `3dfc2e07` |
 | 2026-12-10 03:28 +0800 | `runs/20261210-0328-issue28-consume-dry-run-write-result-210.md` | #28 干跑 consume write_result 为 null 一致闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/154 · `7940d1a6` |
 | 2026-12-10 02:25 +0800 | `runs/20261210-0225-consolidation-runs-playbook-wiki-20261210-r4.md` | 整理轮：1852 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE | n/a | https://github.com/louie28lee/auto-iteration-loop/pull/14 |
 | 2026-12-10 01:25 +0800 | `runs/20261210-0125-issue28-consume-dry-run-p-write-coherence-210.md` | #28 干跑 consume_dry_run p_write 与 writable 一致闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/153 · `94524f52` |
