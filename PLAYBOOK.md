@@ -2,7 +2,7 @@
 
 最小可执行路径。改流程先改本文件，再跑下一轮。
 
-具体系统、节点、案例命令不写在这里，写在 `instances/<实例>/`。现行实例：`instances/cnld/`。界线：主轴 v1.9.3。整理轮：`runs/20261205-0034-dreaming-asset-boundary.md` · `runs/20261207-2343-consolidation-runs-playbook-wiki.md` · `runs/20261208-2225-consolidation-runs-playbook-wiki.md` · `runs/20261209-0456-consolidation-runs-playbook-wiki.md` · `runs/20261209-1120-consolidation-runs-playbook-wiki-20261209-r2.md` · `runs/20261209-1852-consolidation-runs-playbook-wiki-20261209-r3.md`。共用 Wiki：`docs/WIKI-HOME.md`（[issue #2](https://github.com/louie28lee/auto-iteration-loop/issues/2)）。
+具体系统、节点、案例命令不写在这里，写在 `instances/<实例>/`。现行实例：`instances/cnld/`。界线：主轴 v1.9.3。整理轮：`runs/20261205-0034-dreaming-asset-boundary.md` · `runs/20261207-2343-consolidation-runs-playbook-wiki.md` · `runs/20261208-2225-consolidation-runs-playbook-wiki.md` · `runs/20261209-0456-consolidation-runs-playbook-wiki.md` · `runs/20261209-1120-consolidation-runs-playbook-wiki-20261209-r2.md` · `runs/20261209-1852-consolidation-runs-playbook-wiki-20261209-r3.md` · `runs/20261210-0225-consolidation-runs-playbook-wiki-20261210-r4.md`。共用 Wiki：`docs/WIKI-HOME.md`（[issue #2](https://github.com/louie28lee/auto-iteration-loop/issues/2)）。
 
 ## A. 本仓（自动迭代循环）
 
