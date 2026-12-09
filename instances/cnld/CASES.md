@@ -1,15 +1,15 @@
 # CNLD 进行中案例
 
-整理轮：`runs/20261205-0034-dreaming-asset-boundary.md` · `runs/20261207-2343-consolidation-runs-playbook-wiki.md` · `runs/20261208-0730-consolidation-runs-playbook-wiki.md` · `runs/20261208-1505-consolidation-runs-playbook-wiki.md` · `runs/20261208-2225-consolidation-runs-playbook-wiki.md` · `runs/20261209-0456-consolidation-runs-playbook-wiki.md` · `runs/20261209-1120-consolidation-runs-playbook-wiki-20261209-r2.md`。队列规则在仓根 `LOOP.md`。
+整理轮：`runs/20261205-0034-dreaming-asset-boundary.md` · `runs/20261207-2343-consolidation-runs-playbook-wiki.md` · `runs/20261208-0730-consolidation-runs-playbook-wiki.md` · `runs/20261208-1505-consolidation-runs-playbook-wiki.md` · `runs/20261208-2225-consolidation-runs-playbook-wiki.md` · `runs/20261209-0456-consolidation-runs-playbook-wiki.md` · `runs/20261209-1120-consolidation-runs-playbook-wiki-20261209-r2.md` · `runs/20261209-1852-consolidation-runs-playbook-wiki-20261209-r3.md`。队列规则在仓根 `LOOP.md`。
 
 ## 业务案例 #28（ZPP39A 批量预览）
 
 | 项 | 事实 |
 |---|---|
 | Issue | https://github.com/louie28lee/REPBOM/issues/28 |
-| 速达腿最后一次业务推进 | 2026-12-09 16:44 · `runs/20261209-1644-issue28-consume-row-preview-business-anomaly-210.md` · PR #146 · `7c26ea34` · 210 v1.12.122 |
-| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；`row_alignment` 含 `prefix_match`、`level2_hit_match`、`level1_vornr_match`、`level2_reason_match`、`matched_level2_ids_match`、`preview_ok_match`、`preview_status_match`、`preview_message_match`、`preview_filtered_match`、`preview_business_anomaly_match`；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
-| 递进记录 | #123 干跑 `1140` · … · #144 preview_filtered `1539` · #146 preview_business_anomaly `1644` |
+| 速达腿最后一次业务推进 | 2026-12-09 17:48 · `runs/20261209-1748-issue28-row-alignment-core-match-smoke-210.md` · PR #147 · `3f9a779e` · 210 v1.12.123 |
+| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；`row_alignment` 含 `id_echo`、`material_match`、`description_match`、`final_vornr_match`、`rules_version_match` 及既有逐行 `*_match` 键；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
+| 递进记录 | #123 干跑 `1140` · … · #146 preview_business_anomaly `1644` · #147 row_alignment 核心键冒烟 `1748` |
 | 更早的业务步 | PR #32 批量预览契约 · PR #30 行 id 与离线消费闸 |
 | SAP 腿（真实联调） | **未开始**。仍缺获准 S4D/300→210 只读预览路由；速达腿已为核准路由预置 HTTP 契约，**不等于** SAP 联调可跑 |
 
@@ -71,4 +71,4 @@
 
 **12/09 0456 整理轮之后 6 工作轮**：连续 **#28** 预览 description + 消费行与预览对齐（PR #136–#140，`0602`–`1019`）；均属业务案例轮，非交付工具线。SAP 真实联调卡点未变。
 
-**12/09 1120 整理轮之后 5 工作轮**：连续 **#28** 消费行 `prefix` / `preview_ok`·`preview_status` / `preview_message` / `preview_filtered` / `preview_business_anomaly` 与预览对齐（PR #141–#146，`1227`–`1644`）；业务案例轮。SAP 真实联调卡点未变。
+**12/09 1120 整理轮之后 6 工作轮**：连续 **#28** 消费行与预览对齐及 `row_alignment` 核心键冒烟（PR #141–#147，`1227`–`1748`）；均属业务案例轮，非交付工具线。SAP 真实联调卡点未变。
