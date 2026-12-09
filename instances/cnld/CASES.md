@@ -1,15 +1,15 @@
 # CNLD 进行中案例
 
-整理轮：`runs/20261205-0034-dreaming-asset-boundary.md` · `runs/20261207-2343-consolidation-runs-playbook-wiki.md` · `runs/20261208-0730-consolidation-runs-playbook-wiki.md` · `runs/20261208-1505-consolidation-runs-playbook-wiki.md` · `runs/20261208-2225-consolidation-runs-playbook-wiki.md`。队列规则在仓根 `LOOP.md`。
+整理轮：`runs/20261205-0034-dreaming-asset-boundary.md` · `runs/20261207-2343-consolidation-runs-playbook-wiki.md` · `runs/20261208-0730-consolidation-runs-playbook-wiki.md` · `runs/20261208-1505-consolidation-runs-playbook-wiki.md` · `runs/20261208-2225-consolidation-runs-playbook-wiki.md` · `runs/20261209-0456-consolidation-runs-playbook-wiki.md` · `runs/20261209-1120-consolidation-runs-playbook-wiki-20261209-r2.md`。队列规则在仓根 `LOOP.md`。
 
 ## 业务案例 #28（ZPP39A 批量预览）
 
 | 项 | 事实 |
 |---|---|
 | Issue | https://github.com/louie28lee/REPBOM/issues/28 |
-| 速达腿最后一次业务推进 | 2026-12-09 10:19 · `runs/20261209-1019-issue28-consume-row-matched-level2-ids-210.md` · PR #140 · `1ebf0175` · 210 v1.12.117 |
-| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；`row_alignment` 含 `level2_hit_match`、`level1_vornr_match`、`level2_reason_match`、`matched_level2_ids_match`；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
-| 递进记录 | #123 干跑 `1140` · … · #136 description `0602` · #137–#140 消费行 `level2_hit`/`level1_vornr`/`level2_reason`/`matched_level2_ids` |
+| 速达腿最后一次业务推进 | 2026-12-09 15:39 · `runs/20261209-1539-issue28-consume-row-preview-filtered-210.md` · PR #144 · `439d6e53` · 210 v1.12.121 |
+| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；`row_alignment` 含 `prefix_match`、`level2_hit_match`、`level1_vornr_match`、`level2_reason_match`、`matched_level2_ids_match`、`preview_ok_match`、`preview_status_match`、`preview_message_match`、`preview_filtered_match`；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
+| 递进记录 | #123 干跑 `1140` · … · #143 preview_message `1435` · #144 preview_filtered `1539` |
 | 更早的业务步 | PR #32 批量预览契约 · PR #30 行 id 与离线消费闸 |
 | SAP 腿（真实联调） | **未开始**。仍缺获准 S4D/300→210 只读预览路由；速达腿已为核准路由预置 HTTP 契约，**不等于** SAP 联调可跑 |
 
@@ -67,4 +67,8 @@
 
 **12/08 15:05 整理轮之后 6 工作轮**：连续 **#28** 消费闸递进（PR #126–#131，`1553`–`2120`）；均属业务案例轮（改干跑/消费契约与 210 冒烟），非交付工具线。SAP 真实联调卡点未变。
 
-**12/09 04:55 整理轮之后 4 工作轮**：连续 **#28** 消费闸行与预览对齐（PR #137–#140，`0703`–`1019`）；业务案例轮。SAP 真实联调卡点未变。
+**12/08 2225 整理轮之后 6 工作轮**：连续 **#28** 预览侧消费闸递进（PR #132–#135，`2325`–`0355`）；PR #133 在 `0030`（云端无 210 路由·fail）与 `0142`（Mac mini 续验·pass）双路径，符合 `PLAYBOOK.md` C3b；均属业务案例轮，非交付工具线。SAP 真实联调卡点未变。
+
+**12/09 0456 整理轮之后 6 工作轮**：连续 **#28** 预览 description + 消费行与预览对齐（PR #136–#140，`0602`–`1019`）；均属业务案例轮，非交付工具线。SAP 真实联调卡点未变。
+
+**12/09 1120 整理轮之后 4 工作轮**：连续 **#28** 消费行 `prefix` / `preview_ok`·`preview_status` / `preview_message` / `preview_filtered` 与预览对齐（PR #141–#144，`1227`–`1539`）；业务案例轮。SAP 真实联调卡点未变。
