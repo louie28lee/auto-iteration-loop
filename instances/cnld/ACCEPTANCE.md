@@ -11,7 +11,7 @@
 
 ## 业务冒烟（案例 ZPP39A / #28 速达腿）
 
-来源：`runs/20261204-1507-issue28-pr32-merge-210-smoke.md`（PR #32）· `runs/20261208-1140`–`2120`（PR #123–#131）· `runs/20261208-2325`–`runs/20261209-0915`（PR #132–#139）。
+来源：`runs/20261204-1507-issue28-pr32-merge-210-smoke.md`（PR #32）· `runs/20261208-1140`–`2120`（PR #123–#131）· `runs/20261208-2325`–`runs/20261209-1019`（PR #132–#140）。
 
 ```text
 REPBOM_BASE_URL=http://172.17.15.210:5173 python3 backend/scripts/smoke_zpp39a_routing_preview.py
