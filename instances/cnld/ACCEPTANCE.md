@@ -11,13 +11,13 @@
 
 ## 业务冒烟（案例 ZPP39A / #28 速达腿）
 
-来源：`runs/20261204-1507-issue28-pr32-merge-210-smoke.md`（PR #32）· `runs/20261208-1140`–`2120`（PR #123–#131）· `runs/20261208-2325`–`runs/20261210-0018`（PR #132–#152）。
+来源：`runs/20261204-1507-issue28-pr32-merge-210-smoke.md`（PR #32）· `runs/20261208-1140`–`2120`（PR #123–#131）· `runs/20261208-2325`–`runs/20261210-0125`（PR #132–#153）。
 
 ```text
 REPBOM_BASE_URL=http://172.17.15.210:5173 python3 backend/scripts/smoke_zpp39a_routing_preview.py
 ```
 
-通过条件：`delivery_ready`；逐行 id 原样回传，工序 `0010` / `0020`；同会话 SAP 消费闸干跑 `write_called=false` 且下列干跑闸全部为真：`row_alignment`（含逐行 `id_echo`、`material_match`、`description_match`、`final_vornr_match`、`rules_version_match`、`prefix_match`、`level2_hit_match`、`level1_vornr_match`、`level2_reason_match`、`matched_level2_ids_match`、`preview_ok_match`、`preview_status_match`、`preview_message_match`、`preview_filtered_match`、`preview_business_anomaly_match`）、`binding_alignment`、`binding_keys_coherence`、`binding_header_coherence`、`binding_idnrk_coherence`、`binding_line_keys`、`binding_stlkn_order`、`binding_posnr_order`、`binding_posnr_alignment`、`preview_item_order`、`preview_vornr_order`、`preview_final_vornr_allowed_coherence`、`preview_rules_version_coherence`、`preview_material_coherence`、`preview_description_coherence`、`preview_prefix_coherence`、`consume_write_eligible_coherence`、`consume_row_status_suggest_coherence`、`consume_batch_status_ok_coherence`；成功消费路径须回显非空 `binding_header.parent_matnr`；`sap_leg_blocked=true`（获准 SAP 只读预览路由证据齐备前不得改为 false）。**不含** SAP S4D/300 真实 BOM 联调。
+通过条件：`delivery_ready`；逐行 id 原样回传，工序 `0010` / `0020`；同会话 SAP 消费闸干跑 `write_called=false` 且下列干跑闸全部为真：`row_alignment`（含逐行 `id_echo`、`material_match`、`description_match`、`final_vornr_match`、`rules_version_match`、`prefix_match`、`level2_hit_match`、`level1_vornr_match`、`level2_reason_match`、`matched_level2_ids_match`、`preview_ok_match`、`preview_status_match`、`preview_message_match`、`preview_filtered_match`、`preview_business_anomaly_match`）、`binding_alignment`、`binding_keys_coherence`、`binding_header_coherence`、`binding_idnrk_coherence`、`binding_line_keys`、`binding_stlkn_order`、`binding_posnr_order`、`binding_posnr_alignment`、`preview_item_order`、`preview_vornr_order`、`preview_final_vornr_allowed_coherence`、`preview_rules_version_coherence`、`preview_material_coherence`、`preview_description_coherence`、`preview_prefix_coherence`、`consume_write_eligible_coherence`、`consume_row_status_suggest_coherence`、`consume_batch_status_ok_coherence`、`consume_dry_run_p_write_coherence`；成功消费路径须回显非空 `binding_header.parent_matnr`；`sap_leg_blocked=true`（获准 SAP 只读预览路由证据齐备前不得改为 false）。**不含** SAP S4D/300 真实 BOM 联调。
 
 ## 业务冒烟（案例 #53 打印套表每日上限）
 
