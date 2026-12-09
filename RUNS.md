@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-10 00:18 +0800 | `runs/20261210-0018-issue28-consume-batch-status-ok-210.md` | #28 干跑 consume 批 status=ok 与行数一致闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/152 · `1f3e0063` |
 | 2026-12-09 23:14 +0800 | `runs/20261209-2314-issue28-consume-row-status-suggest-210.md` | #28 干跑 consume_row status=suggest 可观测闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/151 · `f79b4c20` |
 | 2026-12-09 22:04 +0800 | `runs/20261209-2204-issue28-preview-final-vornr-allowed-210.md` | #28 干跑 preview_final_vornr 核准工序集闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/150 · `25912464` |
 | 2026-12-09 21:05 +0800 | `runs/20261209-2105-issue28-consume-write-eligible-coherence-210.md` | #28 干跑 consume_write_eligible 可观测闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/149 · `18c59cc1` |
