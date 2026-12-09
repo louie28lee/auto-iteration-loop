@@ -2,7 +2,7 @@
 
 最小可执行路径。改流程先改本文件，再跑下一轮。
 
-具体系统、节点、案例命令不写在这里，写在 `instances/<实例>/`。现行实例：`instances/cnld/`。界线：主轴 v1.9.3。整理轮：`runs/20261205-0034-dreaming-asset-boundary.md` · `runs/20261207-2343-consolidation-runs-playbook-wiki.md` · `runs/20261208-2225-consolidation-runs-playbook-wiki.md`。共用 Wiki：`docs/WIKI-HOME.md`（[issue #2](https://github.com/louie28lee/auto-iteration-loop/issues/2)）。
+具体系统、节点、案例命令不写在这里，写在 `instances/<实例>/`。现行实例：`instances/cnld/`。界线：主轴 v1.9.3。整理轮：`runs/20261205-0034-dreaming-asset-boundary.md` · `runs/20261207-2343-consolidation-runs-playbook-wiki.md` · `runs/20261208-2225-consolidation-runs-playbook-wiki.md` · `runs/20261209-0456-consolidation-runs-playbook-wiki.md` · `runs/20261209-1120-consolidation-runs-playbook-wiki-20261209-r2.md` · `runs/20261209-1852-consolidation-runs-playbook-wiki-20261209-r3.md`。共用 Wiki：`docs/WIKI-HOME.md`（[issue #2](https://github.com/louie28lee/auto-iteration-loop/issues/2)）。
 
 ## A. 本仓（自动迭代循环）
 
@@ -47,7 +47,7 @@
 |---|---|
 | D1 | 动手前写三件事：会看到什么结果、哪一步最可能卡、用哪项存量 |
 | D2 | 预测的卡点若发生并在同轮绕过，偏差写绕过了什么，不写「无」。17:25 之后多轮「与预测一致 / 偏差：无」，技术预测是准的，队列偏离被写成零偏差。来源：`runs/20261204-1725` 至 `runs/20261204-2342` |
-| D3 | 一轮只留一份 `runs/`。执行器尾段并入同一文件，不另开一个时间戳。重复样本：PR #30 的 `1134` 与 `1154`，PR #31 的 `1255` 与 `1310`，PR #32 的 `1358` 与 `1405` |
+| D3 | 一轮只留一份 `runs/`。执行器尾段并入同一文件，不另开一个时间戳。同一 PR 续验应写在指针文件名下或同文件续验段，勿并行 `2328`/`2325` 双文件名；`RUNS.md` 指针须有对应 `runs/` 详情。重复样本：PR #30 `1134`/`1154`；PR #133 `0030`/`0142`（指针曾缺详情，见 `runs/20261209-0456`） |
 | D4 | 早轮没有预测节的，整理时标「未写预测」，不补写成无偏差 |
 
 ## E. 自我改写（每轮内）
