@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-09 13:31 +0800 | `runs/20261209-1331-issue28-consume-row-preview-status-210.md` | #28 SAP 消费闸行 preview_ok/preview_status 与预览对齐 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/142 · `455887b9` |
 | 2026-12-09 12:27 +0800 | `runs/20261209-1227-issue28-consume-row-prefix-210.md` | #28 SAP 消费闸行 prefix 与预览对齐 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/141 · `1edbb0c0` |
 | 2026-12-09 11:20 +0800 | `runs/20261209-1120-consolidation-runs-playbook-wiki-20261209-r2.md` | 整理轮：0456 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE | n/a | 本仓 PR（待开） |
 | 2026-12-09 10:19 +0800 | `runs/20261209-1019-issue28-consume-row-matched-level2-ids-210.md` | #28 SAP 消费闸行 matched_level2_ids 与预览对齐 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/140 · `1ebf0175` |
