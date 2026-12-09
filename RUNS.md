@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-09 22:04 +0800 | `runs/20261209-2204-issue28-preview-final-vornr-allowed-210.md` | #28 干跑 preview_final_vornr 核准工序集闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/150 · `25912464` |
 | 2026-12-09 21:05 +0800 | `runs/20261209-2105-issue28-consume-write-eligible-coherence-210.md` | #28 干跑 consume_write_eligible 可观测闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/149 · `18c59cc1` |
 | 2026-12-09 19:56 +0800 | `runs/20261209-1956-issue28-preview-prefix-coherence-210.md` | #28 预览 prefix 与 material 推导一致闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/148 · `9e997b68` |
 | 2026-12-09 18:52 +0800 | `runs/20261209-1852-consolidation-runs-playbook-wiki-20261209-r3.md` | 整理轮：1120 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE | n/a | https://github.com/louie28lee/auto-iteration-loop/pull/11 |

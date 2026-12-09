@@ -7,9 +7,9 @@
 | 项 | 事实 |
 |---|---|
 | Issue | https://github.com/louie28lee/REPBOM/issues/28 |
-| 速达腿最后一次业务推进 | 2026-12-09 21:05 · `runs/20261209-2105-issue28-consume-write-eligible-coherence-210.md` · PR #149 · `18c59cc1` · 210 v1.12.125 |
-| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；含 `consume_write_eligible_coherence`；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
-| 递进记录 | #123 干跑 `1140` · … · #148 preview_prefix_coherence `1956` · #149 consume_write_eligible_coherence `2105` |
+| 速达腿最后一次业务推进 | 2026-12-09 22:04 · `runs/20261209-2204-issue28-preview-final-vornr-allowed-210.md` · PR #150 · `25912464` · 210 v1.12.126 |
+| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；含 `preview_final_vornr_allowed_coherence`、`consume_write_eligible_coherence`；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
+| 递进记录 | #123 干跑 `1140` · … · #149 consume_write_eligible `2105` · #150 preview_final_vornr_allowed `2204` |
 | 更早的业务步 | PR #32 批量预览契约 · PR #30 行 id 与离线消费闸 |
 | SAP 腿（真实联调） | **未开始**。仍缺获准 S4D/300→210 只读预览路由；速达腿已为核准路由预置 HTTP 契约，**不等于** SAP 联调可跑 |
 
@@ -74,3 +74,5 @@
 **12/09 1120 整理轮之后 6 工作轮**：连续 **#28** 消费行与预览对齐及 `row_alignment` 核心键冒烟（PR #141–#147，`1227`–`1748`）；均属业务案例轮，非交付工具线。SAP 真实联调卡点未变。
 
 **12/09 1852 整理轮之后 1 工作轮**：**#28** `preview_prefix_coherence`（PR #148，`1956`）；业务案例轮。SAP 真实联调卡点未变。
+
+**12/09 1852 整理轮之后第 3 工作轮**：**#28** `preview_final_vornr_allowed_coherence`（PR #150，`2204`）；业务案例轮。SAP 真实联调卡点未变。
