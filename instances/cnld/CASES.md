@@ -7,9 +7,9 @@
 | 项 | 事实 |
 |---|---|
 | Issue | https://github.com/louie28lee/REPBOM/issues/28 |
-| 速达腿最后一次业务推进 | 2026-12-09 13:31 · `runs/20261209-1331-issue28-consume-row-preview-status-210.md` · PR #142 · `455887b9` · 210 v1.12.119 |
-| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；`row_alignment` 含 `prefix_match`、`level2_hit_match`、`level1_vornr_match`、`level2_reason_match`、`matched_level2_ids_match`、`preview_ok_match`、`preview_status_match`；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
-| 递进记录 | #123 干跑 `1140` · … · #141 prefix `1227` · #142 preview_status `1331` |
+| 速达腿最后一次业务推进 | 2026-12-09 14:35 · `runs/20261209-1435-issue28-consume-row-preview-message-210.md` · PR #143 · `87c4fb18` · 210 v1.12.120 |
+| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；`row_alignment` 含 `prefix_match`、`level2_hit_match`、`level1_vornr_match`、`level2_reason_match`、`matched_level2_ids_match`、`preview_ok_match`、`preview_status_match`、`preview_message_match`；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
+| 递进记录 | #123 干跑 `1140` · … · #142 preview_status `1331` · #143 preview_message `1435` |
 | 更早的业务步 | PR #32 批量预览契约 · PR #30 行 id 与离线消费闸 |
 | SAP 腿（真实联调） | **未开始**。仍缺获准 S4D/300→210 只读预览路由；速达腿已为核准路由预置 HTTP 契约，**不等于** SAP 联调可跑 |
 
@@ -71,4 +71,4 @@
 
 **12/09 0456 整理轮之后 6 工作轮**：连续 **#28** 预览 description + 消费行与预览对齐（PR #136–#140，`0602`–`1019`）；均属业务案例轮，非交付工具线。SAP 真实联调卡点未变。
 
-**12/09 1120 整理轮之后 1 工作轮**：**#28** 消费行 `prefix` 与预览对齐（PR #141，`1227`）；业务案例轮。SAP 真实联调卡点未变。
+**12/09 1120 整理轮之后 2 工作轮**：连续 **#28** 消费行 `prefix` / `preview_ok`·`preview_status` 与预览对齐（PR #141–#142，`1227`–`1331`）；业务案例轮。SAP 真实联调卡点未变。
