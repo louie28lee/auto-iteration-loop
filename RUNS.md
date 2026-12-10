@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-10 08:52 +0800 | `runs/20261210-0852-issue28-consume-dry-run-sap-leg-coherence-210.md` | #28 干跑 sap_leg 与 instance-boundary 同源闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/159 · `b3966abc` |
 | 2026-12-10 07:48 +0800 | `runs/20261210-0748-issue28-consume-dry-run-blocked-coherence-210.md` | #28 干跑 consume.blocked 与 ok 同源闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/158 · `a76d92bc` |
 | 2026-12-10 06:45 +0800 | `runs/20261210-0645-issue28-consume-dry-run-ok-coherence-210.md` | #28 干跑顶层 ok 与 consume.ok 一致闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/157 · `b39ff5d1` |
 | 2026-12-10 05:40 +0800 | `runs/20261210-0540-issue28-consume-dry-run-write-called-coherence-210.md` | #28 干跑 write_called 一致闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/156 · `5385a568` |
