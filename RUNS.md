@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-10 22:45 +0800 | `runs/20261210-2245-issue28-consume-dry-run-gate-failure-p-write-210.md` | #28 干跑闸失败路径 p_write 显式闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/175 · `2027fdd3` |
 | 2026-12-10 21:38 +0800 | `runs/20261210-2138-issue28-consume-dry-run-gate-failure-write-called-210.md` | #28 干跑闸失败路径 write_called 显式闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/174 · `bd3b481f` |
 | 2026-12-10 20:35 +0800 | `runs/20261210-2035-issue28-consume-dry-run-gate-failure-binding-header-210.md` | #28 干跑闸失败路径 binding_header 缺席闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/172 · `d537dd40` |
 | 2026-12-10 19:30 +0800 | `runs/20261210-1930-issue28-consume-dry-run-gate-failure-sap-leg-210.md` | #28 干跑闸失败路径 SAP 腿卡点不变量闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/170 · `c16759ff` |
