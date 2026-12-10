@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-10 12:02 +0800 | `runs/20261210-1202-issue28-consume-dry-run-sap-leg-suda-success-210.md` | #28 干跑 SAP 腿卡点与速达成功联合不变量闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/161 · `c8290fd7` |
 | 2026-12-10 09:52 +0800 | `runs/20261210-0952-consolidation-runs-playbook-wiki-20261210-r5.md` | 整理轮：0225 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE | n/a | https://github.com/louie28lee/auto-iteration-loop/pull/15 |
 | 2026-12-10 08:52 +0800 | `runs/20261210-0852-issue28-consume-dry-run-sap-leg-coherence-210.md` | #28 干跑 sap_leg 与 instance-boundary 同源闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/159 · `b3966abc` |
 | 2026-12-10 07:48 +0800 | `runs/20261210-0748-issue28-consume-dry-run-blocked-coherence-210.md` | #28 干跑 consume.blocked 与 ok 同源闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/158 · `a76d92bc` |
