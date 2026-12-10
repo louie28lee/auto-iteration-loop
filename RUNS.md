@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-10 20:35 +0800 | `runs/20261210-2035-issue28-consume-dry-run-gate-failure-binding-header-210.md` | #28 干跑闸失败路径 binding_header 缺席闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/172 · `d537dd40` |
 | 2026-12-10 19:30 +0800 | `runs/20261210-1930-issue28-consume-dry-run-gate-failure-sap-leg-210.md` | #28 干跑闸失败路径 SAP 腿卡点不变量闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/170 · `c16759ff` |
 | 2026-12-10 18:30 +0800 | `runs/20261210-1830-issue28-consume-dry-run-gate-failure-write-eligible-210.md` | #28 干跑闸失败路径 write_eligible 行禁止闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/168 · `8f359400` |
 | 2026-12-10 17:19 +0800 | `runs/20261210-1719-consolidation-runs-playbook-wiki-20261210-r6.md` | 整理轮：0952 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE | n/a | https://github.com/louie28lee/auto-iteration-loop/pull/19 |
