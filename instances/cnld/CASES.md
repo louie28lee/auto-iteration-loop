@@ -7,9 +7,9 @@
 | 项 | 事实 |
 |---|---|
 | Issue | https://github.com/louie28lee/REPBOM/issues/28 |
-| 速达腿最后一次业务推进 | 2026-12-10 14:10 · `runs/20261210-1410-issue28-consume-dry-run-gate-failure-nested-210.md` · PR #163 · `c26e7447` · 210 v1.12.139 |
-| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；含 `consume_dry_run_gate_failure_nested_coherence` 等干跑同源闸；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
-| 递进记录 | #123 干跑 `1140` · … · #161 sap_leg_suda `1202` · #162 blocked_suda_gate `1306` · #163 gate_failure_nested `1410` |
+| 速达腿最后一次业务推进 | 2026-12-10 15:15 · `runs/20261210-1515-issue28-consume-dry-run-gate-failure-status-message-210.md` · PR #165 · `7d676e57` · 210 v1.12.140 |
+| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；含 `consume_dry_run_gate_failure_status_message_coherence` 等干跑同源闸；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
+| 递进记录 | #123 干跑 `1140` · … · #163 gate_failure_nested `1410` · #165 gate_failure_status_message `1515` |
 | 更早的业务步 | PR #32 批量预览契约 · PR #30 行 id 与离线消费闸 |
 | SAP 腿（真实联调） | **未开始**。仍缺获准 S4D/300→210 只读预览路由；速达腿已为核准路由预置 HTTP 契约，**不等于** SAP 联调可跑 |
 
@@ -76,3 +76,5 @@
 **12/09 1852 整理轮之后 6 工作轮**：连续 **#28** 预览/干跑可观测递进（PR #148–#153，`1956` → `0125`）：`preview_prefix_coherence`、`consume_write_eligible_coherence`、`preview_final_vornr_allowed_coherence`、`consume_row_status_suggest_coherence`、`consume_batch_status_ok_coherence`、`consume_dry_run_p_write_coherence`；均属业务案例轮，非交付工具线。SAP 真实联调卡点未变。
 
 **12/10 0225 整理轮之后 6 工作轮**：连续 **#28** 干跑嵌套字段同源闸递进（PR #154–#159，`0328` → `0852`）：`consume_dry_run_write_result_coherence`、`consume_dry_run_flag_coherence`、`consume_dry_run_write_called_coherence`、`consume_dry_run_ok_coherence`、`consume_dry_run_blocked_coherence`、`consume_dry_run_sap_leg_coherence`；均属业务案例轮，非交付工具线。`RUNS.md` 曾先写指针后补 `0328`/`0432`/`0540`/`0645` 详情（整理轮 `0952` 落盘债）。SAP 真实联调卡点未变。
+
+**12/10 0952 整理轮之后 5 工作轮（至本轮）**：连续 **#28** 干跑 SAP 卡点与速达联合/失败路径闸（PR #160–#165）：`consume_dry_run_writable_coherence` … `consume_dry_run_gate_failure_nested_coherence`、`consume_dry_run_gate_failure_status_message_coherence`；均属业务案例轮。SAP 真实联调卡点未变。
