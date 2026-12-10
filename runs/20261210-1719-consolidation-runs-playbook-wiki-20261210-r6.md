@@ -4,7 +4,7 @@
 |---|---|
 | 选题 | 整理轮：距 `0952` 满 6 工作轮 · 核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE |
 | 意义 | #28 连续六轮（PR #160–#166）已补齐速达腿干跑 SAP 联合不变量与闸失败路径 dry_run 同源闸；`RUNS.md` 曾缺 `1056`/`1620` 详情，须与 main 已验事实及 Wiki 进化阶梯一致 |
-| PR | （本轮 PR URL 见提交后更新） |
+| PR | https://github.com/louie28lee/auto-iteration-loop/pull/19 |
 | 210.5173 | n/a |
 | 证据 | 对照 `runs/20261210-1056` 至 `runs/20261210-1620`；未改 REPBOM 业务代码 |
 | 新坑 | 无（实例 `deploy.lock` 仅补 `1056` 出处） |
