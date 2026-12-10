@@ -1,6 +1,6 @@
 # CNLD 进行中案例
 
-整理轮：`runs/20261205-0034-dreaming-asset-boundary.md` · `runs/20261207-2343-consolidation-runs-playbook-wiki.md` · `runs/20261208-0730-consolidation-runs-playbook-wiki.md` · `runs/20261208-1505-consolidation-runs-playbook-wiki.md` · `runs/20261208-2225-consolidation-runs-playbook-wiki.md` · `runs/20261209-0456-consolidation-runs-playbook-wiki.md` · `runs/20261209-1120-consolidation-runs-playbook-wiki-20261209-r2.md` · `runs/20261209-1852-consolidation-runs-playbook-wiki-20261209-r3.md` · `runs/20261210-0225-consolidation-runs-playbook-wiki-20261210-r4.md`。队列规则在仓根 `LOOP.md`。
+整理轮：`runs/20261205-0034-dreaming-asset-boundary.md` · `runs/20261207-2343-consolidation-runs-playbook-wiki.md` · `runs/20261208-0730-consolidation-runs-playbook-wiki.md` · `runs/20261208-1505-consolidation-runs-playbook-wiki.md` · `runs/20261208-2225-consolidation-runs-playbook-wiki.md` · `runs/20261209-0456-consolidation-runs-playbook-wiki.md` · `runs/20261209-1120-consolidation-runs-playbook-wiki-20261209-r2.md` · `runs/20261209-1852-consolidation-runs-playbook-wiki-20261209-r3.md` · `runs/20261210-0225-consolidation-runs-playbook-wiki-20261210-r4.md` · `runs/20261210-0952-consolidation-runs-playbook-wiki-20261210-r5.md`。队列规则在仓根 `LOOP.md`。
 
 ## 业务案例 #28（ZPP39A 批量预览）
 
@@ -9,7 +9,7 @@
 | Issue | https://github.com/louie28lee/REPBOM/issues/28 |
 | 速达腿最后一次业务推进 | 2026-12-10 08:52 · `runs/20261210-0852-issue28-consume-dry-run-sap-leg-coherence-210.md` · PR #159 · `b3966abc` · 210 v1.12.135 |
 | 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；含 `consume_dry_run_sap_leg_coherence` 等；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
-| 递进记录 | #123 干跑 `1140` · … · #158 blocked `0748` · #159 sap_leg_coherence `0852` |
+| 递进记录 | #123 干跑 `1140` · … · #154 write_result `0328` · #155 flag `0432` · #156 write_called `0540` · #157 ok `0645` · #158 blocked `0748` · #159 sap_leg `0852` |
 | 更早的业务步 | PR #32 批量预览契约 · PR #30 行 id 与离线消费闸 |
 | SAP 腿（真实联调） | **未开始**。仍缺获准 S4D/300→210 只读预览路由；速达腿已为核准路由预置 HTTP 契约，**不等于** SAP 联调可跑 |
 
@@ -74,3 +74,5 @@
 **12/09 1120 整理轮之后 6 工作轮**：连续 **#28** 消费行与预览对齐及 `row_alignment` 核心键冒烟（PR #141–#147，`1227`–`1748`）；均属业务案例轮，非交付工具线。SAP 真实联调卡点未变。
 
 **12/09 1852 整理轮之后 6 工作轮**：连续 **#28** 预览/干跑可观测递进（PR #148–#153，`1956` → `0125`）：`preview_prefix_coherence`、`consume_write_eligible_coherence`、`preview_final_vornr_allowed_coherence`、`consume_row_status_suggest_coherence`、`consume_batch_status_ok_coherence`、`consume_dry_run_p_write_coherence`；均属业务案例轮，非交付工具线。SAP 真实联调卡点未变。
+
+**12/10 0225 整理轮之后 6 工作轮**：连续 **#28** 干跑嵌套字段同源闸递进（PR #154–#159，`0328` → `0852`）：`consume_dry_run_write_result_coherence`、`consume_dry_run_flag_coherence`、`consume_dry_run_write_called_coherence`、`consume_dry_run_ok_coherence`、`consume_dry_run_blocked_coherence`、`consume_dry_run_sap_leg_coherence`；均属业务案例轮，非交付工具线。`RUNS.md` 曾先写指针后补 `0328`/`0432`/`0540`/`0645` 详情（整理轮 `0952` 落盘债）。SAP 真实联调卡点未变。

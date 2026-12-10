@@ -36,7 +36,7 @@
 | 验收槽全自动（含合并） | **CNLD 常态**：业务片 + `accept210 --accept-pr` + `gh pr merge`；整理轮 **n/a** | `instances/cnld/ACCEPTANCE.md` · #45/#44 工作轮样本 `runs/20261207-2055` |
 | 生产写入门禁可核对 | **只读暴露 + 签收固化**；上生产仍人授权 | PR #40/#46 · `runs/20261205-0048` · `runs/20261205-0200` |
 | 共用 Wiki / 跨 Agent 冷启动 | **过渡形态**：本文件 + issue #2；尚未有秒级依赖服务 | issue #2 主理人决定 2026-12-07 |
-| 业务由 Agent 闭环（终态 §5） | **部分**：#45 实例边界、#44 至第二十九片（PR #122）；#28 速达腿干跑/预览一致闸已验至 PR #153（`consume_dry_run_p_write_coherence` 等），SAP 真实联调仍卡外部路由 | `instances/cnld/CASES.md` · `runs/20261210-0125` |
+| 业务由 Agent 闭环（终态 §5） | **部分**：#45 实例边界、#44 至第二十九片（PR #122）；#28 速达腿干跑/预览一致闸已验至 PR #159（`consume_dry_run_sap_leg_coherence` 等，210 v1.12.135），SAP 真实联调仍卡外部路由 | `instances/cnld/CASES.md` · `runs/20261210-0852` |
 | 主轴 §8 更高阶（未列细项） | **无证据**（本仓未引用 Vault 逐步验收表） | — |
 
 ---
@@ -148,3 +148,17 @@
 - **实例**：`ACCEPTANCE.md` 已与 PR #153 对齐（工作轮落盘）；`CASES.md` 递进与队列段本轮补全。
 
 详情：`runs/20261210-0225-consolidation-runs-playbook-wiki-20261210-r4.md`。
+
+---
+
+## 11. 本轮整理摘要（2026-12-10 上午）
+
+距 `runs/20261210-0225` 满 **6** 工作轮（#28 PR #154–#159，`0328` → `0852`）：
+
+- **选题类**：连续六轮均为 **#28** 业务案例（干跑 `consume` 嵌套字段与 `sap_leg` / instance-boundary 同源闸）；**不是** 交付工具线。
+- **#28**：速达腿冒烟闸扩展至 `consume_dry_run_sap_leg_coherence`（PR #159，210 v1.12.135）；SAP **真实联调** 仍卡外部路由证据三件事实。解除条件不变。
+- **RUNS 落盘债**：Mac mini 工作轮已写 `RUNS.md` 指针（`29c492a`/`98bf081`），但 `0328`/`0432`/`0540`/`0645` 详情曾滞留在未合分支；本轮从 `166dd2d`–`b047455` 补全，与 D3「指针须有详情」对齐。
+- **PLAYBOOK/PITFALLS**：核对 6 条工作轮与现行条目 **无撤销**；六轮均有「预测」节，偏差均写「无」。
+- **实例**：`ACCEPTANCE.md` / `CASES.md` 已与 PR #159 对齐；`CASES` 补 `0225` 后六轮队列段。
+
+详情：`runs/20261210-0952-consolidation-runs-playbook-wiki-20261210-r5.md`。
