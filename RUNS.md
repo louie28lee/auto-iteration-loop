@@ -4,10 +4,13 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-10 17:19 +0800 | `runs/20261210-1719-consolidation-runs-playbook-wiki-20261210-r6.md` | 整理轮：0952 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE | n/a | （本轮 PR） |
+| 2026-12-10 16:20 +0800 | `runs/20261210-1620-issue28-consume-dry-run-gate-failure-dry-run-flag-210.md` | #28 干跑闸失败路径 dry_run 显式同源闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/166 · `10843d3c` |
 | 2026-12-10 15:15 +0800 | `runs/20261210-1515-issue28-consume-dry-run-gate-failure-status-message-210.md` | #28 干跑闸失败路径 consume status/message/rows 同源闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/165 · `7d676e57` |
 | 2026-12-10 14:10 +0800 | `runs/20261210-1410-issue28-consume-dry-run-gate-failure-nested-210.md` | #28 干跑闸失败路径 consume 嵌套字段同源闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/163 · `c26e7447` |
 | 2026-12-10 13:06 +0800 | `runs/20261210-1306-issue28-consume-dry-run-sap-leg-blocked-suda-gate-210.md` | #28 干跑 SAP 腿卡点下本地闸全过时速达须通过 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/162 · `aab5e68d` |
 | 2026-12-10 12:02 +0800 | `runs/20261210-1202-issue28-consume-dry-run-sap-leg-suda-success-210.md` | #28 干跑 SAP 腿卡点与速达成功联合不变量闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/161 · `c8290fd7` |
+| 2026-12-10 10:56 +0800 | `runs/20261210-1056-issue28-consume-dry-run-writable-coherence-210.md` | #28 干跑 consume.writable 与 write_eligible 同源闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/160 · `cfcb31f0` |
 | 2026-12-10 09:52 +0800 | `runs/20261210-0952-consolidation-runs-playbook-wiki-20261210-r5.md` | 整理轮：0225 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE | n/a | https://github.com/louie28lee/auto-iteration-loop/pull/15 |
 | 2026-12-10 08:52 +0800 | `runs/20261210-0852-issue28-consume-dry-run-sap-leg-coherence-210.md` | #28 干跑 sap_leg 与 instance-boundary 同源闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/159 · `b3966abc` |
 | 2026-12-10 07:48 +0800 | `runs/20261210-0748-issue28-consume-dry-run-blocked-coherence-210.md` | #28 干跑 consume.blocked 与 ok 同源闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/158 · `a76d92bc` |
