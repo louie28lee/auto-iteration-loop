@@ -7,7 +7,7 @@
 | 项 | 事实 |
 |---|---|
 | Issue | https://github.com/louie28lee/REPBOM/issues/28 |
-| 速达腿最后一次业务推进 | 2026-12-10 20:35 · `runs/20261210-2035-issue28-consume-dry-run-gate-failure-binding-header-210.md` · PR #172 · `d537dd40` · 210 v1.12.144 |
+| 速达腿最后一次业务推进 | 2026-12-10 21:38 · `runs/20261210-2138-issue28-consume-dry-run-gate-failure-write-called-210.md` · PR #174 · `bd3b481f` · 210 v2.0.1 |
 | 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；含失败路径 `consume_dry_run_gate_failure_binding_header_coherence` 等干跑同源闸；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
 | 递进记录 | #123 干跑 `1140` · … · #170 gate_failure_sap_leg `1930` · #172 gate_failure_binding_header `2035` |
 | 更早的业务步 | PR #32 批量预览契约 · PR #30 行 id 与离线消费闸 |
