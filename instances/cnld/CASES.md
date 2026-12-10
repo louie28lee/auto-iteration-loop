@@ -7,9 +7,9 @@
 | 项 | 事实 |
 |---|---|
 | Issue | https://github.com/louie28lee/REPBOM/issues/28 |
-| 速达腿最后一次业务推进 | 2026-12-10 16:20 · `runs/20261210-1620-issue28-consume-dry-run-gate-failure-dry-run-flag-210.md` · PR #166 · `10843d3c` · 210 v1.12.141 |
-| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；含失败路径 `consume_dry_run_gate_failure_dry_run_flag_coherence` 等干跑同源闸；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
-| 递进记录 | #123 干跑 `1140` · … · #165 gate_failure_status_message `1515` · #166 gate_failure_dry_run_flag `1620` |
+| 速达腿最后一次业务推进 | 2026-12-10 18:30 · `runs/20261210-1830-issue28-consume-dry-run-gate-failure-write-eligible-210.md` · PR #168 · `8f359400` · 210 v1.12.142 |
+| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；含失败路径 `consume_dry_run_gate_failure_write_eligible_coherence` 等干跑同源闸；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
+| 递进记录 | #123 干跑 `1140` · … · #166 gate_failure_dry_run_flag `1620` · #168 gate_failure_write_eligible `1830` |
 | 更早的业务步 | PR #32 批量预览契约 · PR #30 行 id 与离线消费闸 |
 | SAP 腿（真实联调） | **未开始**。仍缺获准 S4D/300→210 只读预览路由；速达腿已为核准路由预置 HTTP 契约，**不等于** SAP 联调可跑 |
 
