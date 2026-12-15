@@ -4,6 +4,8 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-16 07:30 +0800 | `runs/20261216-0730-consolidation-runs-playbook-wiki-20261216-r8.md` | 整理轮：2352 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE | n/a | https://github.com/louie28lee/auto-iteration-loop/pull/22 |
+| 2026-12-15 23:52 +0800 | `runs/20261215-2352-consolidation-runs-playbook-wiki-20261215-r7.md` | 整理轮：1719 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE | n/a | 同 PR #22（原 #21 取代） |
 | 2026-12-16 06:28 +0800 | `runs/20261216-0628-issue28-consume-dry-run-gate-failure-blocked-210.md` | #28 blocked 显式闸续验：Ruijie 连上无 172.17 路由 / DKWAN Invalid | fail | `d7463f08` · https://github.com/louie28lee/REPBOM/pull/185 |
 | 2026-12-16 05:24 +0800 | `runs/20261216-0524-issue28-consume-dry-run-gate-failure-blocked-210.md` | #28 blocked 显式闸续验：DKWAN Invalid / 无 auth / IT01 亦不可达 | fail | `d7463f08` · https://github.com/louie28lee/REPBOM/pull/185 |
 | 2026-12-16 04:13 +0800 | `runs/20261216-0413-issue28-consume-dry-run-gate-failure-blocked-210.md` | #28 blocked 显式闸续验：ovpn 落盘、DKWAN仍 Invalid | fail | `d7463f08` · https://github.com/louie28lee/REPBOM/pull/185 |
