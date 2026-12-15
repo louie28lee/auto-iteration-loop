@@ -4,7 +4,7 @@
 |---|---|
 | 选题 | 整理轮：距 `1719` 满 6 工作轮 · 核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE |
 | 意义 | #28 连续六轮（PR #168–#175、#184）补齐速达腿干跑闸失败路径可观测闸至 `writable`；`RUNS.md` 缺 `1830` 详情；`CASES` 队列段误写「2 工作轮」；Wiki §2 仍停在 PR #166 |
-| PR | https://github.com/louie28lee/auto-iteration-loop/pull/TBD |
+| PR | https://github.com/louie28lee/auto-iteration-loop/pull/21 |
 | 210.5173 | n/a |
 | 证据 | 对照 `runs/20261210-1830` 至 `runs/20261215-2248`；未改 REPBOM 业务代码 |
 | 新坑 | 无 |
@@ -56,7 +56,7 @@
 slug: consolidation-runs-playbook-wiki-20261215-r7
 topic: 整理轮：1719 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE
 meaning: 补 PR168-184 runs/CASES/Wiki 对齐，SAP 腿卡点不变
-pr: https://github.com/louie28lee/auto-iteration-loop/pull/TBD
+pr: https://github.com/louie28lee/auto-iteration-loop/pull/21
 acceptance_210_5173: n/a
 evidence: WIKI-HOME §13; CASES至PR184; runs 1830-2248; main ACCEPTANCE 已对齐
 pitfalls_added: 无
