@@ -2,7 +2,7 @@
 
 ## 选题与意义
 
-- **选题**：`CASES.md` 开放业务 **#28** 速达腿递进（整理轮 `2349` 后第 3 工作轮；续 PR #185 / `runs/20261216-0202`）；业务案例轮。
+- **选题**：`CASES.md` 开放业务 **#28** 速达腿递进（整理轮 `2352` 后第 3 工作轮；续 PR #185 / `runs/20261216-0202`）；业务案例轮。
 - **意义**：`consume_dry_run_gate_failure_blocked_coherence` 在闸失败路径独立可观测，保证 `api_ok=false` 时 `consume.blocked=true`，与 `consume_dry_run_blocked_coherence` 可审计对齐；速达腿为 SAP 联调前压缩误报面。
 - **SAP 腿卡点（三件事）**
   1. **卡在哪条证据**：`docs/receipts/20261202-zpp39a-sap-preview-id-contract.md`、`docs/receipts/20261204-zpp39a-sap-210-route-evidence.md` 仍 **未证实** 获准 SM59/HTTP→`POST /api/routing-fb-rules/preview`。

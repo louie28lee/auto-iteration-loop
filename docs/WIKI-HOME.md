@@ -36,7 +36,7 @@
 | 验收槽全自动（含合并） | **CNLD 常态**：业务片 + `accept210 --accept-pr` + `gh pr merge`；整理轮 **n/a** | `instances/cnld/ACCEPTANCE.md` · #45/#44 工作轮样本 `runs/20261207-2055` |
 | 生产写入门禁可核对 | **只读暴露 + 签收固化**；上生产仍人授权 | PR #40/#46 · `runs/20261205-0048` · `runs/20261205-0200` |
 | 共用 Wiki / 跨 Agent 冷启动 | **过渡形态**：本文件 + issue #2；尚未有秒级依赖服务 | issue #2 主理人决定 2026-12-07 |
-| 业务由 Agent 闭环（终态 §5） | **部分**：#45 实例边界、#44 至第二十九片（PR #122）；#28 速达腿干跑/预览一致闸已验至 PR #166（`consume_dry_run_gate_failure_dry_run_flag_coherence` 等，210 v1.12.141），SAP 真实联调仍卡外部路由 | `instances/cnld/CASES.md` · `runs/20261210-1620` |
+| 业务由 Agent 闭环（终态 §5） | **部分**：#45 实例边界、#44 至第二十九片（PR #122）；#28 速达腿干跑/预览一致闸已验至 PR #184（`consume_dry_run_gate_failure_writable_coherence`，210 v2.0.5）；PR #185 blocked 闸开放待槽验；SAP 真实联调仍卡外部路由 | `instances/cnld/CASES.md` · `runs/20261215-2248` |
 | 主轴 §8 更高阶（未列细项） | **无证据**（本仓未引用 Vault 逐步验收表） | — |
 
 ---
@@ -176,3 +176,31 @@
 - **实例**：`ACCEPTANCE.md` / `CASES.md` 与 PR #166 冒烟通过条件对齐。
 
 详情：`runs/20261210-1719-consolidation-runs-playbook-wiki-20261210-r6.md`。
+
+---
+
+## 13. 本轮整理摘要（2026-12-15）
+
+距 `runs/20261210-1719` 满 **6** 工作轮（#28 PR #168–#175、#184，`1830` → `2248`；GitHub 无 #169/#171/#173）：
+
+- **选题类**：连续六轮均为 **#28** 业务案例（干跑闸失败路径 write_eligible / SAP 腿不变量 / binding_header 缺席 / write_called / p_write / writable 显式闸）；**不是** 交付工具线。
+- **#28**：速达腿冒烟闸扩展至 `consume_dry_run_gate_failure_writable_coherence`（PR #184，210 v2.0.5）；SAP **真实联调** 仍卡外部路由证据三件事实。解除条件不变。
+- **RUNS 落盘债**：`1830`（PR #168）仅有 `RUNS.md` 指针、无 `runs/` 详情直至整理轮自签收回执补全；r7 曾开 PR #21 滞留，与 r8 同 PR #22 合入。
+- **PLAYBOOK/PITFALLS**：核对 6 条工作轮与现行条目 **无撤销**；D3 补 `1830` 指针无详情样本。
+- **实例**：`ACCEPTANCE.md` / `CASES.md` 与 PR #184 冒烟通过条件已对齐（main）。
+
+详情：`runs/20261215-2352-consolidation-runs-playbook-wiki-20261215-r7.md`。
+
+---
+
+## 14. 本轮整理摘要（2026-12-16）
+
+距 `runs/20261215-2352` 满 **6** 工作轮（#28 PR #185 续验，`0056` → `0628`；同一 `d7463f08`）：
+
+- **选题类**：六轮均为 **#28** 业务案例 **续验**（blocked 失败路径显式闸）；因 Mac-mini **DKWAN Invalid / 无 172.17 路由** 未部署，**不是**交付工具线，**不是**六轮新契约合并。
+- **#28**：槽上最后一验仍为 PR #184；PR #185 开放，pass 后 `ACCEPTANCE` 须补 `consume_dry_run_gate_failure_blocked_coherence`。SAP **真实联调** 卡点不变。
+- **节点**：实例 `PITFALLS.md` 固化 DKWAN/Ruijie/iCloud ovpn 与 `auth.txt` 要求；与 `PLAYBOOK.md` C3b 一致。
+- **PLAYBOOK/PITFALLS**：仓根表 **无撤销**；D3 补 PR #185 六续验与整理轮编号 `2352` 样本。
+- **实例**：`CASES.md` 队列段收束 2352 后六续验摘要。
+
+详情：`runs/20261216-0730-consolidation-runs-playbook-wiki-20261216-r8.md`。
