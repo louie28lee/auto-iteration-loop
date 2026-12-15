@@ -1,15 +1,15 @@
 # CNLD 进行中案例
 
-整理轮：`runs/20261205-0034-dreaming-asset-boundary.md` · `runs/20261207-2343-consolidation-runs-playbook-wiki.md` · `runs/20261208-0730-consolidation-runs-playbook-wiki.md` · `runs/20261208-1505-consolidation-runs-playbook-wiki.md` · `runs/20261208-2225-consolidation-runs-playbook-wiki.md` · `runs/20261209-0456-consolidation-runs-playbook-wiki.md` · `runs/20261209-1120-consolidation-runs-playbook-wiki-20261209-r2.md` · `runs/20261209-1852-consolidation-runs-playbook-wiki-20261209-r3.md` · `runs/20261210-0225-consolidation-runs-playbook-wiki-20261210-r4.md` · `runs/20261210-0952-consolidation-runs-playbook-wiki-20261210-r5.md` · `runs/20261210-1719-consolidation-runs-playbook-wiki-20261210-r6.md`。队列规则在仓根 `LOOP.md`。
+整理轮：`runs/20261205-0034-dreaming-asset-boundary.md` · `runs/20261207-2343-consolidation-runs-playbook-wiki.md` · `runs/20261208-0730-consolidation-runs-playbook-wiki.md` · `runs/20261208-1505-consolidation-runs-playbook-wiki.md` · `runs/20261208-2225-consolidation-runs-playbook-wiki.md` · `runs/20261209-0456-consolidation-runs-playbook-wiki.md` · `runs/20261209-1120-consolidation-runs-playbook-wiki-20261209-r2.md` · `runs/20261209-1852-consolidation-runs-playbook-wiki-20261209-r3.md` · `runs/20261210-0225-consolidation-runs-playbook-wiki-20261210-r4.md` · `runs/20261210-0952-consolidation-runs-playbook-wiki-20261210-r5.md` · `runs/20261210-1719-consolidation-runs-playbook-wiki-20261210-r6.md` · `runs/20261215-2352-consolidation-runs-playbook-wiki-20261215-r7.md`。队列规则在仓根 `LOOP.md`。
 
 ## 业务案例 #28（ZPP39A 批量预览）
 
 | 项 | 事实 |
 |---|---|
 | Issue | https://github.com/louie28lee/REPBOM/issues/28 |
-| 速达腿最后一次业务推进 | 2026-12-10 21:38 · `runs/20261210-2138-issue28-consume-dry-run-gate-failure-write-called-210.md` · PR #174 · `bd3b481f` · 210 v2.0.1 |
-| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；含失败路径 `consume_dry_run_gate_failure_write_called_coherence` 等干跑同源闸；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
-| 递进记录 | #123 干跑 `1140` · … · #172 gate_failure_binding_header `2035` · #174 gate_failure_write_called `2138` |
+| 速达腿最后一次业务推进 | 2026-12-15 22:48 · `runs/20261215-2248-issue28-consume-dry-run-gate-failure-writable-210.md` · PR #184 · `800ae14d` · 210 v2.0.5 |
+| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；含失败路径 `consume_dry_run_gate_failure_writable_coherence` 等干跑同源闸；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
+| 递进记录 | #123 干跑 `1140` · … · #175 gate_failure_p_write `2245` · #184 gate_failure_writable `2248` |
 | 更早的业务步 | PR #32 批量预览契约 · PR #30 行 id 与离线消费闸 |
 | SAP 腿（真实联调） | **未开始**。仍缺获准 S4D/300→210 只读预览路由；速达腿已为核准路由预置 HTTP 契约，**不等于** SAP 联调可跑 |
 
@@ -79,4 +79,4 @@
 
 **12/10 0952 整理轮之后 6 工作轮**：连续 **#28** 干跑 SAP 卡点与速达联合/失败路径闸（PR #160–#166，无 #164；`1056` → `1620`）：`consume_dry_run_writable_coherence`、`consume_dry_run_sap_leg_suda_success_coherence`、`consume_dry_run_sap_leg_blocked_suda_gate_coherence`、`consume_dry_run_gate_failure_nested_coherence`、`consume_dry_run_gate_failure_status_message_coherence`、`consume_dry_run_gate_failure_dry_run_flag_coherence`；均属业务案例轮，非交付工具线。`RUNS.md` 曾缺 `1056`（滞留 `feat/consolidation-20261210-after-0225-6-work`）与 `1620`（滞留 `run/20261210-1410-*` 至整理轮 `1719` 落盘）；`1056` 偏差印证实例 `deploy.lock` 坑（D2 非零偏差）。SAP 真实联调卡点未变。
 
-**12/10 1719 整理轮之后 2 工作轮**：连续 **#28** 失败路径干跑闸（PR #168–#170，`1830`–`1930`）：`consume_dry_run_gate_failure_write_eligible_coherence`、`consume_dry_run_gate_failure_sap_leg_coherence`；均属业务案例轮，非交付工具线。SAP 真实联调卡点未变。
+**12/10 1719 整理轮之后 6 工作轮**：连续 **#28** 失败路径干跑闸递进（PR #168–#175、#184，无 #169/#171/#173；`1830` → `2248`）：`consume_dry_run_gate_failure_write_eligible_coherence`、`consume_dry_run_gate_failure_sap_leg_coherence`、`consume_dry_run_gate_failure_binding_header_coherence`、`consume_dry_run_gate_failure_write_called_coherence`、`consume_dry_run_gate_failure_p_write_coherence`、`consume_dry_run_gate_failure_writable_coherence`；均属业务案例轮，非交付工具线。`RUNS.md` 曾有 `1830`（PR #168）指针无详情（整理轮 `2352` 自签收回执补全，见 D3）。主版本线 1.12.142→2.0.5（PR #179 等大版本闸夹在中间，210 以各轮 `runs/` `source_sha` 为准）。SAP 真实联调卡点未变。
