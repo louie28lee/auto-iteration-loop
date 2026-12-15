@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-15 23:52 +0800 | `runs/20261215-2352-consolidation-runs-playbook-wiki-20261215-r7.md` | 整理轮：1719 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE | n/a | （PR 待开） |
 | 2026-12-15 22:48 +0800 | `runs/20261215-2248-issue28-consume-dry-run-gate-failure-writable-210.md` | #28 干跑闸失败路径 writable 显式闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/184 · `800ae14d` |
 | 2026-12-10 22:45 +0800 | `runs/20261210-2245-issue28-consume-dry-run-gate-failure-p-write-210.md` | #28 干跑闸失败路径 p_write 显式闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/175 · `2027fdd3` |
 | 2026-12-10 21:38 +0800 | `runs/20261210-2138-issue28-consume-dry-run-gate-failure-write-called-210.md` | #28 干跑闸失败路径 write_called 显式闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/174 · `bd3b481f` |
