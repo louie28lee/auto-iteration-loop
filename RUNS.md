@@ -4,6 +4,9 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-16 03:06 +0800 | `runs/20261216-0306-issue28-consume-dry-run-gate-failure-blocked-210.md` | #28 blocked 显式闸续验：DKWAN 无效 / 无 172.17 路由 | fail | `d7463f08` · https://github.com/louie28lee/REPBOM/pull/185 |
+| 2026-12-16 02:02 +0800 | `runs/20261216-0202-issue28-consume-dry-run-gate-failure-blocked-210.md` | #28 blocked 显式闸续验：PR #185 + rebase；210 仍不可达 | fail | `d7463f08` · https://github.com/louie28lee/REPBOM/pull/185 |
+| 2026-12-16 00:56 +0800 | `runs/20261216-0056-issue28-consume-dry-run-gate-failure-blocked-210.md` | #28 干跑闸失败路径 blocked 显式闸 + 210 待续验 | fail | 本地实现 · GitHub/210 不可达 |
 | 2026-12-15 22:48 +0800 | `runs/20261215-2248-issue28-consume-dry-run-gate-failure-writable-210.md` | #28 干跑闸失败路径 writable 显式闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/184 · `800ae14d` |
 | 2026-12-10 22:45 +0800 | `runs/20261210-2245-issue28-consume-dry-run-gate-failure-p-write-210.md` | #28 干跑闸失败路径 p_write 显式闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/175 · `2027fdd3` |
 | 2026-12-10 21:38 +0800 | `runs/20261210-2138-issue28-consume-dry-run-gate-failure-write-called-210.md` | #28 干跑闸失败路径 write_called 显式闸 + 210 ZPP39A 冒烟 | pass | https://github.com/louie28lee/REPBOM/pull/174 · `bd3b481f` |
