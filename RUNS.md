@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-16 04:13 +0800 | `runs/20261216-0413-issue28-consume-dry-run-gate-failure-blocked-210.md` | #28 blocked 显式闸续验：ovpn 落盘、DKWAN仍 Invalid | fail | `d7463f08` · https://github.com/louie28lee/REPBOM/pull/185 |
 | 2026-12-16 03:06 +0800 | `runs/20261216-0306-issue28-consume-dry-run-gate-failure-blocked-210.md` | #28 blocked 显式闸续验：DKWAN 无效 / 无 172.17 路由 | fail | `d7463f08` · https://github.com/louie28lee/REPBOM/pull/185 |
 | 2026-12-16 02:02 +0800 | `runs/20261216-0202-issue28-consume-dry-run-gate-failure-blocked-210.md` | #28 blocked 显式闸续验：PR #185 + rebase；210 仍不可达 | fail | `d7463f08` · https://github.com/louie28lee/REPBOM/pull/185 |
 | 2026-12-16 00:56 +0800 | `runs/20261216-0056-issue28-consume-dry-run-gate-failure-blocked-210.md` | #28 干跑闸失败路径 blocked 显式闸 + 210 待续验 | fail | 本地实现 · GitHub/210 不可达 |
