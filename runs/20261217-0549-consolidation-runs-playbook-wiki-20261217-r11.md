@@ -4,7 +4,7 @@
 |---|---|
 | 选题 | 整理轮：距 `2230` 满 6 工作轮 · 核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE |
 | 意义 | PR #197–#202 六轮 #28 失败路径 false/null 闸已在槽通过；`ACCEPTANCE`/`Wiki §2` 滞后于 #202；`CASES` 队列段未记 2230 后六轮 |
-| PR | （本轮 auto-iteration-loop PR） |
+| PR | https://github.com/louie28lee/auto-iteration-loop/pull/25 |
 | 210.5173 | n/a |
 | 证据 | 对照 `runs/20261216-2328`–`0449` 与槽现行 `8b2846ed` v2.0.17；REPBOM 签收回执 PR #197–#202 |
 | 新坑 | 无 |
@@ -56,7 +56,7 @@
 slug: consolidation-runs-playbook-wiki-20261217-r11
 topic: 整理轮：2230 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE
 meaning: #28 PR197-202 槽验已齐，补 ACCEPTANCE write_result_null 与 Wiki/CASES 至 PR202，SAP 腿不变
-pr: TBD
+pr: https://github.com/louie28lee/auto-iteration-loop/pull/25
 acceptance_210_5173: n/a
 evidence: WIKI §17; CASES PR202; ACCEPTANCE write_result_null; runs 2328-0449
 pitfalls_added: 无
