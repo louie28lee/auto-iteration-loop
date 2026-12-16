@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-16 19:12 +0800 | `runs/20261216-1912-issue28-consume-dry-run-gate-failure-message-nonempty-210.md` | #28 干跑闸失败路径 message 非空独立显式闸 PR #194 210 验收 + 合并 | pass | `6450c17d` · https://github.com/louie28lee/REPBOM/pull/194 |
 | 2026-12-16 18:10 +0800 | `runs/20261216-1810-issue28-consume-dry-run-gate-failure-status-not-ok-210.md` | #28 干跑闸失败路径 status 不得为批 ok 显式闸 PR #193 210 验收 + 合并 | pass | `28d4614f` · https://github.com/louie28lee/REPBOM/pull/193 |
 | 2026-12-16 17:05 +0800 | `runs/20261216-1705-issue28-consume-dry-run-gate-failure-status-nonempty-210.md` | #28 干跑闸失败路径 status 非空显式闸 PR #192 210 验收 + 合并 | pass | `03bfea3f` · https://github.com/louie28lee/REPBOM/pull/192 |
 | 2026-12-16 16:00 +0800 | `runs/20261216-1600-issue28-consume-dry-run-gate-failure-message-210.md` | #28 干跑闸失败路径 message 显式闸 PR #191 210 验收 + 合并 | pass | `69d00c26` · https://github.com/louie28lee/REPBOM/pull/191 |
