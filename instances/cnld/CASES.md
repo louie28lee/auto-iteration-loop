@@ -1,16 +1,16 @@
 # CNLD 进行中案例
 
-整理轮：`runs/20261205-0034-dreaming-asset-boundary.md` · `runs/20261207-2343-consolidation-runs-playbook-wiki.md` · `runs/20261208-0730-consolidation-runs-playbook-wiki.md` · `runs/20261208-1505-consolidation-runs-playbook-wiki.md` · `runs/20261208-2225-consolidation-runs-playbook-wiki.md` · `runs/20261209-0456-consolidation-runs-playbook-wiki.md` · `runs/20261209-1120-consolidation-runs-playbook-wiki-20261209-r2.md` · `runs/20261209-1852-consolidation-runs-playbook-wiki-20261209-r3.md` · `runs/20261210-0225-consolidation-runs-playbook-wiki-20261210-r4.md` · `runs/20261210-0952-consolidation-runs-playbook-wiki-20261210-r5.md` · `runs/20261210-1719-consolidation-runs-playbook-wiki-20261210-r6.md` · `runs/20261215-2352-consolidation-runs-playbook-wiki-20261215-r7.md` · `runs/20261216-0730-consolidation-runs-playbook-wiki-20261216-r8.md` · `runs/20261216-1453-consolidation-runs-playbook-wiki-20261216-r9.md` · `runs/20261216-2230-consolidation-runs-playbook-wiki-20261216-r10.md`。队列规则在仓根 `LOOP.md`。
+整理轮：`runs/20261205-0034-dreaming-asset-boundary.md` · `runs/20261207-2343-consolidation-runs-playbook-wiki.md` · `runs/20261208-0730-consolidation-runs-playbook-wiki.md` · `runs/20261208-1505-consolidation-runs-playbook-wiki.md` · `runs/20261208-2225-consolidation-runs-playbook-wiki.md` · `runs/20261209-0456-consolidation-runs-playbook-wiki.md` · `runs/20261209-1120-consolidation-runs-playbook-wiki-20261209-r2.md` · `runs/20261209-1852-consolidation-runs-playbook-wiki-20261209-r3.md` · `runs/20261210-0225-consolidation-runs-playbook-wiki-20261210-r4.md` · `runs/20261210-0952-consolidation-runs-playbook-wiki-20261210-r5.md` · `runs/20261210-1719-consolidation-runs-playbook-wiki-20261210-r6.md` · `runs/20261215-2352-consolidation-runs-playbook-wiki-20261215-r7.md` · `runs/20261216-0730-consolidation-runs-playbook-wiki-20261216-r8.md` · `runs/20261216-1453-consolidation-runs-playbook-wiki-20261216-r9.md` · `runs/20261216-2230-consolidation-runs-playbook-wiki-20261216-r10.md` · `runs/20261217-0549-consolidation-runs-playbook-wiki-20261217-r11.md`。队列规则在仓根 `LOOP.md`。
 
 ## 业务案例 #28（ZPP39A 批量预览）
 
 | 项 | 事实 |
 |---|---|
 | Issue | https://github.com/louie28lee/REPBOM/issues/28 |
-| 速达腿最后一次 **210 通过** | 2026-12-17 03:45 · `runs/20261217-0345-issue28-consume-dry-run-gate-failure-write-called-false-210.md` · PR #201 · `0c4ed685` · 210 v2.0.17 |
-| 速达腿 **开放 PR** | 无（#201 已合并 main）；下一递进见 issue #28 |
-| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；含失败路径 `consume_dry_run_gate_failure_*_coherence`（至 write_called_false 独立闸）；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
-| 递进记录 | #123 干跑 `1140` · … · #200 p_write_false `0242` · #201 write_called_false `0345` |
+| 速达腿最后一次 **210 通过** | 2026-12-17 04:49 · `runs/20261217-0449-issue28-consume-dry-run-gate-failure-write-result-null-210.md` · PR #202 · `8b2846ed` · 210 v2.0.17 |
+| 速达腿 **开放 PR** | 无（#202 已合并 main）；下一递进见 issue #28 |
+| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；含失败路径 `consume_dry_run_gate_failure_*_coherence`（至 `write_result_null` 独立闸）；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
+| 递进记录 | #123 干跑 `1140` · … · #201 write_called_false `0345` · #202 write_result_null `0449` |
 | 更早的业务步 | PR #32 批量预览契约 · PR #30 行 id 与离线消费闸 |
 | SAP 腿（真实联调） | **未开始**。仍缺获准 S4D/300→210 只读预览路由；速达腿已为核准路由预置 HTTP 契约，**不等于** SAP 联调可跑 |
 
@@ -85,5 +85,7 @@
 **12/16 0730 整理轮之后 6 工作轮**：连续 **#28** 失败路径干跑闸递进（PR #185–#190，`0833` → `1352`）：`consume_dry_run_gate_failure_blocked_coherence` 至 `consume_dry_run_gate_failure_status_coherence`；均属业务案例轮，非交付工具线。PR #185 在 r8 前已有同 SHA 六续验 fail（`0056`–`0628`），`0833` 路由可达后 pass（D2 写明前五轮卡点未发生），与 PR #133 `0030`/`0142` 双路径同型。SAP 真实联调卡点未变。
 
 **12/16 1453 整理轮之后 6 工作轮**：连续 **#28** 失败路径干跑闸递进（PR #191–#196，`1558` → `2122`）：`consume_dry_run_gate_failure_message_coherence` 至 `consume_dry_run_gate_failure_blocked_true_coherence`；均属业务案例轮，非交付工具线。PR #191–#194 工作轮已验合并但 `runs/` 详情直至整理轮 `2230` 自签收回执补全（D3 落盘债）。SAP 真实联调卡点未变。
+
+**12/16 2230 整理轮之后 6 工作轮**：连续 **#28** 失败路径干跑闸递进（PR #197–#202，`2328` → `0449`）：`consume_dry_run_gate_failure_ok_false_coherence` 至 `consume_dry_run_gate_failure_write_result_null_coherence`；均属业务案例轮，非交付工具线。六轮 `RUNS.md` 指针与 `runs/` 详情已在工作轮 PR #202 落盘；`ACCEPTANCE` 缺 `write_result_null` 直至整理轮 `0549`。SAP 真实联调卡点未变。
 
 **12/15 2352 整理轮之后 6 工作轮**：同一开放 **#28** PR #185（`0056` → `0628`）**续验**：`consume_dry_run_gate_failure_blocked_coherence` 代码已开 PR，六轮均 **210 fail**（Mac-mini DKWAN `(Invalid)` / 无 `172.17` 路由 / Ruijie 不承载槽路由）；属业务案例轮与 C3b 节点续验，**不是**交付工具线，**不是**六轮新合并。SAP 真实联调卡点未变。
