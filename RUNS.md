@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-17 06:54 +0800 | `runs/20261217-0654-issue28-consume-dry-run-gate-failure-dry-run-true-210.md` | #28 干跑闸失败路径 dry_run true 独立显式闸 PR #203 210 验收 + 合并 | pass | `25cd0059` · https://github.com/louie28lee/REPBOM/pull/203 |
 | 2026-12-17 05:49 +0800 | `runs/20261217-0549-consolidation-runs-playbook-wiki-20261217-r11.md` | 整理轮：2230 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE | n/a | https://github.com/louie28lee/auto-iteration-loop/pull/25 |
 | 2026-12-17 04:49 +0800 | `runs/20261217-0449-issue28-consume-dry-run-gate-failure-write-result-null-210.md` | #28 干跑闸失败路径 write_result null 独立显式闸 PR #202 210 验收 + 合并 | pass | `8b2846ed` · https://github.com/louie28lee/REPBOM/pull/202 |
 | 2026-12-17 03:45 +0800 | `runs/20261217-0345-issue28-consume-dry-run-gate-failure-write-called-false-210.md` | #28 干跑闸失败路径 write_called false 独立显式闸 PR #201 210 验收 + 合并 | pass | `0c4ed685` · https://github.com/louie28lee/REPBOM/pull/201 |
