@@ -2,7 +2,7 @@
 
 ## 选题与意义
 
-- **选题**：`CASES.md` 开放业务 **#28** 速达腿递进 PR #190（整理轮 `0729` 后第 5 工作轮；承接 PR #189 merged）。
+- **选题**：`CASES.md` 开放业务 **#28** 速达腿递进 PR #190（整理轮 `0730` 后第 6 工作轮；承接 PR #189 merged）。
 - **意义**：槽上验收 `consume_dry_run_gate_failure_status_coherence`，在 `api_ok=false` 时显式断言 `consume.status` 非空且不得为批 `ok`（与 status_message 内嵌检查同源、独立可观测）；SAP 真实联调仍等外部路由证据。
 - **SAP 腿卡点（三件事）**
   1. **卡在哪条证据**：`docs/receipts/20261202-zpp39a-sap-preview-id-contract.md`、`docs/receipts/20261204-zpp39a-sap-210-route-evidence.md` 仍 **未证实** 获准 SM59/HTTP→`POST /api/routing-fb-rules/preview`。
