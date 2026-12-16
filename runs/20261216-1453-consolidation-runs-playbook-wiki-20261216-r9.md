@@ -4,7 +4,7 @@
 |---|---|
 | 选题 | 整理轮：距 `0730` 满 6 工作轮 · 核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE |
 | 意义 | PR #185–#190 六轮 #28 失败路径显式闸已在槽通过；`WIKI §14` 仍写 #185 开放、`CASES` 止于 #187，须与 `ACCEPTANCE`（已至 status 闸）对齐 |
-| PR | （合入后填）https://github.com/louie28lee/auto-iteration-loop/pull/ |
+| PR | https://github.com/louie28lee/auto-iteration-loop/pull/23 |
 | 210.5173 | n/a |
 | 证据 | 对照 `runs/20261216-0833` 至 `runs/20261216-1352`；槽 `74e1b8cf` v2.0.10 |
 | 新坑 | 无 |
@@ -56,7 +56,7 @@
 slug: consolidation-runs-playbook-wiki-20261216-r9
 topic: 整理轮：0730 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE
 meaning: #28 PR185-190 槽验已齐，文档与 Wiki 对齐至 status 闸，SAP 腿不变
-pr: https://github.com/louie28lee/auto-iteration-loop/pull/TBD
+pr: https://github.com/louie28lee/auto-iteration-loop/pull/23
 acceptance_210_5173: n/a
 evidence: WIKI §15; CASES PR190; PLAYBOOK D3 0833; ACCEPTANCE unchanged
 pitfalls_added: 无
