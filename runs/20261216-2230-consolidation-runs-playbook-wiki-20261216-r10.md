@@ -4,7 +4,7 @@
 |---|---|
 | 选题 | 整理轮：距 `1453` 满 6 工作轮 · 核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE |
 | 意义 | PR #191–#196 六轮 #28 失败路径闸已在槽通过；`CASES`/`Wiki §2` 仍止于 #190；#191–#194 缺 `runs/` 落盘；`ACCEPTANCE` 缺 `blocked_true` 登记 |
-| PR | （本轮 auto-iteration-loop PR） |
+| PR | https://github.com/louie28lee/auto-iteration-loop/pull/24 |
 | 210.5173 | n/a |
 | 证据 | 对照 REPBOM 签收回执 `210-accept-*`（PR 191–196）与 `runs/20261216-1558`–`2122`；槽现行 `bca786c5` v2.0.16 |
 | 新坑 | 无 |
@@ -56,7 +56,7 @@
 slug: consolidation-runs-playbook-wiki-20261216-r10
 topic: 整理轮：1453 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE
 meaning: #28 PR191-196 槽验已齐，补落盘与 Wiki/CASES/ACCEPTANCE blocked_true，SAP 腿不变
-pr: TBD
+pr: https://github.com/louie28lee/auto-iteration-loop/pull/24
 acceptance_210_5173: n/a
 evidence: WIKI §16; CASES PR196; ACCEPTANCE blocked_true; runs 1558-2122; receipts PR191-194 backfill
 pitfalls_added: 无

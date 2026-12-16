@@ -4,7 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
-| 2026-12-16 22:30 +0800 | `runs/20261216-2230-consolidation-runs-playbook-wiki-20261216-r10.md` | 整理轮：1453 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE | n/a | （本轮 PR） |
+| 2026-12-16 22:30 +0800 | `runs/20261216-2230-consolidation-runs-playbook-wiki-20261216-r10.md` | 整理轮：1453 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE | n/a | https://github.com/louie28lee/auto-iteration-loop/pull/24 |
 | 2026-12-16 21:22 +0800 | `runs/20261216-2122-issue28-consume-dry-run-gate-failure-blocked-true-210.md` | #28 干跑闸失败路径 blocked true 独立显式闸 PR #196 210 验收 + 合并 | pass | `bca786c5` · https://github.com/louie28lee/REPBOM/pull/196 |
 | 2026-12-16 20:17 +0800 | `runs/20261216-2017-issue28-consume-dry-run-gate-failure-rows-empty-210.md` | #28 干跑闸失败路径 rows 空独立显式闸 PR #195 210 验收 + 合并 | pass | `7fc72e44` · https://github.com/louie28lee/REPBOM/pull/195 |
 | 2026-12-16 19:12 +0800 | `runs/20261216-1912-issue28-consume-dry-run-gate-failure-message-nonempty-210.md` | #28 干跑闸失败路径 message 非空独立显式闸 PR #194 210 验收 + 合并 | pass | `6450c17d` · https://github.com/louie28lee/REPBOM/pull/194 |
