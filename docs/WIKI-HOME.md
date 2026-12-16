@@ -36,7 +36,7 @@
 | 验收槽全自动（含合并） | **CNLD 常态**：业务片 + `accept210 --accept-pr` + `gh pr merge`；整理轮 **n/a** | `instances/cnld/ACCEPTANCE.md` · #45/#44 工作轮样本 `runs/20261207-2055` |
 | 生产写入门禁可核对 | **只读暴露 + 签收固化**；上生产仍人授权 | PR #40/#46 · `runs/20261205-0048` · `runs/20261205-0200` |
 | 共用 Wiki / 跨 Agent 冷启动 | **过渡形态**：本文件 + issue #2；尚未有秒级依赖服务 | issue #2 主理人决定 2026-12-07 |
-| 业务由 Agent 闭环（终态 §5） | **部分**：#45 实例边界、#44 至第二十九片（PR #122）；#28 速达腿干跑/预览一致闸已验至 PR #190（`consume_dry_run_gate_failure_status_coherence`，210 v2.0.10 `74e1b8cf`）；SAP 真实联调仍卡外部路由 | `instances/cnld/CASES.md` · `runs/20261216-1352` |
+| 业务由 Agent 闭环（终态 §5） | **部分**：#45 实例边界、#44 至第二十九片（PR #122）；#28 速达腿干跑/预览一致闸已验至 PR #196（`consume_dry_run_gate_failure_blocked_true_coherence`，210 v2.0.16 `bca786c5`）；SAP 真实联调仍卡外部路由 | `instances/cnld/CASES.md` · `runs/20261216-2122` |
 | 主轴 §8 更高阶（未列细项） | **无证据**（本仓未引用 Vault 逐步验收表） | — |
 
 ---
@@ -218,3 +218,17 @@
 - **落盘 hygiene**：`runs/20261216-1352` 选题曾误写整理轮 `0729`，改为 `0730`。
 
 详情：`runs/20261216-1453-consolidation-runs-playbook-wiki-20261216-r9.md`。
+
+---
+
+## 16. 本轮整理摘要（2026-12-16 晚间）
+
+距 `runs/20261216-1453` 满 **6** 工作轮（#28 PR #191–#196，`1558` → `2122`）：
+
+- **选题类**：连续六轮均为 **#28** 业务案例（干跑闸失败路径 message / status 非空与非 ok / rows 空 / blocked true 独立显式闸）；**不是** 交付工具线。
+- **#28**：槽上 smoke 闸扩展至 `consume_dry_run_gate_failure_blocked_true_coherence`（PR #196，210 v2.0.16 `bca786c5`）；`ACCEPTANCE.md` 本轮补 blocked_true 闸（`195`/`196` 工作轮已扩冒烟列表）。SAP **真实联调** 仍卡外部路由证据三件事实。解除条件不变。
+- **RUNS 落盘债**：PR #191–#194 合并与签收回执已在 REPBOM `deployment/receipts`，本仓缺 `runs/` 详情与 `RUNS.md` 指针；本轮补四文件并与 `2017`/`2122` 对齐（D3）。
+- **PLAYBOOK/PITFALLS**：仓根表 **无撤销**；D3 补 #191–#194 仅签收无详情样本。
+- **实例**：`CASES.md` 队列段与最后一次 210 pass 对齐 PR #196。
+
+详情：`runs/20261216-2230-consolidation-runs-playbook-wiki-20261216-r10.md`。
