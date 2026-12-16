@@ -4,6 +4,7 @@
 
 | 时间 (GMT+8) | 文件 | 选题 | 210.5173 | 备注 |
 |---|---|---|---|---|
+| 2026-12-16 09:37 +0800 | `runs/20261216-0937-issue28-consume-dry-run-gate-failure-write-result-210.md` | #28 干跑闸失败路径 write_result 显式闸 PR #186 210 验收 + 合并 | pass | `8c528181` · https://github.com/louie28lee/REPBOM/pull/186 |
 | 2026-12-16 08:33 +0800 | `runs/20261216-0833-issue28-consume-dry-run-gate-failure-blocked-210.md` | #28 干跑闸失败路径 blocked 显式闸 PR #185 210 验收 + 合并 | pass | `d7463f08` · https://github.com/louie28lee/REPBOM/pull/185 |
 | 2026-12-16 07:30 +0800 | `runs/20261216-0730-consolidation-runs-playbook-wiki-20261216-r8.md` | 整理轮：2352 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE | n/a | https://github.com/louie28lee/auto-iteration-loop/pull/22 |
 | 2026-12-15 23:52 +0800 | `runs/20261215-2352-consolidation-runs-playbook-wiki-20261215-r7.md` | 整理轮：1719 后 6 工作轮核对 PLAYBOOK/PITFALLS/Wiki/CASES/ACCEPTANCE | n/a | 同 PR #22（原 #21 取代） |
