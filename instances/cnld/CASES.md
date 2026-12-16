@@ -82,4 +82,6 @@
 
 **12/10 1719 整理轮之后 6 工作轮**：连续 **#28** 失败路径干跑闸递进（PR #168–#175、#184，无 #169/#171/#173；`1830` → `2248`）：`consume_dry_run_gate_failure_write_eligible_coherence` 至 `consume_dry_run_gate_failure_writable_coherence`；均属业务案例轮，非交付工具线。`RUNS.md` 曾有 `1830` 指针无详情（整理轮 `2352` 补全）。SAP 真实联调卡点未变。
 
+**12/16 0730 整理轮之后 3 工作轮**：连续 **#28** 失败路径干跑闸递进（PR #186–#187，`0937` → `1038`）：`consume_dry_run_gate_failure_write_result_coherence`、`consume_dry_run_gate_failure_ok_coherence`；均属业务案例轮，非交付工具线。SAP 真实联调卡点未变。
+
 **12/15 2352 整理轮之后 6 工作轮**：同一开放 **#28** PR #185（`0056` → `0628`）**续验**：`consume_dry_run_gate_failure_blocked_coherence` 代码已开 PR，六轮均 **210 fail**（Mac-mini DKWAN `(Invalid)` / 无 `172.17` 路由 / Ruijie 不承载槽路由）；属业务案例轮与 C3b 节点续验，**不是**交付工具线，**不是**六轮新合并。SAP 真实联调卡点未变。
