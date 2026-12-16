@@ -7,10 +7,10 @@
 | 项 | 事实 |
 |---|---|
 | Issue | https://github.com/louie28lee/REPBOM/issues/28 |
-| 速达腿最后一次 **210 通过** | 2026-12-17 00:33 · `runs/20261217-0033-issue28-consume-dry-run-gate-failure-top-ok-false-210.md` · PR #198 · `c1307c28` · 210 v2.0.17 |
-| 速达腿 **开放 PR** | 无（#198 已合并 main）；下一递进见 issue #28 |
-| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；含失败路径 `consume_dry_run_gate_failure_*_coherence`（至 top_ok_false 独立闸）；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
-| 递进记录 | #123 干跑 `1140` · … · #197 ok_false `2328` · #198 top_ok_false `0033` |
+| 速达腿最后一次 **210 通过** | 2026-12-17 03:45 · `runs/20261217-0345-issue28-consume-dry-run-gate-failure-write-called-false-210.md` · PR #201 · `0c4ed685` · 210 v2.0.17 |
+| 速达腿 **开放 PR** | 无（#201 已合并 main）；下一递进见 issue #28 |
+| 速达腿在验收槽上的行为 | 批量预览 + 同会话 SAP 消费闸干跑（`write_called=false`）：逐行 id、`0010`/`0020` 与全量绑定/序闸及预览 request/response 一致闸（见 `ACCEPTANCE.md`）；含失败路径 `consume_dry_run_gate_failure_*_coherence`（至 write_called_false 独立闸）；成功消费回显 `binding_header`；`sap_leg_blocked=true` 直至路由证据齐备 |
+| 递进记录 | #123 干跑 `1140` · … · #200 p_write_false `0242` · #201 write_called_false `0345` |
 | 更早的业务步 | PR #32 批量预览契约 · PR #30 行 id 与离线消费闸 |
 | SAP 腿（真实联调） | **未开始**。仍缺获准 S4D/300→210 只读预览路由；速达腿已为核准路由预置 HTTP 契约，**不等于** SAP 联调可跑 |
 
